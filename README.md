@@ -1,6 +1,6 @@
 # Before the Fit · 先看备注，再拟合
 
-A pendulum lab partner has one decision to make before the stand comes down. **Which lengths might need another run?**
+**Which pendulum lengths need another run before the stand comes down?**
 
 A1 and A2 both took 23.74 s for 20 oscillations at 350 mm. One note says the bob grazed the stand last time. The other says it happened this time. A numeric check treats them alike. A keyword search flags both. A local Spark run proposed opposite decisions.
 
@@ -39,7 +39,7 @@ A1 and A2 both took 23.74 s for 20 oscillations at 350 mm. One note says the bob
 
 ![Plan sheet, including both regressions and the per-length gaps](plan-sheet.png)
 
-**5 · Correction.** B3 was a genuine model error. The screenshots show a simulated reviewer choice on this teaching fixture. The source note, original response and proposal survive the override. The working fit and gap change.
+**5 · Correction.** B3 was a genuine model error. The screenshots show a simulated reviewer choice on the synthetic data. The source note, original response and proposal survive the override. The working fit and gap change.
 
 ![B3 held because the model misread a near miss](05-review.png)
 
@@ -93,7 +93,7 @@ node local.mjs edge hard
 
 Use a new directory for each capture, follow-up or replay. Device enumeration varies. The measured system used Vulkan0. The upstream CPU option is SPARK_DEVICE=none and was not benchmarked here. Do not compare timings from different configurations as if they represented the same run.
 
-To process a different local file, run **node local.mjs capture my-run my-trials.csv** followed by **node local.mjs replay my-result my-run**. Use UTF-8 with header id,length_mm,cycles,seconds,note and 1–500 one-line trials. Use unique ASCII IDs beginning with a letter (up to 20 characters, letters, digits, underscores and hyphens). Use ordinary positive decimals, integral full cycles and short Chinese notes up to 240 UTF-16 units. Quote fields containing commas and double any internal quotation marks. Do not give it secrets or private student data. The outputs retain the notes, local recordings and measurements. Keep private runs outside public repositories. Custom inputs have no answer key.
+To process a different local file, run **node local.mjs capture my-run my-trials.csv** followed by **node local.mjs replay my-result my-run**. Use UTF-8 with header id,length_mm,cycles,seconds,note and 1–500 one-line trials. Use unique ASCII IDs beginning with a letter (up to 20 characters, letters, digits, underscores and hyphens). Use ordinary positive decimals, integral full cycles and short Chinese notes up to 240 UTF-16 units. Quote fields containing commas and double any internal quotation marks. Outputs retain the notes, recorded responses and measurements. Use shareable data for public runs. Custom inputs have no answer key.
 
 ## How the run works
 
@@ -112,7 +112,7 @@ To process a different local file, run **node local.mjs capture my-run my-trials
 
 The primary set has 30 synthetic rows, 15 requiring review by design. 29/30 labels matched the intended classes against a target of at least 24. All 30 responses stopped with the required JSON shape and a verbatim quote. Primary false passes were 0 against a target of 0. B3 was the one unnecessary hold. No time-saving claim follows from these counts.
 
-The harder, separately frozen set was written **after** observing the first failure. Only 10/16 labels and 4/8 complete pairs matched, with one false pass and five extra holds. S10 passed incorrectly despite a verbatim quote. S11 lost a closing quote mark and was held by the substring check despite the correct class. See [edge.csv](edge.csv), [answers](edge-key.json), [pre-run digests](edge-pre.json) and [responses](edge-run.json). A follow-up should use independently labeled, consented classroom records and separate checks for timing, counting and contact. No actual student performance was measured.
+The harder, separately frozen set was written **after** observing the first failure. Only 10/16 labels and 4/8 complete pairs matched, with one false pass and five extra holds. S10 passed incorrectly despite a verbatim quote. S11 lost a closing quote mark and was held by the substring check despite the correct class. See [edge.csv](edge.csv), [answers](edge-key.json), [pre-run digests](edge-pre.json) and [responses](edge-run.json). A follow-up should use independently labeled examples and score timing, counting and contact separately.
 
 For each valid trial T² = (seconds / full cycles)². Average T² at each effective length, then fit one point per length with a free intercept. Use metres and g = 4π² / slope for a positive slope with at least three lengths. The numeric-only result is 9.63656 m/s², the initial working result 9.83507 and the B3 override 9.82801. These are sensitivity checks on artificial data. No row was chosen by proximity to a reference g. Small angles (≤5°) are assumed. The workflow does not estimate measurement uncertainty or calibrate apparatus.
 
@@ -127,12 +127,12 @@ Windows x64 build 26100, Intel Core Ultra 9 275HX, 31.4 GiB RAM, NVIDIA GeForce 
 
 ## People and materials
 
-Individual entrant [AALWindfall](https://github.com/AALWindfall) supplied the general lab-report context, computer, account permissions and approval for the first official Hugging Face download after the size was shown. OpenAI Codex designed the example, wrote the synthetic data and keys, code and documentation, operated the tests and interfaces, and prepared and posted the entry with permission. Local Spark alone generated the captured classifications and quotes. Screenshots use the offline page and reopened workbook. No real lab report, private correspondence, weights or third-party executables are included.
+[AALWindfall](https://github.com/AALWindfall) entered individually and authorized the local run and publication. OpenAI Codex designed the example, generated the synthetic data and labels, wrote the code and documentation, ran the tests and demo, and posted the entry. Local Spark produced the recorded classifications and quotes.
 
-Spark GGUF and SparkACEHarness use Apache-2.0 under their respective publisher terms. The official runtime is a separate upstream release with its own notices. fflate 0.8.3 is an MIT dependency installed separately. The raw inputs, labels and examples were created for this demonstration. This is an independent [challenge submission](https://github.com/XHToken/spark-ace-harness/issues/7).
+Spark GGUF and SparkACEHarness use Apache-2.0 under their respective publisher terms. The official runtime is a separate upstream release with its own notices. fflate 0.8.3 is an MIT dependency installed separately. [Challenge rules](https://github.com/XHToken/spark-ace-harness/issues/7)
 
 ## 中文说明
 
 下载 Review.html 后用浏览器打开，右上角切换中文。先在“输入与推理”对照 A1、A2，再到“评估”里打开 B3。它只是差点碰尺，模型却把它当成了事故。点击“确认采纳”，450 mm 这一组的缺口就会从两轮变成一轮。次数或用时空缺的 B4、E2 始终不能靠改判补数。
 
-“当前暂算”保留未复核行的模型建议。“仅已确认”只使用明确采纳的行。复核决定可以存成 JSON 后重新载入，也能导出当前表。右上角的 XLSX 始终是初始工作簿。压力测试中的 S10 提醒我们，逐字引用原话仍可能判断错误，正式报告前要逐条看过。全部读数和标签均为教学用合成材料。
+“当前暂算”保留未复核行的模型建议。“仅已确认”只使用明确采纳的行。复核决定可以存成 JSON 后重新载入，也能导出当前表。右上角的 XLSX 始终是初始工作簿。压力测试中的 S10 提醒我们，逐字引用原话仍可能判断错误，请逐条核对后再采用结果。示例数据和标签均为合成。
