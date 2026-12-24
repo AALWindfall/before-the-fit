@@ -7,8 +7,8 @@ const root=path.dirname(fileURLToPath(import.meta.url));
 if(!process.env.SPARK_HARNESS)process.env.SPARK_HARNESS=path.join(root,'.harness');
 const {harness,pin,hash}=await import('./spark.mjs');
 const required=JSON.parse(fs.readFileSync(path.join(root,'upstream.json'),'utf8'));
-const op=process.argv[2],commands={replay:'build.mjs',capture:'capture.mjs',edge:'edge.mjs'};
-if(op!=='prepare'&&!Object.hasOwn(commands,op))throw Error('Usage: node local.mjs prepare | replay OUT [CAPTURE_DIR] | capture OUT [CSV] | edge OUT');
+const op=process.argv[2],commands={replay:'build.mjs',capture:'capture.mjs',edge:'edge.mjs',challenge:'crosscheck.mjs',second:'crosscheck.mjs'};
+if(op!=='prepare'&&!Object.hasOwn(commands,op))throw Error('Usage: node local.mjs prepare | replay OUT [CAPTURE_DIR] [SECOND_DIR] | capture OUT [CSV] | edge OUT | second OUT CAPTURE_DIR | challenge OUT');
 const sources=Object.entries(required);
 async function next(){
  while(sources.length){
@@ -31,7 +31,7 @@ async function next(){
 await Promise.all([next(),next(),next()]);
 console.log('SparkACEHarness',pin,Object.keys(required).length,'files verified.');
 if(op!=='prepare'){
- process.argv.splice(2,1);
+ if(commands[op]!=='crosscheck.mjs')process.argv.splice(2,1);
  await import('./'+commands[op]);
 }
 

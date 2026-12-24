@@ -6,10 +6,16 @@ from xml.etree import ElementTree as XML
 
 if not __debug__:
     raise SystemExit("Run without -O so verification is enabled")
+paired = '--pairs' in sys.argv[1:]
+if paired:
+    sys.argv.remove('--pairs')
 here = Path(__file__).resolve().parent
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else here
 run = Path(sys.argv[2]) if len(sys.argv) > 2 else here
-name = sys.argv[3] if len(sys.argv) > 3 else 'Review.xlsx'
+name = sys.argv[3] if len(sys.argv) > 3 else ('Pairs.xlsx' if paired else 'Review.xlsx')
+bookfile = out/name
+if paired and name == 'Pairs.xlsx' and not bookfile.exists():
+    bookfile = out/'pairs'/'Review.xlsx'
 load = lambda p: json.loads(p.read_bytes())
 sha = lambda b: hashlib.sha256(b).hexdigest()
 canon = lambda p: p.read_text('utf-8-sig').encode('utf-8')
@@ -50,15 +56,26 @@ def summary(pairs, line):
         near(plan[column+line],value)
     print('OLS', line, len(points), 'lengths, g =',g)
 
-lock = load(run/'lock.json')
-for key, expected in lock['locked'].items():
-    assert Path(key).name == key
-    assert sha(canon((run if key == 'trials.csv' else here)/key)) == expected, key
-with (run/'trials.csv').open(encoding='utf-8-sig',newline='') as f:
+if paired:
+    lock = load(here/'challenge-lock.json')
+    for filename, expected in lock['files'].items():
+        assert Path(filename).name == filename
+        assert sha(canon(here/filename)) == expected, filename
+    record = load(here/'challenge.json')['first']
+    key = load(here/'pairs-key.json')['key']
+    source = here/'pairs.csv'
+else:
+    lock = load(run/'lock.json')
+    for filename, expected in lock['locked'].items():
+        assert Path(filename).name == filename
+        assert sha(canon((run if filename == 'trials.csv' else here)/filename)) == expected, filename
+    record = load(run/'run.json')
+    key = load(here/'key.json') if lock['cohort']=='teaching-v1' else {}
+    source = run/'trials.csv'
+with source.open(encoding='utf-8-sig',newline='') as f:
     raw = list(csv.DictReader(f))
-record = load(run/'run.json')
 assert len(raw) == record['acquired'] == record['released'] == len(record['rows'])
-with zipfile.ZipFile(out/name) as book:
+with zipfile.ZipFile(bookfile) as book:
     assert not book.testzip()
     assert all(not part.endswith('.bin') and 'externalLinks/' not in part for part in book.namelist())
     plan, pf = extract(book,1)
@@ -67,7 +84,17 @@ assert [k for k in trials if k.startswith('A') and int(k[1:])>=5] == ['A'+str(i+
 assert set(tf) == {c+str(i+5) for i in range(len(raw)) for c in 'JK'}
 assert 'SLOPE(' in pf['D9'] and 'PI()' in pf['F9']
 both, working = {}, {}
-key = load(here/'key.json') if lock['cohort']=='teaching-v1' else {}
+kind = trials['H4']
+assert kind in ('Default','Proposed','Screened')
+if name in ('Review.xlsx','Pairs.xlsx'):
+    assert kind == 'Proposed'
+if name == 'Checked.xlsx':
+    assert kind == 'Default'
+if kind == 'Screened':
+    body = canon(out/'Review.html').split(b'<script id="payload" type="application/json">')[1].split(b'</script>')[0]
+    page = json.loads(body)
+    active = page['paired'] if paired else page
+    holds = {x['id'] for x in active['second']['active'] if x['hold']}
 hits = copies = manual = blanks = 0
 for i, (row, response) in enumerate(zip(raw,record['rows'],strict=True),5):
     v = lambda c: trials.get(c+str(i))
@@ -94,6 +121,8 @@ for i, (row, response) in enumerate(zip(raw,record['rows'],strict=True),5):
     hits += int(label == key.get(row['id']))
     assert v('F')==label and v('G')==('yes' if copied else 'no') and (v('L') or '')==quote
     proposal = 'Block' if not ok else 'Use' if copied and label=='clear' else 'Hold'
+    if ok and (kind == 'Default' or (kind == 'Screened' and row['id'] in holds)):
+        proposal = 'Hold'
     assert v('H')==proposal
     assert v('I') in (None,'','Use','Hold')
     assert not v('I') or ok
@@ -122,17 +151,31 @@ for i,k in enumerate(sorted(both),12):
     gap+=missing
     near(plan['H'+str(i)],missing)
 near(plan['H9'],gap if both else None)
-if name=='Review.xlsx':
+if name in ('Review.xlsx','Pairs.xlsx'):
     receipt=load(out/'delivery.json')
     html=canon(out/'Review.html')
     assert sha(html)==receipt['html']
     embedded=json.loads(html.split(b'<script id="payload" type="application/json">')[1].split(b'</script>')[0])
-    assert base64.b64decode(embedded['book'])==(out/name).read_bytes()
-    assert sha((out/name).read_bytes())==receipt['receipt']['sha256']
-    assert receipt['receipt']['fault']['continue'] and not receipt['settled']['continue']
-    assert receipt['receipt']['missing']['application']
+    gate = receipt['paired'] if paired else receipt['receipt']
+    if paired:
+        embedded = embedded['paired']
+        assert receipt['second']['summary']==load(here/'challenge-summary.json')
+        assert [x['id'] for x in embedded['second']['active'] if x['hold']]==['P02','P03','P10','P22']
+        assert (gate['preserved']['preserved'],len(raw))==(48,48)
+    assert base64.b64decode(embedded['book'])==bookfile.read_bytes()
+    assert sha(bookfile.read_bytes())==gate['sha256']
+    assert gate['fault']['continue'] and not receipt['settled']['continue']
+    assert gate['missing']['application']
     assert all(r['response']==s for r,s in zip(embedded['rows'],record['rows'],strict=True))
     if key:
-        assert hits==receipt['stats']['score']['exact']
+        assert hits==embedded['stats']['score']['exact']
+        assert hits==(receipt['second']['summary']['datasets']['pairs']['firstExact'] if paired else receipt['stats']['score']['exact'])
+if paired and name=='Checked.xlsx' and (out/'pair-decisions.json').exists():
+    demo = load(out/'pair-decisions.json')
+    assert demo['book'] == load(out/'delivery.json')['paired']['sha256']
+    assert demo['decisions'] == {trials['A'+str(i)]: trials['I'+str(i)].lower()
+          for i in range(5,5+len(raw)) if trials.get('I'+str(i))}
+    assert demo['checked']['count'] == int(plan['B9'])
+    assert trials['A21']=='P17' and trials['J21']=='Hold'
 print('PASS',name,'rows',len(raw),'blanks',blanks,'verbatim',copies,'labels',hits if key else 'unscored','decisions',manual,'shortfall',gap)
 

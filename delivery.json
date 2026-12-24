@@ -250,6 +250,440 @@
     },
     "copied": 15
   },
+  "second": {
+    "id": "5983c32e99f0e909e3b0fde58e07522202e48e135b0a8d081f9a31217a830ef2",
+    "holds": [],
+    "summary": {
+      "first": {
+        "requests": 48,
+        "startup": 2036.3,
+        "first": 233.9,
+        "sum": 10494.3,
+        "median": 220.4
+      },
+      "extra": {
+        "requests": 135,
+        "startup": 2043.7,
+        "first": 216.2,
+        "sum": 31796.5,
+        "median": 249.2
+      },
+      "datasets": {
+        "primary": {
+          "rows": 30,
+          "firstExact": 29,
+          "checked": 14,
+          "numeric": {
+            "held": 2,
+            "falsePass": [
+              "A2",
+              "A4",
+              "B2",
+              "B5",
+              "C2",
+              "C4",
+              "D2",
+              "D4",
+              "E3",
+              "E4",
+              "F2",
+              "F3",
+              "F5"
+            ],
+            "falseHold": []
+          },
+          "keywords": {
+            "held": 24,
+            "falsePass": [],
+            "falseHold": [
+              "A1",
+              "A3",
+              "A5",
+              "B3",
+              "C1",
+              "D1",
+              "D5",
+              "E5",
+              "F4"
+            ]
+          },
+          "first": {
+            "held": 16,
+            "falsePass": [],
+            "falseHold": [
+              "B3"
+            ]
+          },
+          "clauses": {
+            "held": 16,
+            "falsePass": [],
+            "falseHold": [
+              "B3"
+            ]
+          },
+          "questions": {
+            "held": 16,
+            "falsePass": [],
+            "falseHold": [
+              "B3"
+            ]
+          },
+          "combined": {
+            "held": 16,
+            "falsePass": [],
+            "falseHold": [
+              "B3"
+            ]
+          },
+          "invalid": []
+        },
+        "hard": {
+          "rows": 16,
+          "firstExact": 10,
+          "checked": 4,
+          "numeric": {
+            "held": 0,
+            "falsePass": [
+              "S2",
+              "S4",
+              "S6",
+              "S8",
+              "S10",
+              "S12",
+              "S14",
+              "S16"
+            ],
+            "falseHold": []
+          },
+          "keywords": {
+            "held": 13,
+            "falsePass": [
+              "S10",
+              "S12"
+            ],
+            "falseHold": [
+              "S1",
+              "S3",
+              "S5",
+              "S7",
+              "S11",
+              "S13",
+              "S15"
+            ]
+          },
+          "first": {
+            "held": 12,
+            "falsePass": [
+              "S10"
+            ],
+            "falseHold": [
+              "S5",
+              "S9",
+              "S11",
+              "S13",
+              "S15"
+            ]
+          },
+          "clauses": {
+            "held": 15,
+            "falsePass": [],
+            "falseHold": [
+              "S3",
+              "S5",
+              "S7",
+              "S9",
+              "S11",
+              "S13",
+              "S15"
+            ]
+          },
+          "questions": {
+            "held": 12,
+            "falsePass": [
+              "S10"
+            ],
+            "falseHold": [
+              "S5",
+              "S9",
+              "S11",
+              "S13",
+              "S15"
+            ]
+          },
+          "combined": {
+            "held": 15,
+            "falsePass": [],
+            "falseHold": [
+              "S3",
+              "S5",
+              "S7",
+              "S9",
+              "S11",
+              "S13",
+              "S15"
+            ]
+          },
+          "invalid": []
+        },
+        "pairs": {
+          "rows": 48,
+          "firstExact": 40,
+          "checked": 27,
+          "numeric": {
+            "held": 0,
+            "falsePass": [
+              "P02",
+              "P03",
+              "P06",
+              "P07",
+              "P10",
+              "P12",
+              "P13",
+              "P16",
+              "P17",
+              "P20",
+              "P22",
+              "P23",
+              "P26",
+              "P27",
+              "P30",
+              "P31",
+              "P34",
+              "P35",
+              "P37",
+              "P40",
+              "P41",
+              "P44",
+              "P45",
+              "P48"
+            ],
+            "falseHold": []
+          },
+          "keywords": {
+            "held": 27,
+            "falsePass": [
+              "P03",
+              "P06",
+              "P13",
+              "P23",
+              "P30",
+              "P34",
+              "P40",
+              "P41",
+              "P44"
+            ],
+            "falseHold": [
+              "P01",
+              "P08",
+              "P15",
+              "P18",
+              "P19",
+              "P21",
+              "P25",
+              "P28",
+              "P32",
+              "P36",
+              "P38",
+              "P46"
+            ]
+          },
+          "first": {
+            "held": 21,
+            "falsePass": [
+              "P02",
+              "P03",
+              "P10",
+              "P17",
+              "P22"
+            ],
+            "falseHold": [
+              "P19",
+              "P25"
+            ]
+          },
+          "clauses": {
+            "held": 24,
+            "falsePass": [
+              "P10",
+              "P17"
+            ],
+            "falseHold": [
+              "P19",
+              "P25"
+            ]
+          },
+          "questions": {
+            "held": 25,
+            "falsePass": [
+              "P17"
+            ],
+            "falseHold": [
+              "P19",
+              "P25"
+            ]
+          },
+          "combined": {
+            "held": 25,
+            "falsePass": [
+              "P17"
+            ],
+            "falseHold": [
+              "P19",
+              "P25"
+            ]
+          },
+          "invalid": [],
+          "byAxis": {
+            "contact": {
+              "missedFirst": 3,
+              "sameAxisFlags": 3,
+              "caughtCombined": 3,
+              "eligibleClear": 8,
+              "sameAxisExtraFlags": 0,
+              "addedHolds": 0,
+              "correctPairsFirst": 5,
+              "correctPairsCombined": 8
+            },
+            "clock": {
+              "missedFirst": 2,
+              "sameAxisFlags": 1,
+              "caughtCombined": 1,
+              "eligibleClear": 6,
+              "sameAxisExtraFlags": 0,
+              "addedHolds": 0,
+              "correctPairsFirst": 4,
+              "correctPairsCombined": 5
+            },
+            "count": {
+              "missedFirst": 0,
+              "sameAxisFlags": 0,
+              "caughtCombined": 0,
+              "eligibleClear": 8,
+              "sameAxisExtraFlags": 0,
+              "addedHolds": 0,
+              "correctPairsFirst": 8,
+              "correctPairsCombined": 8
+            }
+          },
+          "exactPairs": 17
+        }
+      }
+    }
+  },
+  "paired": {
+    "fault": {
+      "stage": "injected-headers",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 5427
+        }
+      ],
+      "continue": true,
+      "feedback": "Delivery check:\n- Every sheet in Review.xlsx has at most one row. Add data if it has only headers. If one row is the complete result, explain that in your reply. Correct it, regenerate the file at the same path, and publish it with artifact.",
+      "independent": [
+        "Every sheet in Review.xlsx has at most one row. Add data if it has only headers. If one row is the complete result, explain that in your reply."
+      ]
+    },
+    "repaired": {
+      "stage": "repaired-same-path",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 15215
+        }
+      ],
+      "continue": false,
+      "feedback": null,
+      "independent": [
+        null
+      ]
+    },
+    "fresh": {
+      "stage": "fresh-recheck",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 15215
+        }
+      ],
+      "continue": false,
+      "feedback": null,
+      "independent": [
+        null
+      ]
+    },
+    "missing": {
+      "stage": "injected-missing-last",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 15100
+        }
+      ],
+      "continue": false,
+      "feedback": null,
+      "independent": [
+        null
+      ],
+      "application": "Trials row count 51 / 52 including headings"
+    },
+    "preserved": {
+      "preserved": 48,
+      "ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "P25",
+        "P26",
+        "P27",
+        "P28",
+        "P29",
+        "P30",
+        "P31",
+        "P32",
+        "P33",
+        "P34",
+        "P35",
+        "P36",
+        "P37",
+        "P38",
+        "P39",
+        "P40",
+        "P41",
+        "P42",
+        "P43",
+        "P44",
+        "P45",
+        "P46",
+        "P47",
+        "P48"
+      ],
+      "numericBlanks": 0
+    },
+    "sha256": "d73d0051f1ef3dc16d94de2152a71bdc0b4c513f13868a6f7fad7b82f72ea94f"
+  },
   "receipt": {
     "fault": {
       "stage": "injected-headers",
@@ -355,7 +789,7 @@
       },
       {
         "path": "Review.html",
-        "size": 129760
+        "size": 373024
       }
     ],
     "continue": false,
@@ -365,5 +799,5 @@
       null
     ]
   },
-  "html": "2f3609b9c5ebdcec89364e65f7f3320c0e27418c17cb6c5d7c80fecbf43485d5"
+  "html": "257c20c0817609b52e1c55a5efbd304cee09037c0cb1797ff3e42f19c8d5ad7f"
 }

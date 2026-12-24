@@ -1,0 +1,459 @@
+/* Additional review surfaces. */
+#batch,
+#batch > div,
+.planStatus,
+.outcome,
+.reviewTip,
+.answerRow,
+.answerRow > div,
+.cues {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+#batch {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--soft);
+  font-size: 13px;
+}
+#batch > div {
+  gap: 6px;
+}
+#batch span {
+  margin-left: 9px;
+}
+#batch button {
+  font-size: 13px;
+  padding: 6px 8px;
+}
+#batch select,
+.lookBar select,
+.noHint select {
+  margin-left: 5px;
+  font-size: 14px;
+}
+#batch select {
+  background: transparent;
+  border-color: transparent;
+  padding: 5px 6px;
+  color: var(--ink);
+}
+nav {
+  gap: 17px;
+}
+.intro {
+  margin: 24px 0 20px;
+}
+.planStatus {
+  border: 1px solid #cadbd5;
+  border-radius: 12px;
+  background: var(--pale);
+  padding: 14px 19px;
+  margin-top: 16px;
+}
+.planStatus p {
+  font-size: 14px;
+  margin-top: 3px;
+}
+.resultLink {
+  padding: 14px 20px;
+}
+.resultLink > a {
+  white-space: nowrap;
+}
+.reviewTip {
+  margin: 12px 0;
+  background: var(--pale);
+  border-radius: 7px;
+  font-size: 14px;
+  padding: 4px 9px;
+  flex-wrap: wrap;
+}
+.reviewTip.stop {
+  background: #ffefdf;
+}
+.reviewTip button {
+  font-size: 13px;
+}
+.story {
+  flex-shrink: 0;
+}
+.story button {
+  padding: 10px;
+}
+.checkGrid article {
+  padding: 22px 25px;
+}
+.exampleHead {
+  border-top: 1px solid var(--line);
+  margin: 17px 0 4px;
+  padding-top: 15px;
+}
+.checkGrid .han,
+.checkGrid .gloss {
+  margin: 9px 0;
+  min-height: 0;
+}
+.checkGrid .gloss {
+  font-size: 17px;
+}
+.checkGrid h3 {
+  font-size: 17px;
+  margin: 16px 0 6px;
+}
+.checkGrid .code {
+  margin: 14px 0;
+}
+.checkGrid .fine,
+.explainer {
+  margin: 11px 0;
+  line-height: 1.5;
+  font-size: 14px;
+}
+.cues {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  background: #fff3e2;
+  padding: 10px 14px;
+  border-radius: 8px;
+  gap: 9px;
+}
+.cues b,
+.cues span,
+.checkGrid p,
+.rangeRow span {
+  overflow-wrap: anywhere;
+}
+.cues b {
+  color: #833a1d;
+}
+.outcome {
+  padding: 12px 14px;
+  border-radius: 7px;
+  background: #e6f2ee;
+  color: #184d3f;
+  margin: 16px 0 10px;
+}
+.outcome.wrong {
+  background: #fbe9e1;
+  color: #863415;
+}
+.outcome span {
+  font-size: 14px;
+}
+.answerRow {
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+.answerRow > div {
+  gap: 15px;
+  flex-grow: 1;
+}
+.answerRow details {
+  flex: 0 1 46%;
+  text-align: right;
+  min-width: 0;
+}
+.answerRow details[open] {
+  flex-basis: 100%;
+}
+.answerRow summary {
+  color: var(--teal);
+  cursor: pointer;
+  font-size: 14px;
+}
+.answerRow pre {
+  margin: 8px 0 3px;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #eff2ef;
+  padding: 10px;
+  border-radius: 8px;
+}
+.compare {
+  margin: 19px 0 6px;
+}
+.rangeHead,
+.rangeRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(74px, 1.3fr) 1fr 1fr 1fr;
+  align-items: center;
+  gap: 5px;
+  text-align: right;
+}
+.rangeHead {
+  padding: 12px 9px;
+  color: var(--soft);
+  font-size: 14px;
+}
+.rangeRow {
+  padding: 11px 9px;
+  white-space: normal;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid #e0e6df;
+  border-radius: 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+.rangeHead span:first-child,
+.rangeRow span:first-child {
+  text-align: left;
+}
+.rangeRow[aria-pressed='true'] {
+  background: #e5f1ea;
+  border-radius: 4px;
+  color: #0c5749;
+}
+.bins {
+  max-height: 352px;
+  overflow-y: auto;
+}
+.noHint .bar {
+  margin-top: 18px;
+  gap: 7px;
+}
+.readBack {
+  border-left: 4px solid #618878;
+  background: #eff4ed;
+  padding: 14px 17px;
+  margin-top: 18px;
+  border-radius: 4px;
+}
+.readBack p,
+.readBack button {
+  margin-top: 7px;
+  font-size: 14px;
+}
+#detail pre,
+.han,
+blockquote,
+.gloss,
+.lookBar label {
+  overflow-wrap: anywhere;
+}
+#detail .code pre {
+  word-break: break-word;
+}
+#detail {
+  min-width: 0;
+}
+.han {
+  white-space: pre-wrap;
+}
+@media (max-width: 1210px) {
+  nav {
+    gap: 12px;
+  }
+  nav a {
+    font-size: 14px;
+  }
+  #home {
+    font-size: 21px;
+    gap: 8px;
+  }
+  #home svg {
+    width: 35px;
+  }
+  header .shell {
+    gap: 8px;
+  }
+  .story button {
+    padding: 9px 8px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 1030px) {
+  header .shell {
+    flex-wrap: wrap;
+    gap: 5px;
+    padding-top: 11px;
+  }
+  nav {
+    flex-basis: 100%;
+    order: 3;
+    justify-content: space-around;
+  }
+  nav a {
+    padding: 9px 0;
+    font-size: 14px;
+  }
+  .checkGrid article {
+    padding: 18px 19px;
+  }
+}
+@media (max-width: 770px) {
+  #batch span {
+    display: none;
+  }
+  nav {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .intro {
+    margin: 20px 0;
+  }
+  .checkGrid .gloss {
+    font-size: 16px;
+  }
+  .story {
+    flex-shrink: 1;
+  }
+  .answerRow details {
+    flex: 0 1 auto;
+  }
+}
+@media (max-width: 570px) {
+  nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 2px;
+  }
+  nav a {
+    text-align: center;
+    white-space: normal;
+    font-size: 12px;
+    padding: 7px 0;
+  }
+  #batch {
+    gap: 3px;
+    flex-wrap: wrap;
+  }
+  #batch > div {
+    gap: 1px;
+  }
+  #batch label,
+  #batch select,
+  #batch button {
+    font-size: 12px;
+  }
+  #batch button {
+    padding: 7px 4px;
+  }
+  #batch select {
+    margin-left: 0;
+    padding: 4px 1px;
+    max-width: 118px;
+  }
+  #home {
+    font-size: 19px;
+  }
+  #home svg {
+    width: 29px;
+  }
+  .planStatus,
+  .outcome,
+  .resultLink {
+    flex-direction: column;
+    align-items: start;
+    gap: 9px;
+  }
+  .story button {
+    padding: 8px 6px;
+    font-size: 12px;
+    white-space: normal;
+  }
+  .checkGrid article {
+    padding: 15px;
+  }
+  .rangeHead,
+  .rangeRow {
+    font-size: 13px;
+    padding: 10px 5px;
+  }
+  .rangeRow small {
+    font-size: 12px;
+  }
+  .answerRow > div {
+    gap: 8px;
+  }
+  .answerRow b {
+    font-size: 14px;
+  }
+  .answerRow details:not([open]) summary {
+    font-size: 12px;
+  }
+  .lookBar label {
+    font-size: 13px;
+  }
+  .lookBar select {
+    font-size: 12px;
+    padding: 6px 4px;
+    max-width: 122px;
+  }
+  .checkGrid .cap select {
+    font-size: 13px;
+  }
+  .resultLink h2 {
+    font-size: 21px;
+  }
+  .resultLink p {
+    font-size: 14px;
+  }
+  .checkGrid .bar button,
+  .checkGrid button.outline {
+    padding: 10px;
+    font-size: 13px;
+    white-space: normal;
+  }
+  .checkGrid .readings {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .checkGrid .readings strong {
+    font-size: 18px;
+  }
+  .checkGrid .readings small {
+    font-size: 11px;
+  }
+  .checkGrid .readings .label {
+    font-size: 13px;
+  }
+}
+@media (max-width: 368px) {
+  #home svg {
+    display: none;
+  }
+  #tools button {
+    padding: 7px 6px;
+  }
+  .reviewgrid .bar,
+  .lookBar {
+    gap: 6px;
+  }
+  .reviewgrid .bar button {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+}
+.compareFit {
+  margin-top: 16px;
+}
+.compareFit p {
+  margin-top: 8px;
+}
+.compareFit .cap {
+  flex-wrap: wrap;
+}
+@media (max-width: 400px) {
+  .compareFit small {
+    font-size: 13px;
+  }
+  .compareFit th,
+  .compareFit td {
+    font-size: 12px;
+  }
+}
+.lengths:not(:has(> :nth-child(11))) {
+  max-height: none;
+}
+@media (max-width: 400px) {
+  .rangeHead,
+  .rangeRow {
+    grid-template-columns: minmax(75px, 1.6fr) 1fr 1fr 1fr;
+  }
+}
