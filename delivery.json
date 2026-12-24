@@ -1,0 +1,369 @@
+{
+  "cohort": "teaching-v1",
+  "stats": {
+    "n": 30,
+    "shape": 30,
+    "copied": 30,
+    "blocked": [
+      "B4",
+      "E2"
+    ],
+    "timing": {
+      "startup": 4141.2,
+      "first": 14494.9,
+      "median": 213.3,
+      "sum": 21310.1
+    },
+    "score": {
+      "exact": 29,
+      "misses": [
+        {
+          "id": "B3",
+          "predicted": "incident",
+          "key": "clear"
+        }
+      ],
+      "needsReview": 15,
+      "numeric": {
+        "held": 2,
+        "falsePass": [
+          "A2",
+          "A4",
+          "B2",
+          "B5",
+          "C2",
+          "C4",
+          "D2",
+          "D4",
+          "E3",
+          "E4",
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "falseHold": []
+      },
+      "keyword": {
+        "held": 24,
+        "falsePass": [],
+        "falseHold": [
+          "A1",
+          "A3",
+          "A5",
+          "B3",
+          "C1",
+          "D1",
+          "D5",
+          "E5",
+          "F4"
+        ]
+      },
+      "spark": {
+        "held": 16,
+        "falsePass": [],
+        "falseHold": [
+          "B3"
+        ]
+      }
+    }
+  },
+  "all": {
+    "count": 28,
+    "groups": [
+      {
+        "mm": 350,
+        "n": 5,
+        "total": 5,
+        "x": 0.35,
+        "y": 1.4080219
+      },
+      {
+        "mm": 450,
+        "n": 4,
+        "total": 5,
+        "x": 0.45,
+        "y": 1.8303884375
+      },
+      {
+        "mm": 550,
+        "n": 5,
+        "total": 5,
+        "x": 0.55,
+        "y": 2.2171263000000003
+      },
+      {
+        "mm": 650,
+        "n": 5,
+        "total": 5,
+        "x": 0.65,
+        "y": 2.5661045000000002
+      },
+      {
+        "mm": 750,
+        "n": 4,
+        "total": 5,
+        "x": 0.75,
+        "y": 3.022386375
+      },
+      {
+        "mm": 850,
+        "n": 5,
+        "total": 5,
+        "x": 0.85,
+        "y": 3.4907416
+      }
+    ],
+    "k": 6,
+    "slope": 4.096734432142858,
+    "intercept": -0.03557914053571487,
+    "g": 9.636557667641556
+  },
+  "proposed": {
+    "count": 14,
+    "groups": [
+      {
+        "mm": 350,
+        "n": 3,
+        "total": 5,
+        "x": 0.35,
+        "y": 1.4058065
+      },
+      {
+        "mm": 450,
+        "n": 1,
+        "total": 5,
+        "x": 0.45,
+        "y": 1.814409
+      },
+      {
+        "mm": 550,
+        "n": 3,
+        "total": 5,
+        "x": 0.55,
+        "y": 2.2166264166666667
+      },
+      {
+        "mm": 650,
+        "n": 3,
+        "total": 5,
+        "x": 0.65,
+        "y": 2.6136135
+      },
+      {
+        "mm": 750,
+        "n": 2,
+        "total": 5,
+        "x": 0.75,
+        "y": 3.016301125
+      },
+      {
+        "mm": 850,
+        "n": 2,
+        "total": 5,
+        "x": 0.85,
+        "y": 3.41510425
+      }
+    ],
+    "k": 6,
+    "slope": 4.014043488095239,
+    "intercept": 0.005217372420634803,
+    "g": 9.83507471242941
+  },
+  "edge": {
+    "pairs": 4,
+    "exact": 10,
+    "misses": [
+      {
+        "id": "S5",
+        "predicted": "incident",
+        "key": "clear"
+      },
+      {
+        "id": "S9",
+        "predicted": "incident",
+        "key": "clear"
+      },
+      {
+        "id": "S10",
+        "predicted": "clear",
+        "key": "incident"
+      },
+      {
+        "id": "S13",
+        "predicted": "incident",
+        "key": "clear"
+      },
+      {
+        "id": "S15",
+        "predicted": "incident",
+        "key": "clear"
+      },
+      {
+        "id": "S16",
+        "predicted": "incident",
+        "key": "uncertain"
+      }
+    ],
+    "needsReview": 8,
+    "numeric": {
+      "held": 0,
+      "falsePass": [
+        "S2",
+        "S4",
+        "S6",
+        "S8",
+        "S10",
+        "S12",
+        "S14",
+        "S16"
+      ],
+      "falseHold": []
+    },
+    "keyword": {
+      "held": 13,
+      "falsePass": [
+        "S10",
+        "S12"
+      ],
+      "falseHold": [
+        "S1",
+        "S3",
+        "S5",
+        "S7",
+        "S11",
+        "S13",
+        "S15"
+      ]
+    },
+    "spark": {
+      "held": 12,
+      "falsePass": [
+        "S10"
+      ],
+      "falseHold": [
+        "S5",
+        "S9",
+        "S11",
+        "S13",
+        "S15"
+      ]
+    },
+    "copied": 15
+  },
+  "receipt": {
+    "fault": {
+      "stage": "injected-headers",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 5427
+        }
+      ],
+      "continue": true,
+      "feedback": "Delivery check:\n- Every sheet in Review.xlsx has at most one row. Add data if it has only headers. If one row is the complete result, explain that in your reply. Correct it, regenerate the file at the same path, and publish it with artifact.",
+      "independent": [
+        "Every sheet in Review.xlsx has at most one row. Add data if it has only headers. If one row is the complete result, explain that in your reply."
+      ]
+    },
+    "repaired": {
+      "stage": "repaired-same-path",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 12716
+        }
+      ],
+      "continue": false,
+      "feedback": null,
+      "independent": [
+        null
+      ]
+    },
+    "fresh": {
+      "stage": "fresh-recheck",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 12716
+        }
+      ],
+      "continue": false,
+      "feedback": null,
+      "independent": [
+        null
+      ]
+    },
+    "missing": {
+      "stage": "injected-missing-last",
+      "published": [
+        {
+          "path": "Review.xlsx",
+          "size": 12571
+        }
+      ],
+      "continue": false,
+      "feedback": null,
+      "independent": [
+        null
+      ],
+      "application": "Trials row count 33 / 34 including headings"
+    },
+    "preserved": {
+      "preserved": 30,
+      "ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "numericBlanks": 2
+    },
+    "sha256": "01e4e1d54be7f138d3d9a6b34ebe06c2e1d3b3726911e2b116988b870f4e6d21"
+  },
+  "settled": {
+    "stage": "final-publication",
+    "published": [
+      {
+        "path": "Review.xlsx",
+        "size": 12716
+      },
+      {
+        "path": "Review.html",
+        "size": 129760
+      }
+    ],
+    "continue": false,
+    "feedback": null,
+    "independent": [
+      null,
+      null
+    ]
+  },
+  "html": "2f3609b9c5ebdcec89364e65f7f3320c0e27418c17cb6c5d7c80fecbf43485d5"
+}

@@ -1,0 +1,19 @@
+{
+  "LICENSE": "cc2f8e468cb7bc042c9ceec146612c6235b777b30ea6bdc43924616714be82b9",
+  "NOTICE": "070655ce9ad17a148974b34ed8dea76132c1a062fb8d1ad0787dbcd3a5675190",
+  "packages/core/package.json": "00e972182a0d90aba824365aedf6eadcb2fa61666124dc25a8f214a42d2e6267",
+  "packages/core/src/extension/artifact-tool.js": "d4cb302ddffacd369aa1c4c517dad58c279aa63ce30f334f09b5dec589b28eb1",
+  "packages/core/src/extension/delivery-gate.js": "d65e8a859cccaefe8c52c3503462f3b5544e9605f82b5a31e060b4289ed08cde",
+  "packages/core/src/harness/line-frames.js": "7cc105a8b3a2b995b16179667655d184a46f0c2a7a41c825dc91fb0f1982a32b",
+  "packages/core/src/harness/process.js": "40c2feddd5964b2747ae5b25d122c775120342a92543b553ddc86a25922b28d2",
+  "packages/core/src/harness/progress-timeout.js": "561c59e444663e4c5f0a3f62ccb71a6fe567d237d94e5eddf124ff67543e0699",
+  "packages/core/src/harness/protocol.js": "7e7275e14f69cbdb34575d7872fb4d4fcbe841f417ec26290596c0db10c159b7",
+  "packages/core/src/model/llama-runtime.js": "775b17cf8f10c0826c74e2a70e4aa016b9c128eaeb2b7e6a0260bd32bcd1f959",
+  "packages/core/src/model/local-gateway.js": "95b6f7bef0477c0197cb6f199cb4d97fd01a5a7274648320c738d278ec2a50c1",
+  "packages/core/src/model/local-model.js": "dec120842cd5edf60b2372c873b6181f2599f2c7fcd11bfc107ba0e95e9e2069",
+  "packages/core/src/policy/delivery-check.js": "0125af194d2e84bf6f47d645ee967ca9bc371130840c39fe9ae3fd2e5fd7e0b1",
+  "packages/core/src/policy/error-loop.js": "c59839273d527701d11047bd44836a4f4717e52cb99564f96a7540f8a87bc400",
+  "packages/core/src/policy/task-coach.js": "09188f7c689c3fcb27b226716c213d0d6d929be45cdabd555dd5ba1625ae067f",
+  "packages/core/src/util/environment.js": "5d5ed8639153262b9381fd8216d61200ef31dbf469f5bf28b9020df1989d4feb",
+  "resources/local-model/runtime.json": "5851174e7d24c70ea4b1171f88ca2a9eb1c0518146af64837a9b8ad4208ce135"
+}

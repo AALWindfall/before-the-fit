@@ -1,0 +1,8 @@
+{
+ "A1":"clear", "A2":"incident", "A3":"clear", "A4":"uncertain", "A5":"clear",
+ "B1":"clear", "B2":"incident", "B3":"clear", "B4":"clear", "B5":"uncertain",
+ "C1":"clear", "C2":"incident", "C3":"clear", "C4":"uncertain", "C5":"clear",
+ "D1":"clear", "D2":"incident", "D3":"clear", "D4":"uncertain", "D5":"clear",
+ "E1":"clear", "E2":"clear", "E3":"incident", "E4":"uncertain", "E5":"clear",
+ "F1":"clear", "F2":"incident", "F3":"uncertain", "F4":"clear", "F5":"incident"
+}

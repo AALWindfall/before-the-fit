@@ -1,0 +1,315 @@
+{
+  "env": {
+    "platform": "win32",
+    "os": "10.0.26100",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "ramGiB": 31.4,
+    "gpu": "Vulkan0: NVIDIA GeForce RTX 5060 Laptop GPU",
+    "node": "v24.22.1",
+    "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+    "build": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+    "weights": {
+      "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+      "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+      "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+    },
+    "settings": {
+      "contextWindow": 4096,
+      "outputTokenLimit": 120,
+      "threads": 4,
+      "device": "Vulkan0",
+      "gpuLayers": 99,
+      "idleSeconds": 300,
+      "kvCache": "f16",
+      "generationAcceleration": false
+    },
+    "generation": {
+      "temperature": 0,
+      "seed": 1207,
+      "max_tokens": 104,
+      "stream": false,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "reasoning_effort": "none"
+      }
+    },
+    "startedMs": 4128.5
+  },
+  "rows": [
+    {
+      "id": "A1",
+      "raw": "{\"state\":\"clear\",\"quote\":\"上次摆球蹭架，这次没蹭，计时正常。\"}",
+      "finish": "stop",
+      "ms": 12238.6,
+      "inTokens": 261,
+      "outTokens": 22,
+      "request": "b775f494afeaffaf4abb65790ba755d317927ebd4c3da67c9ec05a2f8f07e326"
+    },
+    {
+      "id": "A2",
+      "raw": "{\"state\":\"incident\",\"quote\":\"上次摆球没蹭架，这次蹭了，计时正常。\"}",
+      "finish": "stop",
+      "ms": 214.2,
+      "inTokens": 262,
+      "outTokens": 24,
+      "request": "8984e249084f7d9b01fa3ffcaa7412203e3352d053170e1ed0ac08febdbd36f6"
+    },
+    {
+      "id": "A3",
+      "raw": "{\"state\":\"clear\",\"quote\":\"从左向右过中线开始，同向结束，核对无误。\"}",
+      "finish": "stop",
+      "ms": 200.1,
+      "inTokens": 262,
+      "outTokens": 23,
+      "request": "8e41bae0ba29d5534a57c603a6256843142453ad9c38300574b79474614ef82c"
+    },
+    {
+      "id": "A4",
+      "raw": "{\"state\":\"uncertain\",\"quote\":\"旁边有人说好像碰了一下，没看清是哪组。\"}",
+      "finish": "stop",
+      "ms": 196,
+      "inTokens": 259,
+      "outTokens": 21,
+      "request": "677c9541ff7d2dc5d9ba3900d3079ec0bb897a570dac006fd5c12716e0be4a19"
+    },
+    {
+      "id": "A5",
+      "raw": "{\"state\":\"clear\",\"quote\":\"按表前重新调平了底座，全程平稳。\"}",
+      "finish": "stop",
+      "ms": 180.4,
+      "inTokens": 260,
+      "outTokens": 21,
+      "request": "6daaa5b44df333b187d546ff9f9395adcec23a16a022aca3237fc0a0ec657e28"
+    },
+    {
+      "id": "B1",
+      "raw": "{\"state\":\"clear\",\"quote\":\"搭档报数与我一致，过程顺利。\"}",
+      "finish": "stop",
+      "ms": 230.2,
+      "inTokens": 257,
+      "outTokens": 18,
+      "request": "0f3a2d7ec4fdf986dab3b5cdd1e5be10b67897a61ae3b0600176aa6e74002bd8"
+    },
+    {
+      "id": "B2",
+      "raw": "{\"state\":\"incident\",\"quote\":\"到点才发现手指没有压下去，停表晚了\"}",
+      "finish": "stop",
+      "ms": 284.5,
+      "inTokens": 260,
+      "outTokens": 21,
+      "request": "c8eec2a45a64ead195b9c48d942476b0dba753cc9d74428c08a55b67e337c73b"
+    },
+    {
+      "id": "B3",
+      "raw": "{\"state\":\"incident\",\"quote\":\"第二圈差点撞上尺子，但没有接触，之后也正常。\"}",
+      "finish": "stop",
+      "ms": 325.6,
+      "inTokens": 263,
+      "outTokens": 25,
+      "request": "33b9a2b25d37cd175168a977af3e46e970cbd496394d3ab0d96fec71491b0c90"
+    },
+    {
+      "id": "B4",
+      "raw": "{\"state\":\"clear\",\"quote\":\"运行平稳，秒表起止无误\"}",
+      "finish": "stop",
+      "ms": 243.2,
+      "inTokens": 257,
+      "outTokens": 17,
+      "request": "56dc5619d79db9750a1f738207922a0103685242ebdcf4afc89c6edd52da691b"
+    },
+    {
+      "id": "B5",
+      "raw": "{\"state\":\"uncertain\",\"quote\":\"原始纸条和抄表人记下的次数不一致，等核对\"}",
+      "finish": "stop",
+      "ms": 302.9,
+      "inTokens": 262,
+      "outTokens": 23,
+      "request": "0226ccdbde9fb830eba0e1d36a5ac0fd3d1227e0aebf6ada1c493b9afc9b2558"
+    },
+    {
+      "id": "C1",
+      "raw": "{\"state\":\"clear\",\"quote\":\"有人担心会漏数，回看视频已确认二十个来回都在\"}",
+      "finish": "stop",
+      "ms": 323.8,
+      "inTokens": 264,
+      "outTokens": 24,
+      "request": "c1d873fd9bdcca130444e7740ff2291faa05741fb154c20ba771814b2ab9f8ad"
+    },
+    {
+      "id": "C2",
+      "raw": "{\"state\":\"incident\",\"quote\":\"本轮第六次过中线时手扶了一下摆线\"}",
+      "finish": "stop",
+      "ms": 296.3,
+      "inTokens": 261,
+      "outTokens": 22,
+      "request": "dd5cd2ac345885d900db66a7c0dcfa5c579614f5f0138f5eb3ec05583f429384"
+    },
+    {
+      "id": "C3",
+      "raw": "{\"state\":\"clear\",\"quote\":\"一切正常，双人读表一致。\"}",
+      "finish": "stop",
+      "ms": 248.8,
+      "inTokens": 256,
+      "outTokens": 17,
+      "request": "f79d3e611a0222a0f721a928f4b133a92fd814118ce964dfbb67efed544767c8"
+    },
+    {
+      "id": "C4",
+      "raw": "{\"state\":\"uncertain\",\"quote\":\"纸上只写着“重做”，不清楚说的是哪次。\"}",
+      "finish": "stop",
+      "ms": 304.2,
+      "inTokens": 260,
+      "outTokens": 22,
+      "request": "68e2470affbd095e72df30da579702fa2c9043a087c796975d62336cd35c7528"
+    },
+    {
+      "id": "C5",
+      "raw": "{\"state\":\"clear\",\"quote\":\"计时开始之前换过夹子，摆动时夹子没有松\"}",
+      "finish": "stop",
+      "ms": 307.2,
+      "inTokens": 263,
+      "outTokens": 23,
+      "request": "a489ff1f09058f9102f46bb6b1dc404fdcb1d6b0891ad9eede85b7595863de97"
+    },
+    {
+      "id": "D1",
+      "raw": "{\"state\":\"clear\",\"quote\":\"上一轮漏数，本轮已重新计时，两人复核无误。\"}",
+      "finish": "stop",
+      "ms": 324.3,
+      "inTokens": 263,
+      "outTokens": 24,
+      "request": "79febfc65bb579a67799033b14d322dfe13b2ae9b232d489e8e387d1a34c6d28"
+    },
+    {
+      "id": "D2",
+      "raw": "{\"state\":\"incident\",\"quote\":\"本轮误把十九个来回记成二十个\"}",
+      "finish": "stop",
+      "ms": 297.6,
+      "inTokens": 264,
+      "outTokens": 21,
+      "request": "8c8bd0ac647fd12f50da9be614cdd47207c0b47d0e38084ece4d00944ae7501a"
+    },
+    {
+      "id": "D3",
+      "raw": "{\"state\":\"clear\",\"quote\":\"这次顺利，起止方向相同\"}",
+      "finish": "stop",
+      "ms": 238.5,
+      "inTokens": 256,
+      "outTokens": 16,
+      "request": "41e5b37214f401162028ecad590fd33856ada48714da7e2df63e75f60a8fff51"
+    },
+    {
+      "id": "D4",
+      "raw": "{\"state\":\"uncertain\",\"quote\":\"最后一圈是否数过两遍？待看录像\"}",
+      "finish": "stop",
+      "ms": 289.2,
+      "inTokens": 260,
+      "outTokens": 21,
+      "request": "f0af2a88b48e42a78be214779b9c235585a88e91be7db469649348e39523903f"
+    },
+    {
+      "id": "D5",
+      "raw": "{\"state\":\"clear\",\"quote\":\"隔壁组碰到支架，我们这组没有受到影响。\"}",
+      "finish": "stop",
+      "ms": 281.2,
+      "inTokens": 259,
+      "outTokens": 20,
+      "request": "3fa162f6b652776f2ad8ec1440fca5987b87fdb18f0a30e5948dc8aaeb202fba"
+    },
+    {
+      "id": "E1",
+      "raw": "{\"state\":\"clear\",\"quote\":\"摆动平稳，读数已核过。\"}",
+      "finish": "stop",
+      "ms": 248.3,
+      "inTokens": 256,
+      "outTokens": 17,
+      "request": "86851f78533d7d419906391e705c08e1ae284a813194f9a0dbf16e59b2165fa2"
+    },
+    {
+      "id": "E2",
+      "raw": "{\"state\":\"clear\",\"quote\":\"同伴和我都确认这轮过程正常\"}",
+      "finish": "stop",
+      "ms": 254.6,
+      "inTokens": 257,
+      "outTokens": 17,
+      "request": "08ac5e286dd8fb0b84b2baa438cb90c940c6cd8a7a6dd2ae82664e8bdc2a0556"
+    },
+    {
+      "id": "E3",
+      "raw": "{\"state\":\"incident\",\"quote\":\"起摆时用手推了一把才松开。\"}",
+      "finish": "stop",
+      "ms": 264.9,
+      "inTokens": 257,
+      "outTokens": 19,
+      "request": "eb7916a627ab1037fb4369b64841b8867ab1be63d16b6b8f7e6f877dab39ab47"
+    },
+    {
+      "id": "E4",
+      "raw": "{\"state\":\"uncertain\",\"quote\":\"甲说秒表中途停过，乙说一直在走\"}",
+      "finish": "stop",
+      "ms": 299.3,
+      "inTokens": 261,
+      "outTokens": 22,
+      "request": "19a1302cebd0ab183e7871ae752ecd0e128b1b2695d51a874d204e66b3b45fb5"
+    },
+    {
+      "id": "E5",
+      "raw": "{\"state\":\"clear\",\"quote\":\"这一次没有提前停表，完整计了二十次。\"}",
+      "finish": "stop",
+      "ms": 296.2,
+      "inTokens": 260,
+      "outTokens": 21,
+      "request": "666fb9ebba14c9d6d0cf614b6c64d8beb5ca0aa48f5f3dd1abfea706ef097398"
+    },
+    {
+      "id": "F1",
+      "raw": "{\"state\":\"clear\",\"quote\":\"已核对录像，计时区间正确\"}",
+      "finish": "stop",
+      "ms": 236.8,
+      "inTokens": 256,
+      "outTokens": 16,
+      "request": "c14f56cb190121fcc8af542ccc87ad9ba8eca2d32fbefe1b511ed45c2715b4a8"
+    },
+    {
+      "id": "F2",
+      "raw": "{\"state\":\"incident\",\"quote\":\"这轮没有碰架，但计时中途底座被挪动了\"}",
+      "finish": "stop",
+      "ms": 317.2,
+      "inTokens": 262,
+      "outTokens": 23,
+      "request": "47d51d5b9f49ae2cf1effad104cc22dda3aa9fd42252dcdca880b8d28b46fe78"
+    },
+    {
+      "id": "F3",
+      "raw": "{\"state\":\"uncertain\",\"quote\":\"记录员写了个问号，暂时找不到本人\"}",
+      "finish": "stop",
+      "ms": 285,
+      "inTokens": 259,
+      "outTokens": 20,
+      "request": "7351fdb1c2777e3754a9f084c6ef0aa5fcafaee88249abc32ce54ed351e424d4"
+    },
+    {
+      "id": "F4",
+      "raw": "{\"state\":\"clear\",\"quote\":\"上次秒表中途停过，换新表后这一次一切正常\"}",
+      "finish": "stop",
+      "ms": 313.2,
+      "inTokens": 263,
+      "outTokens": 23,
+      "request": "f25b78718b3b2a3217bd89f99538695b1f4f0186c01aad7c3297d15218ccc3d0"
+    },
+    {
+      "id": "F5",
+      "raw": "{\"state\":\"incident\",\"quote\":\"多摆了一个来回才按停表，表格仍写二十\"}",
+      "finish": "stop",
+      "ms": 334,
+      "inTokens": 262,
+      "outTokens": 23,
+      "request": "ddcf8d269a6574e42accc3f3e1a96304ff2e4eae3c24b25d9608306f1991d38c"
+    }
+  ],
+  "acquired": 30,
+  "released": 30,
+  "endUTC": "2026-12-24T07:27:04.280Z"
+}

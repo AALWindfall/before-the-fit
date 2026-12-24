@@ -1,0 +1,10 @@
+{
+  "cohort": "custom",
+  "locked": {
+    "spark.mjs": "d44543b319d961477ea8bbb3fd2e314318d0e1563126f0f24d77bff7c99859e2",
+    "records.mjs": "71875b00760401a46637bc560b37349f35a4e0d3cf4c7868af9e04a5d8a9ad15",
+    "capture.mjs": "b82b059cd30ae42db321cc3bd4a13a2b779bd2da04d0f280f17ff1af71891f4d",
+    "trials.csv": "d78b94c9fac9bd71ec2203a0323ee3087590c1a30f3d6f8f3ece10596c46c204"
+  },
+  "utc": "2026-12-24T07:09:45.043Z"
+}
