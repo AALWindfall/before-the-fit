@@ -1,0 +1,68 @@
+{
+  "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+  "empty": {
+    "stage": "headers-only",
+    "published": [
+      {
+        "path": "Before-the-Fit.xlsx",
+        "size": 5424
+      }
+    ],
+    "continue": true,
+    "feedback": "Delivery check:\n- Every sheet in Before-the-Fit.xlsx has at most one row. Add data if it has only headers. If one row is the complete result, explain that in your reply. Correct it, regenerate the file at the same path, and publish it with artifact.",
+    "independent": [
+      "Every sheet in Before-the-Fit.xlsx has at most one row. Add data if it has only headers. If one row is the complete result, explain that in your reply."
+    ]
+  },
+  "repaired": {
+    "stage": "same-path-repair",
+    "published": [
+      {
+        "path": "Before-the-Fit.xlsx",
+        "size": 20621
+      }
+    ],
+    "continue": false,
+    "feedback": null,
+    "independent": [
+      null
+    ]
+  },
+  "altered": {
+    "stage": "changed-choice",
+    "published": [
+      {
+        "path": "Before-the-Fit.xlsx",
+        "size": 20621
+      }
+    ],
+    "continue": false,
+    "feedback": null,
+    "independent": [
+      null
+    ],
+    "domain": "Different export in xl/worksheets/sheet2.xml"
+  },
+  "fresh": {
+    "stage": "fresh-final",
+    "published": [
+      {
+        "path": "Before-the-Fit.xlsx",
+        "size": 20621
+      }
+    ],
+    "continue": false,
+    "feedback": null,
+    "independent": [
+      null
+    ]
+  },
+  "valid": {
+    "parts": 12,
+    "rows": 30,
+    "version": 1,
+    "seal": "81f9cf89ab80b75c9d8322b7e2604915d58af6b2ea604aced385822db3314194"
+  },
+  "book": "9e1d14e8b6295a563e60e0383358976f4d6af8fd835446c49e0bf40cf10bc7dd",
+  "receipt": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32"
+}
