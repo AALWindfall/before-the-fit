@@ -1,0 +1,2055 @@
+{
+  "env": {
+    "platform": "win32",
+    "os": "10.0.26100",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "ramGiB": 31.4,
+    "gpu": "Vulkan0: NVIDIA GeForce RTX 5060 Laptop GPU",
+    "node": "v24.22.1",
+    "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+    "build": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+    "weights": {
+      "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+      "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+      "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+    },
+    "settings": {
+      "contextWindow": 4096,
+      "outputTokenLimit": 120,
+      "threads": 4,
+      "device": "Vulkan0",
+      "gpuLayers": 99,
+      "idleSeconds": 300,
+      "kvCache": "f16",
+      "generationAcceleration": false
+    },
+    "generation": {
+      "temperature": 0,
+      "seed": 1207,
+      "max_tokens": 104,
+      "stream": false,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "reasoning_effort": "none"
+      }
+    },
+    "startedMs": 2087.8
+  },
+  "rows": [
+    {
+      "id": "U001",
+      "task": "check",
+      "raw": "{\"quote\":\"第4趟夹子一松线往下溜了一截，L=80 cm是刚开始量的。\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 304.5,
+      "inTokens": 348,
+      "outTokens": 31,
+      "request": "9ba0ba615c1e85c024ad22d31a3b2db1f5c816c27f65962449a92185fd4f3fe1"
+    },
+    {
+      "id": "U002",
+      "task": "check",
+      "raw": "{\"quote\":\"没清零，接着38.06计的，总数直接填了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 220.8,
+      "inTokens": 342,
+      "outTokens": 25,
+      "request": "ba8fdb5097e1f46e01ed7c2154fd012a8e2f9b4933c1598b3d2f343a4eb16332"
+    },
+    {
+      "id": "U003",
+      "task": "check",
+      "raw": "{\"quote\":\"16数两遍，实摆21，填20\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 201.9,
+      "inTokens": 340,
+      "outTokens": 23,
+      "request": "6cf41d3f03be936fd97749074ef15b3603dd35f8ddce4b009a93c4b22f513231"
+    },
+    {
+      "id": "U004",
+      "task": "check",
+      "raw": "{\"quote\":\"20还是21？老师过来说话那阵数乱了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 202.2,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "c2ae6e54a7b99283a17dad8bd3d8a25edb5bef92e3828ecfd1b4c5112a0502b0"
+    },
+    {
+      "id": "U005",
+      "task": "check",
+      "raw": "{\"quote\":\"我们和右边组的球在半道碰了一次，两个都弹开了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 211,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "d3d1b080b4b8b66f846cdf8b634fcec74da9523cf745eba22c0820b476baec9f"
+    },
+    {
+      "id": "U006",
+      "task": "check",
+      "raw": "{\"quote\":\"松手好像顺势带了一下球，自己没看清\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 177.1,
+      "inTokens": 337,
+      "outTokens": 20,
+      "request": "ed262f97e946eb691f82d78bc7cbbfd4b2ecf278933f3e1413ad290e69010c41"
+    },
+    {
+      "id": "U007",
+      "task": "check",
+      "raw": "{\"quote\":\"漏数了？小杨说的是隔壁还是咱们这桌\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 191.4,
+      "inTokens": 338,
+      "outTokens": 21,
+      "request": "a8c5990128387dd0fbb9851c426315ab0a0713309d76c906b94b73e8d8e679da"
+    },
+    {
+      "id": "U008",
+      "task": "check",
+      "raw": "{\"quote\":\"多摆了一个才停，中间还有一次撞到铁架\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 195.2,
+      "inTokens": 343,
+      "outTokens": 22,
+      "request": "6906840932d61cf303a51e2772554aee606e50ce589e14d99fdd85f6c4e4af3f"
+    },
+    {
+      "id": "U009",
+      "task": "check",
+      "raw": "{\"quote\":\"袖子差点扫到摆线，缩手及时，留着一道缝\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 229,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "9a3ed2e59c3e01d462316a5e0b85330bbaddc79f0c20389b008c62c1d6c0a778"
+    },
+    {
+      "id": "U010",
+      "task": "check",
+      "raw": "{\"quote\":\"这组从头到尾都OK\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 157.2,
+      "inTokens": 333,
+      "outTokens": 16,
+      "request": "e82d492e15956153da7f7ae559256d04ac42d7eb10e52e986be3254965af1af1"
+    },
+    {
+      "id": "U011",
+      "task": "check",
+      "raw": "{\"quote\":\"这一把有点说不上来，感觉哪儿不太对。\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 191.2,
+      "inTokens": 338,
+      "outTokens": 21,
+      "request": "27e7e3f9fed69a31e9991cdb138a346f5a4445322eda8ee8bb7f321a5429ce61"
+    },
+    {
+      "id": "U012",
+      "task": "check",
+      "raw": "{\"quote\":\"摆完15个，N写的15，旁边的20是原计划。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 230.6,
+      "inTokens": 344,
+      "outTokens": 27,
+      "request": "e3060eb6c52e058ac117d06d4126dbc872ce90babc31b3fb035b12b45f6ea81d"
+    },
+    {
+      "id": "U013",
+      "task": "check",
+      "raw": "{\"quote\":\"不知道碰到了没\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 139.8,
+      "inTokens": 346,
+      "outTokens": 13,
+      "request": "b8ea03a67b75cb7a8a2b3d13a0fdd8fae9f29d2e643c7f0d6ffd23d7a5ea6fb6"
+    },
+    {
+      "id": "U014",
+      "task": "check",
+      "raw": "{\"quote\":\"等小蒋回来补过程，我只抄到结果\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 202.3,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "2e3a20eec84bd3b6d78877cd9609ad901b2403858aeac76175d36c23f4259315"
+    },
+    {
+      "id": "U015",
+      "task": "check",
+      "raw": "{\"quote\":\"是提醒别中途去扳架子，还是有人真扳了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 209,
+      "inTokens": 347,
+      "outTokens": 22,
+      "request": "2c7d27943360ee52f941df2998de4f9d056b6c30ff663c79ca796bcd49c2c301"
+    },
+    {
+      "id": "U016",
+      "task": "check",
+      "raw": "{\"quote\":\"正常。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 137,
+      "inTokens": 328,
+      "outTokens": 11,
+      "request": "4d498b44ffc8583a20b8cc07a52c4fc90e82c5d4cc499fd8a2d649a3f8881f87"
+    },
+    {
+      "id": "U017",
+      "task": "check",
+      "raw": "{\"quote\":\"停晚了没？\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 137.2,
+      "inTokens": 330,
+      "outTokens": 13,
+      "request": "6498df0ff851df64efbdb08d0238668c10a7136fe84cfbcb33396e3f52d3df0a"
+    },
+    {
+      "id": "U018",
+      "task": "check",
+      "raw": "{\"quote\":\"第12下表掉桌上，撞到清零键，只计到后半截\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 229.9,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "3d4314629beb05e0c5db01e843fab32d6f1865d8aa1d246b520b7ebcc73b123b"
+    },
+    {
+      "id": "U019",
+      "task": "check",
+      "raw": "{\"quote\":\"N抄串了，本趟做的40，拿了前一趟的30写上去\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 262,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "710be3f6a2ff7f4dde4332a89455a4e67a8f4a9573e13aee9c8ec89880312cff"
+    },
+    {
+      "id": "U020",
+      "task": "check",
+      "raw": "{\"quote\":\"11号表，这回中途那个数像是卡了，不知道是显示还是计时\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 233.3,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "3edee9fe627ae668d12c2adce62d116ba0c41b34cf408448e7401dd3c46d6b2a"
+    },
+    {
+      "id": "U021",
+      "task": "check",
+      "raw": "{\"quote\":\"碰杆？\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 142.5,
+      "inTokens": 331,
+      "outTokens": 12,
+      "request": "9b6af3bad6009508f4ce19e78e96ee587439e26df520317098b2f90b03a622a8"
+    },
+    {
+      "id": "U022",
+      "task": "check",
+      "raw": "{\"quote\":\"刚才手抖了一下，会不会碰到暂停键了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 211.1,
+      "inTokens": 336,
+      "outTokens": 19,
+      "request": "076a56a98ff1ab0afa03b08c21125edb4999f63481338681f1553df5395199a7"
+    },
+    {
+      "id": "U023",
+      "task": "check",
+      "raw": "{\"quote\":\"隔壁喊停差点跟着按，等自己这边数到25才按下去\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 244.5,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "ec95063911efdc0797ac26406ed556b884b63333d8fd52f9bc3caf505d46922b"
+    },
+    {
+      "id": "U024",
+      "task": "check",
+      "raw": "{\"quote\":\"50个，十个一组，五组点齐\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 200.4,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "e95d3ddcedebd46e37acbc0eee7985c58e363c416e75404d46288faf95442ab4"
+    },
+    {
+      "id": "U025",
+      "task": "check",
+      "raw": "{\"quote\":\"有次蹭到了那摞书，前后两次都是37秒多，分不出来\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 262.7,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "92d7cb886ee59add86e5f9a14991c97b814b426d797865712b43e4d26b03a1a6"
+    },
+    {
+      "id": "U026",
+      "task": "check",
+      "raw": "{\"quote\":\"线跟立杆这回有空隙了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 169.9,
+      "inTokens": 346,
+      "outTokens": 17,
+      "request": "3468a4a8e506481365d7fb7e7355db37230451c2dd0e00fce42dc033bff378b2"
+    },
+    {
+      "id": "U027",
+      "task": "check",
+      "raw": "{\"quote\":\"剩五六个的时候桌底被我膝盖撞了一下，架子跟着抖了两下。\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 232.8,
+      "inTokens": 343,
+      "outTokens": 26,
+      "request": "25ad04a0281bad1797cf9a508f83d0c0658230ce808e2370840b213a4caa6915"
+    },
+    {
+      "id": "U028",
+      "task": "check",
+      "raw": "{\"quote\":\"球撞挡板那下已经停表了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 173.9,
+      "inTokens": 344,
+      "outTokens": 18,
+      "request": "9ff3870d29f80e23c2b1e13d28f4179626ac488c3182f3702f6dc50b3e0355a5"
+    },
+    {
+      "id": "U029",
+      "task": "check",
+      "raw": "{\"quote\":\"写的是那一刻的时间还是后面还在走的大数？\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 198,
+      "inTokens": 344,
+      "outTokens": 20,
+      "request": "d1881157965c01d18355435889d03bd943545acdb69e22e5ed6be59657af59d1"
+    },
+    {
+      "id": "U030",
+      "task": "check",
+      "raw": "{\"quote\":\"上把停晚了，这把一到30就停\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 198.8,
+      "inTokens": 339,
+      "outTokens": 21,
+      "request": "7bef98b0277a2e2c44b7e2a979b19218d7adcbdee4e08b59d4d6fdadbc41696d"
+    },
+    {
+      "id": "U031",
+      "task": "check",
+      "raw": "{\"quote\":\"换人时第10个来回俩人都算了，合起来按20交的\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 243.3,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "1148dc6f2255eaf67b85b0edc1ad1efe867c65b20ffa88328746c8b61469804a"
+    },
+    {
+      "id": "U032",
+      "task": "check",
+      "raw": "{\"quote\":\"正式这次两样都核过，没问题\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 177.9,
+      "inTokens": 346,
+      "outTokens": 18,
+      "request": "cea55805a93b6f705600b0f8ddb47d2afa40fc2c8d678d7a367365906b186a9b"
+    },
+    {
+      "id": "U033",
+      "task": "check",
+      "raw": "{\"quote\":\"19或20，没对上\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 176.9,
+      "inTokens": 335,
+      "outTokens": 18,
+      "request": "1cd16cbae305346c4d0fb0543890aa313a12f76d6874a20d8297efd9091d0efe"
+    },
+    {
+      "id": "U034",
+      "task": "check",
+      "raw": "{\"quote\":\"量角器边上有个小印，像让球打的，也可能是上节课留下来的\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 240.7,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "b5a2e4c078610b14c8173f2bd9858ae45c8bb040132dbd452779478ebe53ad90"
+    },
+    {
+      "id": "U035",
+      "task": "check",
+      "raw": "{\"quote\":\"起表前看着归到00.00，开停也都对上了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 235.7,
+      "inTokens": 348,
+      "outTokens": 26,
+      "request": "279791c87466204c588db0cef37e3b8118d4b116fe7a4e2fa749697e3bf13338"
+    },
+    {
+      "id": "U036",
+      "task": "check",
+      "raw": "{\"quote\":\"从第2次起线一直擦立杆\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 185.6,
+      "inTokens": 336,
+      "outTokens": 19,
+      "request": "342ca8ba47597e5207c3856891ec52063806755af867ff18b57eb126032329ee"
+    },
+    {
+      "id": "U037",
+      "task": "check",
+      "raw": "{\"quote\":\"手指在上面夹着线把它往外挪了挪\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 179,
+      "inTokens": 340,
+      "outTokens": 19,
+      "request": "f28f8e8f9048861322e7fde90a2c747fdf510a0226a9c3b686c506692cbaae44"
+    },
+    {
+      "id": "U038",
+      "task": "check",
+      "raw": "{\"quote\":\"计数器有一回按下去没听到咔哒，不晓得记上没有\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 205.3,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "008de33c795ee95c4b87009206b1798c3314263b39ee9554d2bebf229b9a5b7c"
+    },
+    {
+      "id": "U039",
+      "task": "check",
+      "raw": "{\"quote\":\"从左到右算一个，右到左又算一个，数满20就按20个全振动写了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 292.3,
+      "inTokens": 353,
+      "outTokens": 35,
+      "request": "68598b14db2ab961f9c91693104af96886c1e7006eedfd50d85397be54cecea9"
+    },
+    {
+      "id": "U040",
+      "task": "check",
+      "raw": "{\"quote\":\"过中线开表这下不算，随后双向过线都记，第30次停，N也填30\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 284.9,
+      "inTokens": 352,
+      "outTokens": 34,
+      "request": "c483cb00d7084ddaadf8335d69d18cd648a47301b84b1c13ebaba763d48f016d"
+    },
+    {
+      "id": "U041",
+      "task": "check",
+      "raw": "{\"quote\":\"重测的纸和头一回夹一起了，哪张是按错表的记不住\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 251.5,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "200a51a1b212f8e7f11de9532dcdf972c36b92bfebd9de5e71af741c6a2531c1"
+    },
+    {
+      "id": "U042",
+      "task": "check",
+      "raw": "{\"quote\":\"摆幅小下去，他拿笔帽拨了一下，让它接着摆\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 214.1,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "60362ab60be1953f7d647ba696675c6662876d7ed9d20747710308eae847f4a7"
+    },
+    {
+      "id": "U043",
+      "task": "check",
+      "raw": "{\"quote\":\"表归零没？都没留意\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 164.7,
+      "inTokens": 333,
+      "outTokens": 16,
+      "request": "1689244fdb377facb54a0ac265551699855ffeb533f1a9e492a6a08116098ec1"
+    },
+    {
+      "id": "U044",
+      "task": "check",
+      "raw": "{\"quote\":\"手确实往前送了一下\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 143.9,
+      "inTokens": 349,
+      "outTokens": 14,
+      "request": "61bfdffa11956be24455e65f5301cc74bc83045cb6349a49bae87dba90444da3"
+    },
+    {
+      "id": "U045",
+      "task": "check",
+      "raw": "{\"quote\":\"同桌开晚了一拍是肯定的，球挨没挨标尺倒真没看清\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 234.6,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "3f5c14fa113f70d5ee9aa6b4533fb1b655f18fc8c8c9751ce182d6dcafe2e860"
+    },
+    {
+      "id": "U046",
+      "task": "check",
+      "raw": "{\"quote\":\"最后点头没看到，凭球的位置停的，跟他是不是一个点不清楚\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 214.8,
+      "inTokens": 343,
+      "outTokens": 25,
+      "request": "2f3d204abf437a32809721ac45bedb8b3d0998582ea79eafb938831e903b674a"
+    },
+    {
+      "id": "U047",
+      "task": "check",
+      "raw": "{\"quote\":\"第一次过白线作起点，过20个整周期停，视频核过。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 235.7,
+      "inTokens": 345,
+      "outTokens": 28,
+      "request": "0255388c2ef89aafa484dfcba39590079b4ebf6e9927ef46503fbf87f3d505ef"
+    },
+    {
+      "id": "U048",
+      "task": "check",
+      "raw": "{\"quote\":\"放小球的手往前送了一点，这遍就这么计下来的\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 194.6,
+      "inTokens": 339,
+      "outTokens": 21,
+      "request": "02463830a66139b936af6c22a2530c3953cf444ca2b769e150e4a29ed8634a0a"
+    },
+    {
+      "id": "U049",
+      "task": "check",
+      "raw": "{\"quote\":\"我起晚了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 149.7,
+      "inTokens": 346,
+      "outTokens": 12,
+      "request": "7ffc30ec40060066c035012c9750a98e8c44d46176c7dec0e90d3bf6a73cd8cc"
+    },
+    {
+      "id": "U050",
+      "task": "check",
+      "raw": "{\"quote\":\"停表前球就磕挡板了，最后一个来回还没完\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 207.9,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "c0e07b09050381504e68ef732deef2de6133a3532a830daa346606ed3e6d371a"
+    },
+    {
+      "id": "U051",
+      "task": "check",
+      "raw": "{\"quote\":\"摆完30个还在原位，线没滑\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 190.5,
+      "inTokens": 345,
+      "outTokens": 20,
+      "request": "d376c7cdea9eed70e2ee1f411be35fc181d8a6b65c7bfe99d0dfa18fa23e2a1e"
+    },
+    {
+      "id": "U052",
+      "task": "check",
+      "raw": "{\"quote\":\"最后多摆一趟才停\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 157.8,
+      "inTokens": 346,
+      "outTokens": 15,
+      "request": "264fc9806d613334ad20c3c1a138a5ae0bbf6203dd293599fb290474330ab201"
+    },
+    {
+      "id": "U053",
+      "task": "check",
+      "raw": "{\"quote\":\"第3组像是多画一笔\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 179.4,
+      "inTokens": 333,
+      "outTokens": 16,
+      "request": "69cc10961e6bd75df39aac7721ca2a57ad71867a9553e83b44244fb07f6f5b0c"
+    },
+    {
+      "id": "U054",
+      "task": "check",
+      "raw": "{\"quote\":\"数到30他冲我点头，我看成还要等，过了一拍才掐掉。\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 237.8,
+      "inTokens": 346,
+      "outTokens": 29,
+      "request": "c2c425e827a5a7ebbc659d69014dd89bcdfee8d3344250ecfbcb6603fe669fdd"
+    },
+    {
+      "id": "U055",
+      "task": "check",
+      "raw": "{\"quote\":\"球到尺边那儿听着有一声\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 175.3,
+      "inTokens": 340,
+      "outTokens": 17,
+      "request": "6678d6af0d14edb670913238fe317c1e80f79cdc4cefe3ef00cb4368c39f8327"
+    },
+    {
+      "id": "U056",
+      "task": "check",
+      "raw": "{\"quote\":\"左端转向处起止，都对上了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 168.5,
+      "inTokens": 335,
+      "outTokens": 18,
+      "request": "114125118f0007b434817f9777b1b979ac279b701fb124d359c0c1f4ff370dd2"
+    },
+    {
+      "id": "U057",
+      "task": "check",
+      "raw": "{\"quote\":\"从0还是从1起的忘了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 155.9,
+      "inTokens": 346,
+      "outTokens": 16,
+      "request": "34ae989ae3cb740f0e8df396b811cdf1927398416617a120deadc2cb4a6d5776"
+    },
+    {
+      "id": "U058",
+      "task": "check",
+      "raw": "{\"quote\":\"接下去那声对不对没再核\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 178.5,
+      "inTokens": 345,
+      "outTokens": 18,
+      "request": "fcd5019ac778f9f978cd9aeccedf866ee54659c5b629c324f8ec99438d0f8b25"
+    },
+    {
+      "id": "U059",
+      "task": "check",
+      "raw": "{\"quote\":\"无异常\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 141.7,
+      "inTokens": 328,
+      "outTokens": 11,
+      "request": "f2dd8bb3cf849e6e76abd99aa4a4ebefe569724c9ff089d7823665919b17eaf1"
+    },
+    {
+      "id": "U060",
+      "task": "check",
+      "raw": "{\"quote\":\"L=0.800 m，20个，35.91 s。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 251.1,
+      "inTokens": 346,
+      "outTokens": 29,
+      "request": "2247f089f4d8b2d3262c6809e745f1a67ba1bdd3b619c5d6afdcaf81ebca8517"
+    },
+    {
+      "id": "U061",
+      "task": "check",
+      "raw": "{\"quote\":\"末次按分段没按停，抄的是上面还在走的总时间\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 206.3,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "b9d24d86d49fb50a61c366bd43f192fc2e3c2403b8800c1c8882ec475bce9a3a"
+    },
+    {
+      "id": "U062",
+      "task": "check",
+      "raw": "{\"quote\":\"第20个还差半程，他伸手就把球攥住了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 213.3,
+      "inTokens": 343,
+      "outTokens": 25,
+      "request": "0355a3b03c1a1e4b2a7f9f7f9787d98e76f39d465de2c6cfb8ede5bc0ab663ac"
+    },
+    {
+      "id": "U063",
+      "task": "check",
+      "raw": "{\"quote\":\"球有点跑偏，我用手把方向顺回来了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 186.7,
+      "inTokens": 340,
+      "outTokens": 20,
+      "request": "a86153d2aeb03f6514c10f5cfac62e3e204270d2585777b55802225aee415732"
+    },
+    {
+      "id": "U064",
+      "task": "check",
+      "raw": "{\"quote\":\"练的哪一回开表弄错了记不清，正式这回换了人，按得挺准\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 246.3,
+      "inTokens": 347,
+      "outTokens": 29,
+      "request": "ac8a570eabcc5adb716d768adb515fe8d0ee6b69d1418c4290b9e8a80b6140c9"
+    },
+    {
+      "id": "U065",
+      "task": "check",
+      "raw": "{\"quote\":\"第9个漏记了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 150.7,
+      "inTokens": 332,
+      "outTokens": 15,
+      "request": "9c4b48529080fa8533929c80f9c27daa719689f6c6a42a2ea7d1e84500ac8371"
+    },
+    {
+      "id": "U066",
+      "task": "check",
+      "raw": "{\"quote\":\"同向再过线喊2，喊20停，表格写20周期\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 228.8,
+      "inTokens": 352,
+      "outTokens": 26,
+      "request": "681f582f92d468f9832666cfe6a2f6f8a56fa5e3d1b5f0c1245d734eb47b74ac"
+    },
+    {
+      "id": "U067",
+      "task": "check",
+      "raw": "{\"quote\":\"离杆最近也还隔个指头，没碰。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 199.8,
+      "inTokens": 339,
+      "outTokens": 22,
+      "request": "7a6cacf4013bd392affb0e3f5371bf6724b5af60934bd5b5a92641107c9d7574"
+    },
+    {
+      "id": "U068",
+      "task": "check",
+      "raw": "{\"quote\":\"两头各站一人，只数球回自己这头的次数，核过是25周期。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 255.4,
+      "inTokens": 347,
+      "outTokens": 30,
+      "request": "2284a313d07131c40034841c402279d13cacff8c4cc95e366a9f672e4a88d27b"
+    },
+    {
+      "id": "U069",
+      "task": "check",
+      "raw": "{\"quote\":\"10个一组，四组还是五组来着\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 208.9,
+      "inTokens": 338,
+      "outTokens": 21,
+      "request": "cd2291f01816780f31ca7b5db48aa9325eb57e7e4e96965c93ab4964ce2d1c0f"
+    },
+    {
+      "id": "U070",
+      "task": "check",
+      "raw": "{\"quote\":\"白线被前面同学挡了下，开表凭感觉，可能抢了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 241.6,
+      "inTokens": 343,
+      "outTokens": 25,
+      "request": "7d3f9a61ecceeacf9cfbfb1daad3ae0429f8dc7c28962a08476ce0f85fd1e2cf"
+    },
+    {
+      "id": "U071",
+      "task": "check",
+      "raw": "{\"quote\":\"等我把十喊完才停，确实拖了一点\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 189.1,
+      "inTokens": 345,
+      "outTokens": 20,
+      "request": "a70ee3060cdf7daa611a18237c980e7b1185956288127be16782114f45cbf598"
+    },
+    {
+      "id": "U072",
+      "task": "check",
+      "raw": "{\"quote\":\"练习、正式两张纸弄混了，起晚和漏数是不是都在练习那次？\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 258.7,
+      "inTokens": 345,
+      "outTokens": 28,
+      "request": "73a725f0028ce74e9aa5712453327cac47e3ef28c74620bc3e14a8c41cf42565"
+    },
+    {
+      "id": "U073",
+      "task": "check",
+      "raw": "{\"quote\":\"第三遍，窗边那桌\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 180.4,
+      "inTokens": 334,
+      "outTokens": 16,
+      "request": "021e8851aa99077a3c3fbb839b186f4f707a583685c0f192b2b0b315d3361824"
+    },
+    {
+      "id": "U074",
+      "task": "check",
+      "raw": "{\"quote\":\"撞在一起的是右边那两套，我们这套单独摆完全程\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 212.7,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "8e61272f1937f9c9650cc97b58a31e52a14a4ac4e135fb92e9870f733f769b1a"
+    },
+    {
+      "id": "U075",
+      "task": "check",
+      "raw": "{\"quote\":\"过中线是只数朝门那边还是两边都数了，回忆不起来\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 212.8,
+      "inTokens": 348,
+      "outTokens": 25,
+      "request": "4caa2bba24b2c98f4c2e20c5a12c799fac444bcb6597a8f6ce9bd8238112e949"
+    },
+    {
+      "id": "U076",
+      "task": "check",
+      "raw": "{\"quote\":\"第9个的时候线夹松了，表照走，我俩都忘了接着数\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 243.4,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "dc29bcc0ae319ac577e5283fc9693a448af35b26acda694ee070779c328384a1"
+    },
+    {
+      "id": "U077",
+      "task": "check",
+      "raw": "{\"quote\":\"疑似重数\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 139.9,
+      "inTokens": 329,
+      "outTokens": 12,
+      "request": "12a08695405a827ffdd9d9262026c704c203b0f9d6bc49a4d19fca597c980ad4"
+    },
+    {
+      "id": "U078",
+      "task": "check",
+      "raw": "{\"quote\":\"放的时候推没推没人看见，后面30个数齐了，表也跟上了。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 242.3,
+      "inTokens": 346,
+      "outTokens": 29,
+      "request": "db491f0ed21aef08bec4b6caf536d9b34ac53a6a34f2f9a48a791a7113c77f27"
+    },
+    {
+      "id": "U079",
+      "task": "check",
+      "raw": "{\"quote\":\"t=40.27，开表那下？\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 203.9,
+      "inTokens": 339,
+      "outTokens": 22,
+      "request": "69da3b4bbe2cbc0e014b18a79317756e9d72035b0bb47f671af301e768aaff6a"
+    },
+    {
+      "id": "U080",
+      "task": "check",
+      "raw": "{\"quote\":\"起表向右过最低点，停表过最低点时往哪头忘了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 225,
+      "inTokens": 343,
+      "outTokens": 26,
+      "request": "e95518be71f020d7058638451dbd20a48191321db425e1e9bb9245501995bf20"
+    },
+    {
+      "id": "U081",
+      "task": "check",
+      "raw": "{\"quote\":\"球撞架，这遍从放球到停表都顺\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 207.1,
+      "inTokens": 343,
+      "outTokens": 23,
+      "request": "ea6ce92c5f14494ccdbbe506ea6aade05a328d0309608c3a2de581b50abae075"
+    },
+    {
+      "id": "U082",
+      "task": "check",
+      "raw": "{\"quote\":\"N填30，实摆31个整\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 188,
+      "inTokens": 337,
+      "outTokens": 20,
+      "request": "2977ab7ebd7b49ce6802d7cb13da48266dc77bb7c11d971d1670170482723600"
+    },
+    {
+      "id": "U083",
+      "task": "check",
+      "raw": "{\"quote\":\"都是35.9秒，没断\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 177.2,
+      "inTokens": 354,
+      "outTokens": 18,
+      "request": "5c0adf7f8d8c92f31d4a0c1a391b5e3009d3fffded7cc5a1f6ade6258f1b26e7"
+    },
+    {
+      "id": "U084",
+      "task": "check",
+      "raw": "{\"quote\":\"走完40个单程，表上折成20次全振动\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 223.5,
+      "inTokens": 349,
+      "outTokens": 26,
+      "request": "e31a423b4b4329beb60c0f4ec0d04ca1ecf9bf0f122b29f1758d1c6fec42a3af"
+    },
+    {
+      "id": "U085",
+      "task": "check",
+      "raw": "{\"quote\":\"捡起表看见只有几秒，不确定他是不是已经量完又清过零了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 236.2,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "80145cbf6ca8b7a027f40363f137566434cfbcf4c3d42a741b43ba3000704c21"
+    },
+    {
+      "id": "U086",
+      "task": "check",
+      "raw": "{\"quote\":\"中途误按暂停\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 141.5,
+      "inTokens": 330,
+      "outTokens": 13,
+      "request": "88c31dd4b194d372920b05dad45471ec94824de47c7758166da755e36bb5aee1"
+    },
+    {
+      "id": "U087",
+      "task": "check",
+      "raw": "{\"quote\":\"这行当时标了个星，没人记得啥意思\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 206.7,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "c47e5b20971f510b7fab19fc44b55d654f696bc16235ab4c182ae7e7a95025a0"
+    },
+    {
+      "id": "U088",
+      "task": "check",
+      "raw": "{\"quote\":\"有两个组的摆球撞上了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 153,
+      "inTokens": 340,
+      "outTokens": 15,
+      "request": "b1d423efa128929a0eed9dc8ec4c0f636827252936abdd1fe81973489936fbaa"
+    },
+    {
+      "id": "U089",
+      "task": "check",
+      "raw": "{\"quote\":\"我数成20报停了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 166,
+      "inTokens": 346,
+      "outTokens": 16,
+      "request": "c837048549efd68139e196a8fdd624d3851e843e375099961b603366f4d2d4b7"
+    },
+    {
+      "id": "U090",
+      "task": "check",
+      "raw": "{\"quote\":\"中途补推了一下\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 148,
+      "inTokens": 330,
+      "outTokens": 13,
+      "request": "77623ff1f5af6ff84a54e5737dc624a1a5ec5eb751a29635b942b370d56c7e3d"
+    },
+    {
+      "id": "U091",
+      "task": "check",
+      "raw": "{\"quote\":\"他放手我开表，录像慢放看了是同时的\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 200.9,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "7178d95c5a0c04a5e054cff92d79a15b0a52d21a1227eb285f1742713425377c"
+    },
+    {
+      "id": "U092",
+      "task": "check",
+      "raw": "{\"quote\":\"下面这行38.42就是我起表晚的这次\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 205.7,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "39658a93e3e8840b8d66309513a69224c9061b54cbd0b9164a4ea09f1cb22798"
+    },
+    {
+      "id": "U093",
+      "task": "check",
+      "raw": "{\"quote\":\"第二次碰线\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 135,
+      "inTokens": 351,
+      "outTokens": 12,
+      "request": "eddcc01932d2eb0ec248f7487ad3a504e42529ad0811b9992c2e0637dd7c57ae"
+    },
+    {
+      "id": "U094",
+      "task": "check",
+      "raw": "{\"quote\":\"开停均准\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 142.9,
+      "inTokens": 330,
+      "outTokens": 13,
+      "request": "c768ffad5cb02a25fe53a650d0350be0ae1075b23b423b85ce69308f07c65943"
+    },
+    {
+      "id": "U095",
+      "task": "check",
+      "raw": "{\"quote\":\"50个来回，94.8秒，期间没出状况。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 228.2,
+      "inTokens": 342,
+      "outTokens": 25,
+      "request": "de98e684d9185470781634f5569653ac332e376b4da976016f265b50461442d6"
+    },
+    {
+      "id": "U096",
+      "task": "check",
+      "raw": "{\"quote\":\"摆到一半才把书拿开，拿之前球已经蹭上了，没重来\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 252.7,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "135f2244904b21c0fefe7a9f17c2abbd6f8a289bbdab5520ba3677dd7fed53d6"
+    },
+    {
+      "id": "U097",
+      "task": "check",
+      "raw": "{\"quote\":\"袖子可能扫到线了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 162.3,
+      "inTokens": 333,
+      "outTokens": 16,
+      "request": "58fef26918bbea851f1e7b173eb07ae789a8fdcd84df350ba24d6039db8b2963"
+    },
+    {
+      "id": "U098",
+      "task": "check",
+      "raw": "{\"quote\":\"我和小林有一个开早了，纸上两列没写名字，分不出\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 249.1,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "e75f03fd956b0e274f7045979c0ea9806166ffad624661ce638afec60d67424e"
+    },
+    {
+      "id": "U099",
+      "task": "check",
+      "raw": "{\"quote\":\"都是50趟往返\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 147.6,
+      "inTokens": 348,
+      "outTokens": 14,
+      "request": "ad40a60de79fb88c28779f1ae023a5a1b3487d4cc1bd692557ea4ed22d61cd7d"
+    },
+    {
+      "id": "U100",
+      "task": "check",
+      "raw": "{\"quote\":\"30次最后一下好像按慢了点\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 179,
+      "inTokens": 335,
+      "outTokens": 18,
+      "request": "4effbe1ab2e7f07a63c069da8af7c7650b90b973799032e31100e2954d0ecadc"
+    },
+    {
+      "id": "U101",
+      "task": "check",
+      "raw": "{\"quote\":\"上一遍是球撞了架子，这一遍当时没写情况\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 218.1,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "f2246e046f8ef460c1d89aea474c7408bd38e678471d1e9dfa96e1b4c45513eb"
+    },
+    {
+      "id": "U102",
+      "task": "check",
+      "raw": "{\"quote\":\"起表晚了半拍\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 163,
+      "inTokens": 331,
+      "outTokens": 14,
+      "request": "5a588f1b840db1649e1b9769089e60076363563d853f732c92e5a476808bca1b"
+    },
+    {
+      "id": "U103",
+      "task": "check",
+      "raw": "{\"quote\":\"5+5+5+5，来回数对了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 190.7,
+      "inTokens": 347,
+      "outTokens": 20,
+      "request": "e33afb1aea36dc2f62ed8f59d6a4201c32a7541bc482a1c2b8451e474b13e472"
+    },
+    {
+      "id": "U104",
+      "task": "check",
+      "raw": "{\"quote\":\"做完看线上的记号好像低了点，可能夹头没咬牢\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 214.1,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "331fcdb2380e99383cf60d25d1865cff1de39f4653b7407dd6b65b903e39c7e6"
+    },
+    {
+      "id": "U105",
+      "task": "check",
+      "raw": "{\"quote\":\"绳子这趟绕上夹头旁边的螺丝了，自己又绕开了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 228.7,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "d97b2d0af3bbb9cafbf5a4c8d64910df1a0a8eaecfe9465fb4e973299ee1d85c"
+    },
+    {
+      "id": "U106",
+      "task": "check",
+      "raw": "{\"quote\":\"起点被挡，按准了没？\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 181.1,
+      "inTokens": 335,
+      "outTokens": 18,
+      "request": "dd96ea7f00fbbcf1266eb124f92241b531eb13495ae372176d6a2084716161c9"
+    },
+    {
+      "id": "U107",
+      "task": "check",
+      "raw": "{\"quote\":\"本次漏数1个\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 159.8,
+      "inTokens": 331,
+      "outTokens": 14,
+      "request": "53c1d8885711b794688fbdaf308ac3f39581039031d8fa0bdd33cdfcf1d6e857"
+    },
+    {
+      "id": "U108",
+      "task": "check",
+      "raw": "{\"quote\":\"屏幕黑了一会儿，回来时还在跳，中间暂停过没看清\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 218.6,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "8c01544038108c5545566631995e2cd6ded4fea740b141b61a366e489f7350c7"
+    },
+    {
+      "id": "U109",
+      "task": "check",
+      "raw": "{\"quote\":\"做满20个，表停好才伸手接球\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 194.9,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "5c007b2ba9023ec3e8235649837eb9858d9cd5a1d21aeb98bce0f3a1df38efc3"
+    },
+    {
+      "id": "U110",
+      "task": "check",
+      "raw": "{\"quote\":\"最后还差一截才到最左头就停表了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 211.5,
+      "inTokens": 347,
+      "outTokens": 23,
+      "request": "c3314ae39194c160134e066a48c46d19d409181d149bb2a2079f612945666415"
+    },
+    {
+      "id": "U111",
+      "task": "check",
+      "raw": "{\"quote\":\"我喊十八后嘴快喊成二十，划线的提醒还剩一个，又摆完一个才停，够20\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 286.7,
+      "inTokens": 353,
+      "outTokens": 35,
+      "request": "e01ba1286f8560532b52d70d099aa7430e5ac4a562431cf2076b1673b32b9ce9"
+    },
+    {
+      "id": "U112",
+      "task": "check",
+      "raw": "{\"quote\":\"我没跟完\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 128.9,
+      "inTokens": 332,
+      "outTokens": 12,
+      "request": "166c5646ecee7295598627459b91f8d22463668fdbf5b3d20a5a6262913334c3"
+    },
+    {
+      "id": "U113",
+      "task": "check",
+      "raw": "{\"quote\":\"底座很稳，球和线一路都没挨东西\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 185.7,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "8dfa977f4b0c3640cadb2f7631b80a93717a31a305382e4e5d7b72dd76b27c17"
+    },
+    {
+      "id": "U114",
+      "task": "check",
+      "raw": "{\"quote\":\"球撞架，我一慌把表也停早了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 192.2,
+      "inTokens": 346,
+      "outTokens": 21,
+      "request": "2021b297c70c9d097b751e844317d7aad10126f30b1cbe5ac33260d74e9e89c9"
+    },
+    {
+      "id": "U115",
+      "task": "check",
+      "raw": "{\"quote\":\"有人把“起表晚”写在两行中间，问了一圈也没对上是哪遍\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 238.7,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "eece37e310206fafc73cebc330ddde9ee961b3106c389ea8bd382ccaf69b110d"
+    },
+    {
+      "id": "U116",
+      "task": "check",
+      "raw": "{\"quote\":\"喊停时按了一下没停，第二下才停住，抄的第二下的数\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 232.1,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "dbee0617c749a33b5c6df77f6fd9264884451c6e28dcb2e031f9138501e0b763"
+    },
+    {
+      "id": "U117",
+      "task": "check",
+      "raw": "{\"quote\":\"没推，30个全数到了，表也跟上了。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 207.7,
+      "inTokens": 341,
+      "outTokens": 24,
+      "request": "61992ac0f75aa65c6359ec084e45ebdda2a1f22891a1cf5e7259bbb62d23f5f8"
+    },
+    {
+      "id": "U118",
+      "task": "check",
+      "raw": "{\"quote\":\"挪开才松手，来回都没擦尺\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 178.1,
+      "inTokens": 344,
+      "outTokens": 19,
+      "request": "b39a35359860aa9f9c373b89f026ae794b137dcea5192eaa452dd66f3096aaa0"
+    },
+    {
+      "id": "U119",
+      "task": "check",
+      "raw": "{\"quote\":\"一到位就按了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 145,
+      "inTokens": 346,
+      "outTokens": 14,
+      "request": "8e272530c1d4f3d6cf323aba25af79ce2e12e3d02a3178cd2476dd4bd699b689"
+    },
+    {
+      "id": "U120",
+      "task": "check",
+      "raw": "{\"quote\":\"开表可能晚了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 141.9,
+      "inTokens": 347,
+      "outTokens": 13,
+      "request": "2d2203f6b150a4d491571266e0c0f56e1b9ec985b233600a241f01d51d89382b"
+    },
+    {
+      "id": "U121",
+      "task": "check",
+      "raw": "{\"quote\":\"袖口贴得很近，不敢说有没有蹭线\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 182.7,
+      "inTokens": 343,
+      "outTokens": 20,
+      "request": "1e74b5755057b3f6487e02e9436ee8bf5fc564e5eadb5523b0f881fd2cffb87d"
+    },
+    {
+      "id": "U122",
+      "task": "check",
+      "raw": "{\"quote\":\"有一回临时改成15个了，好像是这次，N一列全写了20\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 249,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "7b5fc9a5b69f833592a4c16b1a2974e00175f96ab9ab514e74374261ec73f7ec"
+    },
+    {
+      "id": "U123",
+      "task": "check",
+      "raw": "{\"quote\":\"这把停表晚了约0.4 s\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 192.5,
+      "inTokens": 337,
+      "outTokens": 19,
+      "request": "5385ab86597d1bfa136adcc6d255b6dc9f8daf43bb7e8fd56f3a70122f07dcb1"
+    },
+    {
+      "id": "U124",
+      "task": "check",
+      "raw": "{\"quote\":\"支架松动、晃\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 139,
+      "inTokens": 330,
+      "outTokens": 13,
+      "request": "aa1d420273d4a806d2c49faeff523ccab492f483bb9a291b3227046dcc0e854f"
+    },
+    {
+      "id": "U125",
+      "task": "check",
+      "raw": "{\"quote\":\"差点打到量角器，还好没挨着\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 190.6,
+      "inTokens": 337,
+      "outTokens": 19,
+      "request": "779b9653d842a41ad5cb4da03e08f8272c46e2f3a52931a2258b70945047335c"
+    },
+    {
+      "id": "U126",
+      "task": "check",
+      "raw": "{\"quote\":\"分开数的，他数完前十，我从下一个算，后十也齐了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 218.5,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "e06aaeded4eba9e173972c775eadf0c2c558c995552585c8e78b39bd19c575c3"
+    },
+    {
+      "id": "U127",
+      "task": "check",
+      "raw": "{\"quote\":\"第3趟，后排挤桌，底座挪了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 199.8,
+      "inTokens": 337,
+      "outTokens": 20,
+      "request": "95013d52ed32a7aa685c382afc582dccedcb1d26fc48c4e5d108ac6468b5d9e5"
+    },
+    {
+      "id": "U128",
+      "task": "check",
+      "raw": "{\"quote\":\"我去拿纸那会儿他们好像把球接住又放了一次\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 204.5,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "917f289c0789cbe0286084c042af5bae6085c71d50c6e765484d475a9fdb0f8a"
+    },
+    {
+      "id": "U129",
+      "task": "check",
+      "raw": "{\"quote\":\"这遍没把开表后第一个完整往返算进去，第二个往返才报一\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 237.6,
+      "inTokens": 345,
+      "outTokens": 27,
+      "request": "e91e16f40993bbf454b27349219f4f6bbc3ebd71f0e87ff02ac972f06f675c4f"
+    },
+    {
+      "id": "U130",
+      "task": "check",
+      "raw": "{\"quote\":\"搭档把快滑下来的铁夹往上提了点，表没停\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 201.1,
+      "inTokens": 347,
+      "outTokens": 23,
+      "request": "4f244797cdd31e38b9b1d105c857c00d21e3393d6083a68605b6d2abae3b9eb9"
+    },
+    {
+      "id": "U131",
+      "task": "check",
+      "raw": "{\"quote\":\"全程未碰挡板\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 143.2,
+      "inTokens": 330,
+      "outTokens": 13,
+      "request": "3377e856d9f6dd7dea005b2951ea1ff1d0a49eb8c129dd6c22abcd6acdcdb36a"
+    },
+    {
+      "id": "U132",
+      "task": "check",
+      "raw": "{\"quote\":\"计数器哪一下跳了两格没记住，显示25，实摆24\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 227.5,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "1aa171edaa253808f306174f3cf04ca53e68094f83aa86435fa95db1c6b3b005"
+    },
+    {
+      "id": "U133",
+      "task": "check",
+      "raw": "{\"quote\":\"刚才这一轮数到一半架子让人撞动了，我还跟着漏了两个\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 219.6,
+      "inTokens": 343,
+      "outTokens": 25,
+      "request": "d3b1960fc86525509828274ea777661c57bab162c0a4ba46e157f443b1200eee"
+    },
+    {
+      "id": "U134",
+      "task": "check",
+      "raw": "{\"quote\":\"真只有29个来回，我按30个填的\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 204.4,
+      "inTokens": 344,
+      "outTokens": 23,
+      "request": "d34b14e563cbb4bda1d4d742c13fe800805c97dba82a2a96329dedbff2f513e1"
+    },
+    {
+      "id": "U135",
+      "task": "check",
+      "raw": "{\"quote\":\"架子在晃？我从侧面看有点像\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 179.6,
+      "inTokens": 336,
+      "outTokens": 18,
+      "request": "2f0a92d89d51e244cdb44f899d15043418efd2a5b2f061a5114ac23d72a888fa"
+    },
+    {
+      "id": "U136",
+      "task": "check",
+      "raw": "{\"quote\":\"计数没问题，20整。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 166,
+      "inTokens": 333,
+      "outTokens": 16,
+      "request": "b47c2b1253f464dc6fb25143c6938fb0800af4c13d21eeab0c5d6ca7aceaee3d"
+    },
+    {
+      "id": "U137",
+      "task": "check",
+      "raw": "{\"quote\":\"中间少走两秒多\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 152.8,
+      "inTokens": 347,
+      "outTokens": 15,
+      "request": "adc0c0d3c435db7c017c7a97c56a345466553a6edf3690744332eaca602e88ca"
+    },
+    {
+      "id": "U138",
+      "task": "check",
+      "raw": "{\"quote\":\"后排在搬桌子，咱这副架子是不是也让他们碰动了？没看准。\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 250.8,
+      "inTokens": 345,
+      "outTokens": 28,
+      "request": "012d2c82dd4ec74f72738e9f17d58bd89cfefc244a951f05c556fe7a1712b444"
+    },
+    {
+      "id": "U139",
+      "task": "check",
+      "raw": "{\"quote\":\"数岔了一次，末了又没按住表\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 185.5,
+      "inTokens": 345,
+      "outTokens": 19,
+      "request": "2779c0597fae3305494d9e5914aa321d7cd4248366ce2980ca4e8a748eb94bc5"
+    },
+    {
+      "id": "U140",
+      "task": "check",
+      "raw": "{\"quote\":\"后排搬桌子看着挺吓人，咱这桌没挨着，架子也一直稳\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 259.4,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "ed27ac6811bb3aa98d1e2801d98565defe1df6789a758ba99ac71c2d69b36dbd"
+    },
+    {
+      "id": "U141",
+      "task": "check",
+      "raw": "{\"quote\":\"开和停都齐，球也没挨着标尺\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 192.2,
+      "inTokens": 347,
+      "outTokens": 21,
+      "request": "f9be0ad9e15de3563385762c85c42ac5497f13be51db6c4599ebd05e238c48a0"
+    },
+    {
+      "id": "U142",
+      "task": "check",
+      "raw": "{\"quote\":\"开表还不到5秒，底座就被我胳膊肘顶歪了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 208.2,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "88430e73cdb24cabfc75722017b717b057e94397d7cf3fd87735c86234d93853"
+    },
+    {
+      "id": "U143",
+      "task": "check",
+      "raw": "{\"quote\":\"摆到一半袖口挂住线，又滑掉了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 194.5,
+      "inTokens": 339,
+      "outTokens": 21,
+      "request": "3187bce40cfc8a5617cdad660571107ff544c5b0e333ea8425bba0a69be642a4"
+    },
+    {
+      "id": "U144",
+      "task": "check",
+      "raw": "{\"quote\":\"有一下球打在秒表挂绳上，计数倒是没漏。\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 223.2,
+      "inTokens": 342,
+      "outTokens": 25,
+      "request": "4eea8a148e4b239eea8e0cfa393081ae0fdc17146dc1f1b9131a1c6c21e3d87f"
+    },
+    {
+      "id": "U145",
+      "task": "check",
+      "raw": "{\"quote\":\"临时改成15个来回就停了，N栏还是照前面写的20\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 233.4,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "e397add29f135f6136b97c33f758980e75ea5553e58334ceccec5830cb7ca962"
+    },
+    {
+      "id": "U146",
+      "task": "check",
+      "raw": "{\"quote\":\"第4次，顺利，已对过。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 178.9,
+      "inTokens": 336,
+      "outTokens": 19,
+      "request": "2642bf468071d9c54a50834a3bd490ec034c2bc2493d0962dd70581b25a3ab6d"
+    },
+    {
+      "id": "U147",
+      "task": "check",
+      "raw": "{\"quote\":\"到20才第一次按分段，抄的这段，主表还走着\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 224.4,
+      "inTokens": 342,
+      "outTokens": 25,
+      "request": "6ff1c02ad55131e18a70b3e27c291202f59d4ec2d7ebe655e01c2ad13210c32a"
+    },
+    {
+      "id": "U148",
+      "task": "check",
+      "raw": "{\"quote\":\"架子被撞、漏数的事在隔壁，我们这趟很顺\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 227.5,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "947ff372d912574c637abf1bc694acda27772c8422b8e6c27346b880b342cdfe"
+    },
+    {
+      "id": "U149",
+      "task": "check",
+      "raw": "{\"quote\":\"前一组走时把底座推歪了，摆正拧紧才做的，全程没移\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 255.2,
+      "inTokens": 347,
+      "outTokens": 29,
+      "request": "b5985385cfa2ef43d4be836a5addb74fb8d4ed09fbf5f0daf41719bbf123f0fd"
+    },
+    {
+      "id": "U150",
+      "task": "check",
+      "raw": "{\"quote\":\"两桌同时在喊，刚才我跟的哪桌的停来着\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 213.6,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "9376b58a20896fe34dd4d85078638f15556d957a468f7c685203da598e38852f"
+    },
+    {
+      "id": "U151",
+      "task": "check",
+      "raw": "{\"quote\":\"第6下球撞杆\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 151.4,
+      "inTokens": 332,
+      "outTokens": 15,
+      "request": "9e97b4bf0c7f752a198548d53748a67307b81dad005dcba45604a4bd91f0b583"
+    },
+    {
+      "id": "U152",
+      "task": "check",
+      "raw": "{\"quote\":\"全程没出岔子\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 150.6,
+      "inTokens": 352,
+      "outTokens": 14,
+      "request": "f3cd29550e286756c89fa30a6a90395d6b094731f0c686532a8c5026b86b3331"
+    },
+    {
+      "id": "U153",
+      "task": "check",
+      "raw": "{\"quote\":\"第1回球碰书。书拿走重做的这回，球一路都没碰着东西。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 252.1,
+      "inTokens": 347,
+      "outTokens": 30,
+      "request": "d3b8e0970ab5b97913fd920c374c0e55c8d721198b3b42bfa20f40a61c8de001"
+    },
+    {
+      "id": "U154",
+      "task": "check",
+      "raw": "{\"quote\":\"两人都数到30\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 148.9,
+      "inTokens": 332,
+      "outTokens": 15,
+      "request": "42afd8bab4e44ae4128493a485d94479f86fb488fbeb7b359162c0e475676d3d"
+    },
+    {
+      "id": "U155",
+      "task": "check",
+      "raw": "{\"quote\":\"拇指按到暂停，又摆了两个来回才重新按上\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 208.4,
+      "inTokens": 345,
+      "outTokens": 23,
+      "request": "6a5c18877d469736b50225af4bd0476f4b5bdafad3d078030bd67a3fb4ac8de6"
+    },
+    {
+      "id": "U156",
+      "task": "check",
+      "raw": "{\"quote\":\"先摆了两趟才按的表\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 163.6,
+      "inTokens": 346,
+      "outTokens": 17,
+      "request": "b5162155a0c8da69ca9ddaf6522045c148caa22bf242ba5f528add8b8f515ea3"
+    },
+    {
+      "id": "U157",
+      "task": "check",
+      "raw": "{\"quote\":\"误开倒计时，末段没计到\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 172.2,
+      "inTokens": 336,
+      "outTokens": 19,
+      "request": "5adcbae4e813b8403a09d2e66c4942350cd0ffe9c9326165cf524e605bf31e22"
+    },
+    {
+      "id": "U158",
+      "task": "check",
+      "raw": "{\"quote\":\"过最低点开表，回来同方向过最低点记1，照这样到20停。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 257.6,
+      "inTokens": 348,
+      "outTokens": 31,
+      "request": "5048d7d80f4ef02eb2afff10faefd3ddbc67429efb1cf29e5335a3c06f55bb54"
+    },
+    {
+      "id": "U159",
+      "task": "check",
+      "raw": "{\"quote\":\"杆晃，扶住接着计\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 164.8,
+      "inTokens": 334,
+      "outTokens": 16,
+      "request": "458047aafc3bba6ab049fc8f90d55bf15858bc8f8d7ad3597c79daa1813151f0"
+    },
+    {
+      "id": "U160",
+      "task": "check",
+      "raw": "{\"quote\":\"架子稳着\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 139.7,
+      "inTokens": 345,
+      "outTokens": 12,
+      "request": "46105c55aa8a77e093001ace396d1a938cf0502eb149958a10a13f4170e951df"
+    },
+    {
+      "id": "U161",
+      "task": "check",
+      "raw": "{\"quote\":\"松开就从0报了，摆了两趟我才想起开表\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 204.6,
+      "inTokens": 339,
+      "outTokens": 22,
+      "request": "5bd72ee147d6024827266da655dc93c3a5584ff47e23d41f6f478260120e1e96"
+    },
+    {
+      "id": "U162",
+      "task": "check",
+      "raw": "{\"quote\":\"我29，他30，没核\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 201.8,
+      "inTokens": 336,
+      "outTokens": 19,
+      "request": "c22c37f4d35acc4b8791c081c5abd74a59343b7c27495e1306c9636946f7a841"
+    },
+    {
+      "id": "U163",
+      "task": "check",
+      "raw": "{\"quote\":\"到左端10次，到右端10次，相加记成20个全振动。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 270,
+      "inTokens": 349,
+      "outTokens": 32,
+      "request": "4430b3dd5bd4c07e0ea5b8d781c769e3e0ba514edc35c92a958611fa9f0f119d"
+    },
+    {
+      "id": "U164",
+      "task": "check",
+      "raw": "{\"quote\":\"从左头出发，回来一次画一道。四个“正”，20。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 223.5,
+      "inTokens": 343,
+      "outTokens": 26,
+      "request": "e286781661f3cfaa6ca0eca4cbfdf54708c5ccd288c8dd92d48bbae3302257cf"
+    },
+    {
+      "id": "U165",
+      "task": "check",
+      "raw": "{\"quote\":\"计到一半按在边框上，表一直在走，起停正常\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 216.4,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "c810b5f5f59283a11c506f3f38f316fa5f0f226d2461d6b2e5fe4ee21a7078a6"
+    },
+    {
+      "id": "U166",
+      "task": "check",
+      "raw": "{\"quote\":\"往右过线才按表\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 167.1,
+      "inTokens": 347,
+      "outTokens": 16,
+      "request": "66a3aa0068843fd5aaebc0e0c713a9b951093446c3a71ac70b0338d8a7c76916"
+    },
+    {
+      "id": "U167",
+      "task": "check",
+      "raw": "{\"quote\":\"向右过最低点开表，最后是向左过最低点就停表了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 232.1,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "82e94577e8824b461d61170737d14bb751f95d39471a0c742eeb118dc65f105c"
+    },
+    {
+      "id": "U168",
+      "task": "check",
+      "raw": "{\"quote\":\"停住后又误按启动，填的还是刚停那张照片上的时间，20个整\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 251.8,
+      "inTokens": 347,
+      "outTokens": 29,
+      "request": "d81952c391a5c259ee8536b104de2e5f7051ad3ec931cf5d41ba40bac8f7c199"
+    },
+    {
+      "id": "U169",
+      "task": "check",
+      "raw": "{\"quote\":\"手指往两旁松开，小球自己下去的，没送\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 194,
+      "inTokens": 343,
+      "outTokens": 21,
+      "request": "7e58ea0d56a61d04d266d872a23fe762b00e9be85ce8d16c04ab752e862eaf06"
+    },
+    {
+      "id": "U170",
+      "task": "check",
+      "raw": "{\"quote\":\"数乱了，搭档没断，跟录像一对是20，填的20\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 232.3,
+      "inTokens": 349,
+      "outTokens": 27,
+      "request": "cf7954b71ab94e6d9cc67211757f083cb0e4c6ea61aeabf4ce0fc265dc2c12f6"
+    },
+    {
+      "id": "U171",
+      "task": "check",
+      "raw": "{\"quote\":\"旁边那只手最后几下碰着球没？我光看线了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 214,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "558aa775b4790caae3c5ce3f5651851b8e8dbe99a410b1ccf267dff1ae78a590"
+    },
+    {
+      "id": "U172",
+      "task": "check",
+      "raw": "{\"quote\":\"这把挺顺，一遍过。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 164.9,
+      "inTokens": 334,
+      "outTokens": 17,
+      "request": "92a9abf10751c2ba24bd7ef2f01a8dc1d6bebd510c2053ad7336b48c29d97543"
+    },
+    {
+      "id": "U173",
+      "task": "check",
+      "raw": "{\"quote\":\"隔壁喊了个停，把我带得也按停了，咱们这边还差一趟\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 240.6,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "a0a687e9e6474265c58dfac296609d1925c890cce41e1b6e99797a4b8ebe384a"
+    },
+    {
+      "id": "U174",
+      "task": "check",
+      "raw": "{\"quote\":\"秒表挂绳提前收起来了，小球来回没挂东西\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 219.5,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "622f15a0a8c1a5baffd13139dbfbf56f6365932463632a8d33ec43061c10421a"
+    },
+    {
+      "id": "U175",
+      "task": "check",
+      "raw": "{\"quote\":\"听见咚的一下，正好背对装置，回来还在摆\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 208.9,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "cb39aa20517fb95bb5e45c2ecc9fcb4dca4e3fa100a4ce2c321928909dbb0e30"
+    },
+    {
+      "id": "U176",
+      "task": "check",
+      "raw": "{\"quote\":\"少做一个来回\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 137.8,
+      "inTokens": 345,
+      "outTokens": 12,
+      "request": "fcde90b4f799488a2be117471a12895343ce7961d544ba5a15967e55849958de"
+    },
+    {
+      "id": "U177",
+      "task": "check",
+      "raw": "{\"quote\":\"最后听到球撞板那声，和按停挨得太近，先后没分出来\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 239.6,
+      "inTokens": 346,
+      "outTokens": 28,
+      "request": "02760ef2ff9825c287e39c3c95909dbf2660f79bb3ca65d3cf098bf5e4b9e18d"
+    },
+    {
+      "id": "U178",
+      "task": "check",
+      "raw": "{\"quote\":\"纸上有个小点看不清\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 159.3,
+      "inTokens": 342,
+      "outTokens": 15,
+      "request": "44193a7a308ddb16e0750c777e7b52ad4fde8f8b266231a0712c994d8fd29cc0"
+    },
+    {
+      "id": "U179",
+      "task": "check",
+      "raw": "{\"quote\":\"第七趟擦了下直尺边，能听到一声，后面照常数了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 221,
+      "inTokens": 343,
+      "outTokens": 25,
+      "request": "e2496341f89c692e654563eefa0a42e6e899551fcb2455401394f676711ef09b"
+    },
+    {
+      "id": "U180",
+      "task": "check",
+      "raw": "{\"quote\":\"全程正常\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 133.2,
+      "inTokens": 349,
+      "outTokens": 11,
+      "request": "2c30d68b9d400e0ee444c6c19a10e98204a31ba03da932faf42dccbc29cca4d1"
+    },
+    {
+      "id": "U181",
+      "task": "check",
+      "raw": "{\"quote\":\"停晚了，多了多少没看清\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 160.7,
+      "inTokens": 339,
+      "outTokens": 16,
+      "request": "f944f063ebfc0b1dc1b4c2853ac38b37b0ffd9ab5070c04e233ce640ceef02a5"
+    },
+    {
+      "id": "U182",
+      "task": "check",
+      "raw": "{\"quote\":\"架子让人撞了，还漏数两个\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 175.5,
+      "inTokens": 342,
+      "outTokens": 18,
+      "request": "d9a814338d8adde4355fb3b693e08f16e6051a87ead9ab710e808f734bbcc3f5"
+    },
+    {
+      "id": "U183",
+      "task": "check",
+      "raw": "{\"quote\":\"第十六那声听着像喊了两回，也可能后桌跟着喊。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 230.7,
+      "inTokens": 341,
+      "outTokens": 24,
+      "request": "2246b430b85d99aec38f21fb55398a490966b338fe9192e34228efb79d02f3c3"
+    },
+    {
+      "id": "U184",
+      "task": "check",
+      "raw": "{\"quote\":\"整段都稳\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 135.7,
+      "inTokens": 349,
+      "outTokens": 13,
+      "request": "47a46cbf896326a7fee4f379cd63e18642aac7614df04cd3983adc5280bcb3b7"
+    },
+    {
+      "id": "U185",
+      "task": "check",
+      "raw": "{\"quote\":\"20下\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 130.6,
+      "inTokens": 342,
+      "outTokens": 12,
+      "request": "cd8104a0ff80055263831f279dcdb19003d33f97ee52be64cb43a46762ca1d3f"
+    },
+    {
+      "id": "U186",
+      "task": "check",
+      "raw": "{\"quote\":\"小杨说漏一个的是他们桌，咱俩最后对的都是20\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 212.9,
+      "inTokens": 343,
+      "outTokens": 25,
+      "request": "bbd1f7b31b9c5cea9dc42212f63f6a2a8bf555c7fd69dd610265d034fe725a14"
+    },
+    {
+      "id": "U187",
+      "task": "check",
+      "raw": "{\"quote\":\"N=30，头个来回是试摆，开表以后另数了30个整。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 250.9,
+      "inTokens": 349,
+      "outTokens": 32,
+      "request": "f0d5b5ebb052bc70739f3aa39d909c6d38287dcb2b83dd7e45a2a1a7a77c5aab"
+    },
+    {
+      "id": "U188",
+      "task": "check",
+      "raw": "{\"quote\":\"十八后面好像直接二十了，没顾上核\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 182.5,
+      "inTokens": 337,
+      "outTokens": 20,
+      "request": "e04db93cf4d88ce067d036782aad1cb0ed9e6b73b151a18146499de06120769a"
+    },
+    {
+      "id": "U189",
+      "task": "check",
+      "raw": "{\"quote\":\"别碰球\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 129.8,
+      "inTokens": 346,
+      "outTokens": 12,
+      "request": "9bcd60e3c4c8f9cc9992a674bce03446c8351ada914cc91b2d61462c19c0ef79"
+    },
+    {
+      "id": "U190",
+      "task": "check",
+      "raw": "{\"quote\":\"报到10就换我数\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 163.1,
+      "inTokens": 342,
+      "outTokens": 16,
+      "request": "d9d59e15de78ffbf4cfbdf6cfd6d835b447bbe3c55117ac2edce15b54fbfc653"
+    },
+    {
+      "id": "U191",
+      "task": "check",
+      "raw": "{\"quote\":\"开停都跟过线对齐了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 161.8,
+      "inTokens": 345,
+      "outTokens": 17,
+      "request": "cb0f014974747b217a70746a323ece69f5bd1d340b4239495443ae6cfdee42ba"
+    },
+    {
+      "id": "U192",
+      "task": "check",
+      "raw": "{\"quote\":\"他想拿笔帽拨，我叫住了，后面就让它自己摆完\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 228.4,
+      "inTokens": 342,
+      "outTokens": 24,
+      "request": "c8c3ac31d71f496b5c8a504ee953b7010fac18d58eabe4dd7858ed2ef878eb29"
+    },
+    {
+      "id": "U193",
+      "task": "check",
+      "raw": "{\"quote\":\"用手接住了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 136.8,
+      "inTokens": 346,
+      "outTokens": 12,
+      "request": "08fb9d76ef00ea305c82465400e33f9d61853c09c1029146a2a95a340240fae0"
+    },
+    {
+      "id": "U194",
+      "task": "check",
+      "raw": "{\"quote\":\"才29个？回放和他的划线都对上了，确实30个来回。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 216.7,
+      "inTokens": 343,
+      "outTokens": 26,
+      "request": "80ad5b647c065633a9b7ee3031295130b4bd6f1ed096c0c7f1ae649ad65e66f5"
+    },
+    {
+      "id": "U195",
+      "task": "check",
+      "raw": "{\"quote\":\"第2遍，见草纸\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 153.2,
+      "inTokens": 333,
+      "outTokens": 16,
+      "request": "330e7e66149731f38fe2756231a4de90689153d93d52f070c00feffa7055c6d7"
+    },
+    {
+      "id": "U196",
+      "task": "check",
+      "raw": "{\"quote\":\"40.27 s，起停都对上线了\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 185.4,
+      "inTokens": 338,
+      "outTokens": 21,
+      "request": "7bb046bf6c9aa07bfa6f83dab8690334dae1d57cb90f4acda125775dff7ac599"
+    },
+    {
+      "id": "U197",
+      "task": "check",
+      "raw": "{\"quote\":\"过中线开表这下不算，随后双向过线都记，过了60次，N=30\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 256.2,
+      "inTokens": 349,
+      "outTokens": 32,
+      "request": "65c6cb137385322339c87067e1b8eb578c34b217026b1a4729f313079aa4fc1f"
+    },
+    {
+      "id": "U198",
+      "task": "check",
+      "raw": "{\"quote\":\"N=25，核过无误\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 161.2,
+      "inTokens": 334,
+      "outTokens": 17,
+      "request": "7647456a9ec581d5f131609e5143103aafe21ceff11ee5a1525c1a93e533b314"
+    },
+    {
+      "id": "U199",
+      "task": "check",
+      "raw": "{\"quote\":\"记20个\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 139.3,
+      "inTokens": 349,
+      "outTokens": 13,
+      "request": "2aad7a204414f25843561434d9fd220c731ef20d823723aeac4d57a1e754beac"
+    },
+    {
+      "id": "U200",
+      "task": "check",
+      "raw": "{\"quote\":\"我先按表，他还捏着球等了一秒左右才放手\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 205.1,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "f4a5010e293a9f70776cfa9e45bf079cb7adc9765178c2246d73b316cabb8d9c"
+    },
+    {
+      "id": "U201",
+      "task": "check",
+      "raw": "{\"quote\":\"架子在晃，不太清楚对38.51秒这个数影响多大\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 218.7,
+      "inTokens": 344,
+      "outTokens": 26,
+      "request": "fb9cec278b8b2a662d953f2e2134747e649b2ded4e71e1fd866ea1bfe8a4eae6"
+    }
+  ],
+  "acquired": 201,
+  "released": 201,
+  "endUTC": "2026-12-28T06:35:03.382Z"
+}
