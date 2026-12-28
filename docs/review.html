@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-Hans" data-version="BTF16-D80ED115">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f7f6f2">
+<meta name="robots" content="noindex,nofollow">
+<title>下课前的五分钟 · 单摆记录复核</title>
+<meta name="description" content="实验器材快要收了，哪些记录可以直接采用？读 16 条模拟备注，做一次自己的判断。无需登录，不用计算。">
+<style>
+*{box-sizing:border-box}
+:root{font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:#142544;background:#f7f6f2;font-size:16px;--ink:#142544;--blue:#2d4ec5;--edge:#d6dce8;--lite:#526281;--soft:#eef2ff;--orange:#b74416;--serif:Georgia,"Songti SC","SimSun",serif}
+body{margin:0}body,button,input,textarea{font-variant-numeric:tabular-nums}
+h1,h2,p,blockquote{margin:0}button,input,textarea{font:inherit}button{color:inherit;background:white;border:1px solid var(--edge);cursor:pointer;border-radius:10px}button:disabled{cursor:default;opacity:.47}
+button:not(:disabled):hover{border-color:var(--blue);color:#233da2}button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #e57441;outline-offset:3px}
+header{background:white;border-bottom:1px solid var(--edge)}header>div,.safe{width:min(1060px,92vw);margin:auto}
+header>div,.brand,.leadin,.row,.nav,.toolbar,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header>div{min-height:72px}.brand{font:700 25px/1.2 var(--serif);letter-spacing:-.8px;gap:11px}.brand svg{width:37px;transform:rotate(-4deg)}
+.tag{color:var(--blue);font-size:13px;font-weight:700;letter-spacing:.08em}
+.safe{padding:35px 0 28px}
+h1{font:700 clamp(29px,3.6vw,43px)/1.25 var(--serif);letter-spacing:-.04em}h2{font-size:18px}
+.intro{color:var(--lite);font-size:15px;line-height:1.75;margin:10px 0 24px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 288px;align-items:start;gap:24px}
+.card{background:white;border:1px solid var(--edge);border-radius:18px;padding:27px;box-shadow:0 7px 20px #18335606}
+.mark{font-weight:700;font-size:14px;color:var(--blue)}
+.current{font-family:Consolas,monospace;color:var(--lite);font-size:14px}
+blockquote{background:#f1f4ff;border-radius:12px;padding:23px 26px;display:flex;align-items:center;min-height:126px;margin:16px 0 20px;font:700 clamp(21px,2vw,27px)/1.58 var(--serif);letter-spacing:.01em;overflow-wrap:anywhere;white-space:pre-wrap}
+.choices{display:grid;gap:10px}
+.pick{border:1px solid #cbd4e7;padding:13px 16px;display:grid;grid-template-columns:34px 104px 1fr 18px;align-items:center;text-align:left;gap:9px;min-height:65px;color:var(--ink)}
+.pick span{display:grid;place-items:center;border-radius:7px;background:#eff1f7;font:700 15px/1.2 Consolas,monospace;height:30px;width:30px;color:#415674}
+.pick b{font-size:17px}.pick small{color:#51607b;font-size:14px;line-height:1.6}
+.pick:after{content:"";height:14px;width:14px;border:1px solid #aab5d0;border-radius:50%}
+.pick[aria-pressed=true]{background:#f4f6ff;border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.pick[aria-pressed=true] span{color:white;background:var(--blue)}.pick[aria-pressed=true]:after{background:var(--blue);box-shadow:inset 0 0 0 3px white;border-color:var(--blue)}
+.seen{display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.45;color:var(--lite);cursor:pointer;margin:17px 0 22px}
+input{margin:0;width:17px;height:17px;accent-color:var(--blue);flex-shrink:0}
+.nav{border-top:1px solid #e1e6f2;padding-top:19px}.nav button,.actions button{padding:11px 19px;font-weight:650}
+button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:not(:disabled):hover{background:#203999;color:white}
+.sidebar{display:grid;gap:17px}.sidebar .card{padding:21px}.progress{color:var(--blue);font:700 18px/1.25 Consolas,monospace}
+#numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:17px 0 13px}
+#numbers button{border-radius:8px;padding:10px 0;font:600 15px/1.3 Consolas,monospace}
+#numbers button.done{background:#e8edff;color:#223fae;border-color:#e8edff}
+#numbers button[aria-current=true]{outline:2px solid var(--blue);outline-offset:1px}
+.muted{color:var(--lite);line-height:1.7;font-size:13px}.line{border:0;border-top:1px solid #e2e6f0;margin:13px 0}
+details{font-size:14px;line-height:1.8}summary{cursor:pointer;font-weight:700}details p{color:var(--lite);margin-top:8px}
+.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:15px}
+#receipt{margin-top:14px;display:block;width:100%;min-height:83px;padding:17px;border-radius:12px;border:1px solid #c2cee5;background:#f3f6ff;font:600 16px/1.6 Consolas,monospace;overflow-wrap:anywhere;word-break:break-all;color:var(--ink);resize:vertical}
+#final h2{font:700 31px/1.25 var(--serif);margin:5px 0 15px}#final p{line-height:1.75;margin:10px 0;color:#394c70}
+#copyStatus{font-size:14px;color:var(--blue);min-height:20px}#feedback{font-size:14px;color:var(--orange);line-height:1.6}
+footer{margin:23px 0 0;padding-top:16px;border-top:1px solid var(--edge);display:flex;gap:14px;justify-content:space-between}
+footer button{font-size:13px;padding:3px 0;border:0;color:var(--lite);background:transparent;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+[hidden]{display:none!important}
+@media(max-width:940px){.grid{grid-template-columns:minmax(0,1fr) 235px;gap:16px}.pick{grid-template-columns:32px 1fr 18px;gap:2px 10px}.pick small{grid-column:2;grid-row:2}.pick span{grid-row:1/3}.pick:after{grid-column:3;grid-row:1/3}.card{padding:21px}.sidebar .card{padding:16px}}
+@media(max-width:740px){.grid{display:block}.sidebar{margin-top:14px;gap:14px}.safe{padding-top:20px}.brand{font-size:21px;gap:8px}.brand svg{width:32px}.tag{font-size:12px;letter-spacing:0}.intro{font-size:14px;line-height:1.6;margin:8px 0 16px}header>div{min-height:58px}.card{padding:15px;border-radius:14px}blockquote{min-height:95px;margin:12px 0 15px;padding:15px;line-height:1.5}.pick{padding:10px 12px;gap:3px 8px}.pick small{font-size:13px;line-height:1.5}.pick b{font-size:16px}.seen{font-size:13px;margin:15px 0}.nav{padding-top:13px}.actions button,.nav button{padding:10px 14px;font-size:15px}.hotkeys{display:none}#numbers{grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}#numbers button{font-size:13px}footer{align-items:start}#receipt{font-size:15px}.actions{gap:10px}}
+@media(max-width:370px){#numbers{grid-template-columns:repeat(4,minmax(0,1fr))}.tag{font-size:11px}.brand{font-size:18px}h1{font-size:25px}.pick{grid-template-columns:28px 1fr 15px}.pick span{width:25px;height:26px}.current{font-size:13px}.nav .primary{font-size:14px}}
+
+:root{color-scheme:light}
+.safe{width:min(1040px,91vw);padding-top:32px}
+header>div{width:min(1040px,91vw);min-height:68px}
+button,a,input,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.scene{display:grid;grid-template-columns:1fr 342px;align-items:center;gap:45px}
+.eyebrow{color:#455d99;font-size:13px;letter-spacing:.075em;font-weight:700;display:flex;align-items:center;gap:10px}
+.eyebrow i{width:24px;height:3px;background:#e85a22}
+h1{font-size:clamp(35px,4.6vw,58px);letter-spacing:-.07em;margin:14px 0}
+h1 span{color:#284ac2}
+.lead{font-size:18px;font-weight:550;line-height:1.85;max-width:570px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0;margin-top:21px;font-size:14px;font-weight:600;color:#4a6088}
+.meta span+span:before{content:'·';font-weight:900;color:#bf501a;padding:0 12px}
+.demo{border-radius:17px;overflow:hidden;border:1px solid #ced6e9;background:white;box-shadow:0 6px 16px #1424550a}
+.figure{background:#2d4bc3}
+.figure svg{display:block;width:100%;max-height:176px;margin:auto}
+.explain{padding:16px 17px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.explain strong{font-size:16px}.explain p{font-size:14px;color:var(--lite);line-height:1.6;margin-top:3px}
+.explain button{font-size:13px;font-weight:650;color:var(--blue);min-width:83px;padding:10px 8px;background:#eff3ff;border:0}
+.instructions{margin:27px 0 22px;border-top:1px solid var(--edge);padding-top:24px}
+.context,.rule{font-size:15px;line-height:1.7;margin-top:9px;color:#435677}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 14px}
+.legend div{border-radius:14px;border:1px solid #d4dced;background:#fff;display:grid;grid-template-columns:32px 1fr;gap:8px 11px;align-items:center;padding:18px}
+.legend span{font:700 17px/32px Consolas,monospace;color:var(--blue);background:#edf1ff;border-radius:8px;text-align:center}
+.legend p{grid-column:1/-1;color:#485b7b;line-height:1.65;font-size:15px}
+.legend b{font-size:17px}
+.startline{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:19px 23px;border:1px solid #dce1f1;border-radius:16px;background:#edf1fe}
+.startline strong{font-size:16px;line-height:1.6}
+.startline p{margin-top:3px;font-size:14px;line-height:1.6;color:#46577b}
+#start{min-width:184px;font-weight:700;font-size:17px;padding:15px 19px;flex-shrink:0}
+button.quiet{background:transparent;border:0;color:var(--blue);font-size:14px;padding:10px 6px;font-weight:600}
+#final{max-width:720px;margin:auto}#final h2{margin:8px 0 10px}
+#final p{font-size:15px}#final p.muted,#final #copyStatus{font-size:14px}
+fieldset{border:1px solid #d3dced;border-radius:12px;padding:10px 15px 13px;margin:19px 0 15px;min-width:0}
+legend{font-size:15px;font-weight:700;line-height:1.7;padding:0 5px}
+fieldset label{display:flex;gap:9px;align-items:flex-start;cursor:pointer;font-size:15px;line-height:1.6;padding:8px 0}
+fieldset input{margin-top:3px}
+#receipt{font-size:15px;font-family:Consolas,"Microsoft YaHei",monospace;white-space:pre-wrap;user-select:text;-webkit-user-select:text;min-height:172px}
+footer{align-items:flex-start}
+#reset{padding:6px 1px}
+.pick span{font-size:16px}.pick{min-height:69px}
+#prompt{font-size:16px}
+#review .card{box-shadow:none}
+.nav{gap:6px}
+@media(min-width:741px) and (max-width:970px){
+ .scene{grid-template-columns:minmax(0,1fr) 305px;gap:23px}.lead{font-size:16px}
+ .legend{gap:10px}.legend div{padding:15px}.legend p{font-size:14px}.scene h1{font-size:39px}
+}
+@media(max-width:740px){
+ .safe{width:min(92vw,570px);padding-top:21px}header>div{width:min(92vw,570px);min-height:57px}
+ .scene{display:flex;flex-direction:column;gap:17px;align-items:stretch}
+ .sceneCopy{padding:0 2px}.eyebrow{font-size:12px}.scene h1{margin:9px 0 10px;font-size:clamp(32px,8.7vw,43px)}
+ .lead{font-size:16px;line-height:1.7}.meta{font-size:13px;margin-top:11px}.meta span+span:before{padding:0 9px}
+ .demo{display:grid;grid-template-columns:46% 54%;border-radius:13px;box-shadow:none}
+ .figure{display:grid;place-items:center;overflow:hidden}
+ .figure svg{width:100%;max-height:150px}.figure text{font-size:18px}
+ .explain{display:block;padding:11px 12px}.explain p{margin-top:3px;font-size:13px;line-height:1.55}.explain strong{font-size:15px}
+ .explain button{font-size:13px;min-height:35px;padding:7px 10px;margin-top:7px}
+ .instructions{margin:19px 0 16px;padding-top:17px}.instructions h2{font-size:17px}.context,.rule{font-size:14px;line-height:1.65}
+ .legend{display:grid;grid-template-columns:1fr;gap:7px;margin:13px 0 11px}
+ .legend div{grid-template-columns:26px 1fr;gap:3px 10px;min-height:63px;padding:9px 12px;border-radius:10px}
+ .legend span{grid-row:1/3;font-size:15px;line-height:27px}.legend b{font-size:15px}.legend p{grid-column:2;font-size:13px;line-height:1.55}
+ .startline{display:block;padding:14px;border-radius:13px}.startline strong{font-size:15px}.startline p{font-size:13px}
+ #start{display:block;width:100%;min-width:0;margin-top:12px;font-size:17px;padding:14px 7px}
+ #final h2{font-size:25px}#final p{font-size:14px;line-height:1.65}
+ #receipt{font-size:16px;padding:10px;min-height:190px}fieldset{padding:8px 10px}fieldset label,legend{font-size:14px}
+ footer{display:block;margin-top:19px}footer .muted{font-size:12px}#reset{display:block;margin:10px 0}
+ .nav button,.actions button{min-height:44px}.nav .quiet{padding:8px 4px}.nav{gap:3px}.pick{min-height:69px}#prompt{font-size:15px}
+ .actions{gap:7px}
+}
+@media(max-width:368px){
+ .nav button{padding:9px 10px;font-size:14px}.nav .quiet{font-size:13px}.explain{padding:10px}
+ .legend p{font-size:13px}.pick{padding:11px 8px}.pick b{font-size:15px}
+ .meta{font-size:12px}.startline{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#284bc5"/><g stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M9 8h22M20 8l8 18M20 8l-7 17"/><path d="M9 28q10 8 22 0" stroke-dasharray="1.5 3"/><circle cx="13" cy="25" r="3.2"/></g><circle cx="28" cy="26" r="4.5" fill="#ffa26b"/></svg>Before the Fit</div>
+<span class="tag">模拟实验课</span>
+</div></header>
+<main class="safe">
+<noscript>请在浏览器中开启 JavaScript，或向发起人索取纯文字版。</noscript>
+<section id="intro">
+<div class="scene">
+<div class="sceneCopy">
+<p class="eyebrow"><i></i> 实验记录本　/　单摆</p>
+<h1>下课前的<span>五分钟</span></h1>
+<p class="lead">你和搭档用秒表测小球来回摆动的总时间。器材马上要收走了。翻看搭档的备注，哪些读数可以写进报告，哪些还得趁现在查一查？</p>
+<div class="meta"><span>16 条模拟备注</span><span>无需计算</span><span>不限时</span></div>
+</div>
+<div class="demo">
+<div class="figure">
+<svg viewBox="0 0 336 154" role="img" aria-label="单摆从最左端摆到最右端，再回到最左端，走完一个周期。">
+<defs>
+<radialGradient id="bobLight" cx=".3" cy=".2" r=".84"><stop stop-color="#fff3d9"/><stop offset=".38" stop-color="#ffac6b"/><stop offset=".81" stop-color="#fa7227"/><stop offset="1" stop-color="#d34c19"/></radialGradient>
+<pattern id="sq" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" fill="none" stroke="#ffffff" stroke-opacity=".10"/></pattern>
+<marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#f1f4ff"/></marker>
+</defs>
+<rect width="336" height="154" fill="url(#sq)"/>
+<path d="M132 12h72" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<g fill="none" stroke="#dce7ff" stroke-opacity=".6" stroke-dasharray="3 4">
+<path d="M168 14V123M168 14L251.5 84.1M168 14L84.5 84.1"/>
+<path d="M84.5 84.1A109 109 0 0 0 251.5 84.1"/>
+<circle cx="84.5" cy="84.1" r="11"/><circle cx="251.5" cy="84.1" r="11"/>
+</g>
+<g id="arm" transform="rotate(50 168 14)"><path d="M168 14V123" stroke="#fff" stroke-width="2.6"/><circle cx="168" cy="123" r="13" fill="url(#bobLight)"/></g>
+<circle cx="168" cy="14" r="5" fill="#fff"/><circle cx="168" cy="14" r="2.5" fill="#162d85"/>
+<g fill="none" stroke="#fff" stroke-width="1.35" marker-end="url(#tip)"><path d="M112 85Q168 125 224 85"/><path d="M237 117Q168 162 99 117"/></g>
+<g fill="#fff" font-family="Microsoft YaHei,sans-serif" font-size="12" text-anchor="middle"><text x="41" y="89">起点</text><text x="292" y="89">另一端</text></g>
+</svg>
+</div>
+<div class="explain"><div><strong>一个完整周期</strong><p>从左端到右端，再回到左端。</p></div><button id="swing" aria-label="演示单摆一个完整周期">▶ 看一次</button></div>
+</div>
+</div>
+<div class="instructions">
+<div class="row"><h2>每条只选一个判断</h2><span class="current">A / B / C</span></div>
+<p class="context">实验时小球应自由摆动，摆长保持不变，秒表计时要和记录的周期数对应。每条都是独立的一轮，摆长（L）、次数和秒数已另记。只判断本组这次的读数，不用逐项证明没提到的环节。</p>
+<div class="legend">
+<div><span>A</span><b>可以采用</b><p>记录支持这次正常，或疑点已经澄清。</p></div>
+<div><span>B</span><b>确认有问题</b><p>这次测量确定出了差错，或受到了干扰。</p></div>
+<div><span>C</span><b>信息不足</b><p>仅凭备注无法判断，或仍有疑点。</p></div>
+</div>
+<p class="rule">只要确定有一项差错，就选 B。B 和 C 都需要回头核查。请自己判断，先别查答案或询问 AI。</p>
+</div>
+<div class="startline">
+<div><strong id="resume">参与完全自愿</strong><p id="privacy" class="muted">进度只存在本机，网页不上传答卷。你可以选择是否私发给邀请人。发回后，项目方会借助 AI 核对，是否允许匿名汇总由你决定。</p></div>
+<button class="primary" id="start">开始判断　→</button>
+</div>
+</section>
+<section class="grid" id="review" hidden>
+<section class="card" id="item">
+<div class="row"><span class="mark" id="prompt">这轮计时能直接采用吗？</span><span class="current" id="current"></span></div>
+<blockquote id="note" aria-live="polite"></blockquote>
+<div class="choices" role="group" aria-label="三选一">
+<button class="pick" data-pick="1" aria-pressed="false"><span>A</span><b>可以采用</b><small>备注支持这轮正常，或疑点已经澄清。</small></button>
+<button class="pick" data-pick="2" aria-pressed="false"><span>B</span><b>确认有问题</b><small>这次测量确定出了差错，或受到了干扰。</small></button>
+<button class="pick" data-pick="3" aria-pressed="false"><span>C</span><b>信息不足</b><small>仅凭这条备注无法判断，或仍有疑点。</small></button>
+</div>
+<label class="seen"><input type="checkbox" id="seen">我在这次测试之前见过这条备注或它的答案</label>
+<div class="nav"><button id="prev">上一条</button><button id="guide" class="quiet">再看背景</button><button id="next" class="primary">下一条 →</button></div>
+</section>
+
+<aside class="sidebar">
+<section class="card">
+<div class="row"><h2>已判断</h2><span id="progress" class="progress" aria-live="polite"></span></div>
+<div id="numbers" aria-label="选择题号"></div>
+<p id="storeInfo" class="muted"></p>
+<hr class="line hotkeys">
+<p class="muted hotkeys">按 A、B、C 选择，回车前进。点击序号可回看。</p>
+</section>
+<details class="card" open><summary>如何判断</summary>
+<p>只看当前这轮。上轮、别组或未采用的读数发生的事，不能直接决定这轮是否有问题。也不用逐一证明备注没提到的环节。</p>
+<p>有一项差错已经确认，就选 B。没有足够依据时选 C。B 和 C 都需要复查。</p>
+</details>
+</aside>
+</section>
+<section id="final" class="card" hidden>
+<div class="row"><span class="mark">已判断 16 条</span><button class="quiet" id="back">返回检查</button></div>
+<h2>谢谢，复核完成了。</h2>
+<p>答卷还在你的设备上。愿意分享的话，请把下方文字私发给邀请你的人。项目方会借助 AI 核对，请勿附带姓名或单位。</p>
+<fieldset>
+<legend>你希望对方如何使用这份反馈？</legend>
+<label><input type="radio" name="consent" id="private" value="private" checked>仅供发起人私下核对，不公开</label>
+<label><input type="radio" name="consent" id="summary" value="summary">同意将判断计入比赛材料的匿名汇总，不公开个人答卷</label>
+</fieldset>
+<textarea id="receipt" readonly aria-label="回传文字" spellcheck="false" rows="5"></textarea>
+<div class="actions"><button class="primary" id="copy">复制回传文字</button><button id="save">另存为文本</button></div>
+<p id="copyStatus" role="status">微信中若无法自动复制，可长按上面的文字全选、复制。</p>
+<hr class="line">
+<p class="muted">复核码包含版本、选择、事先见过的题号和校验数字，不含姓名或手机号。若愿意，可另说一句哪条最难判断、还缺什么信息。不会自动公开这句话。</p>
+</section>
+<footer><span class="muted">Before the Fit · 中文模拟记录，供测试实验复核工具使用。<br>本页无登录和统计脚本。网站由 GitHub Pages 托管，服务商可能记录常规访问信息。</span><button id="reset">清空本机进度</button></footer>
+</main>
+
+<script>
+'use strict'
+const notes=["摆到一半才把书拿开，拿之前球已经蹭上了，没重来。","球到尺边那儿听着有一声，不知道擦上了没。","L=0.800 m，20个，35.91 s。","老师过来时我数乱了，搭档没断，跟录像一对是20，填的20。","练的还好，正式这一回倒是数岔了一次，末了又没按住表。","球撞挡板那下已经停表了，前面30次都没碰着。","过最低点开表，回来同方向过最低点记1，照这样到20停。","中途补推了一下","这行当时标了个星，没人记得啥意思。","刚才数着数着走神了，接下去那声对不对没再核。","上一遍是球撞了架子，这一遍当时没写情况。","架子在晃？我俩看了，是墙上的影子在动，架子稳着。","开停均准","夹头旁边做了记号，摆完30个还在原位，线没滑。","起表晚了半拍","听见咚的一下，正好背对装置，回来还在摆。"];
+const ver='BTF16-D80ED115'
+function checksum(s){
+  let n=0
+  for(const c of s)n=(n*31+c.charCodeAt(0))%997
+  return String(n).padStart(3,'0')
+}
+const $=id=>document.getElementById(id)
+const key='btf-peer-scene-1-'+ver
+const clean=()=>({idx:0,picks:Array(16).fill(0),seen:0,complete:false})
+let state=clean(),screen='intro',storage=true,demonstration=0
+const valid=s=>s&&Number.isInteger(s.idx)&&s.idx>=0&&s.idx<16&&Array.isArray(s.picks)&&s.picks.length===16&&s.picks.every(n=>[0,1,2,3].includes(n))&&Number.isInteger(s.seen)&&s.seen>=0&&s.seen<65536&&typeof s.complete==='boolean'&&(!s.complete||s.picks.every(Boolean))
+try{
+ const saved=JSON.parse(localStorage.getItem(key)||'null')
+ if(valid(saved))state=saved
+}catch{storage=false}
+const radio=Array.from(document.querySelectorAll('[name="consent"]'))
+const choices=Array.from(document.querySelectorAll('.pick'))
+const buttons=notes.map((s,i)=>{
+ const b=document.createElement('button')
+ b.textContent=String(i+1).padStart(2,'0')
+ b.onclick=()=>go(i)
+ $('numbers').appendChild(b);return b
+})
+const total=()=>state.picks.filter(Boolean).length
+function remember(){
+ if(storage)try{
+  if(total()||state.seen)localStorage.setItem(key,JSON.stringify(state))
+  else localStorage.removeItem(key)
+ }catch{storage=false}
+ $('storeInfo').textContent=storage?'进度保存在本机，点序号可回看。':'当前浏览器无法保存，请在同一页完成。'
+}
+function receipt(){
+ const raw=ver+'-'+state.picks.join('').match(/.{4}/g).join('-')+'-'+state.seen.toString(16).toUpperCase().padStart(4,'0')
+ const response=state.picks.map(n=>' ABC'[n]).join('').match(/.{4}/g).join(' ')
+ const usage=$('summary').checked?'同意计入比赛的匿名汇总，不公开个人答卷':'仅供项目内部核对，不公开'
+ return ['单摆复核 · 场景版','选择　'+response,'用途　'+usage,raw+'-'+checksum(raw)].join('\n')
+}
+function refreshReceipt(){
+ $('receipt').value=screen==='final'&&state.complete?receipt():''
+ $('copyStatus').textContent='微信中若无法自动复制，可长按上面的文字全选、复制。'
+}
+function draw(){
+ for(const name of ['intro','review','final'])$(name).hidden=name!==screen
+ const n=total(),i=state.idx
+ $('reset').hidden=n===0&&!state.seen
+ $('resume').textContent=n?'本机已有 '+n+' 条选择。若是别人留下的，请先清空进度。':'参与完全自愿'
+ $('start').textContent=state.complete?'查看回传文字　→':n?'继续判断　→':'开始判断　→'
+ $('progress').textContent=n+' / 16'
+ $('current').textContent=String(i+1).padStart(2,'0')+' / 16'
+ $('note').textContent=screen==='review'?notes[i]:''
+ $('seen').checked=!!(state.seen&(1<<i))
+ $('prev').disabled=i===0
+ $('next').disabled=!state.picks[i]
+ $('next').textContent=n===16?'完成判断 →':i===15?'去未答题 →':'下一条 →'
+ choices.forEach((b,k)=>b.setAttribute('aria-pressed',String(state.picks[i]===k+1)))
+ buttons.forEach((b,k)=>{
+   b.className=state.picks[k]?'done':''
+   b.setAttribute('aria-current',String(k===i))
+   b.setAttribute('aria-label','第 '+(k+1)+' 条，'+(state.picks[k]?'已判断':'未判断'))
+ })
+ refreshReceipt()
+ remember()
+}
+function topScreen(name){screen=name;draw();window.scrollTo(0,0)}
+function go(i){if(i<0||i>=16)return;state.idx=i;state.complete=false;topScreen('review')}
+function choose(k){if(screen!=='review')return;state.picks[state.idx]=k;draw()}
+function next(){
+ if(screen!=='review'||!state.picks[state.idx])return
+ if(total()===16){state.complete=true;topScreen('final');return}
+ let j=state.idx+1
+ while(j<16&&state.picks[j])j++
+ go(j<16?j:state.picks.indexOf(0))
+}
+$('start').onclick=()=>{
+ if(demonstration)stopDemo()
+ if(state.complete){topScreen('final');return}
+ go(state.idx)
+}
+$('guide').onclick=()=>topScreen('intro')
+$('back').onclick=()=>{state.complete=false;go(state.idx)}
+$('seen').onchange=()=>{state.seen^=1<<state.idx;draw()}
+$('next').onclick=next
+$('prev').onclick=()=>go(state.idx-1)
+choices.forEach((b,i)=>b.onclick=()=>choose(i+1))
+radio.forEach(r=>r.onchange=refreshReceipt)
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||screen!=='review')return
+ const a=e.key.toLowerCase()
+ if(/^[abc123]$/.test(a)){
+  e.preventDefault();choose('abc'.includes(a)?'abc'.indexOf(a)+1:+a)
+  $('next').focus({preventScroll:true})
+ }else if(e.key==='ArrowLeft'){e.preventDefault();go(state.idx-1)}
+ else if(e.key==='ArrowRight'){e.preventDefault();next()}
+ else if(e.key==='Enter'&&(e.target===document.body||e.target===$('next'))){e.preventDefault();next()}
+})
+function stopDemo(){
+ if(demonstration)cancelAnimationFrame(demonstration)
+ demonstration=0
+ $('arm').setAttribute('transform','rotate(50 168 14)')
+ $('swing').textContent='↻ 再看一次'
+}
+$('swing').onclick=()=>{
+ if(demonstration){stopDemo();return}
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches
+ if(reduced){$('swing').textContent='左 → 右 → 左';return}
+ const start=performance.now(),period=3100
+ $('swing').textContent='停止演示'
+ function frame(t){
+  const f=Math.min(1,Math.max(0,(t-start)/period))
+  if(f>=1){stopDemo();return}
+  const angle=50*Math.cos(2*Math.PI*f)
+  $('arm').setAttribute('transform','rotate('+angle+' 168 14)')
+  demonstration=requestAnimationFrame(frame)
+ }
+ demonstration=requestAnimationFrame(frame)
+}
+$('copy').onclick=async()=>{
+ if(screen!=='final'||!state.complete)return
+ const field=$('receipt'),wanted=receipt()
+ field.value=wanted
+ let ok=false
+ try{await navigator.clipboard.writeText(wanted);ok=true}catch{
+  try{field.focus();field.select();field.setSelectionRange(0,wanted.length);ok=document.execCommand('copy')}catch{}
+ }
+ if(wanted!==receipt())return
+ $('copyStatus').textContent=ok?'已复制，请私发给邀请你的人。':'请长按上方文字并复制，或另存为文本。'
+}
+$('save').onclick=()=>{
+ if(screen!=='final'||!state.complete)return
+ const blob=new Blob(['\ufeff'+receipt().replace(/\n/g,'\r\n')+'\r\n'],{type:'text/plain;charset=utf-8'})
+ const u=URL.createObjectURL(blob),a=document.createElement('a')
+ a.href=u;a.download='Before-the-Fit-review.txt'
+ document.body.appendChild(a);a.click();a.remove()
+ setTimeout(()=>URL.revokeObjectURL(u),30000)
+ $('copyStatus').textContent='如已保存，可把这份文本私发给邀请你的人。'
+}
+$('reset').onclick=()=>{
+ if(!confirm('清空此设备上的 16 条复核进度？已发出或另存的内容不会被撤回。'))return
+ state=clean()
+ $('private').checked=true
+ try{localStorage.removeItem(key)}catch{}
+ topScreen('intro')
+}
+$('private').checked=true
+draw()
+
+</script>
+</body>
+</html>
