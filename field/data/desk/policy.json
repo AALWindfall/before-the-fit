@@ -1,0 +1,34 @@
+{
+  "rules": {
+    "local-router.mjs": "56c2d91d51d69c15a09deeebcf612d00c0bd55b9f87da4dc749c11cbc5ae9bb3",
+    "pilot-prompts.mjs": "6774dcd3d45a953420f94a85d84bbb41765ac8ffbcfdcd6c24e03fb8e39c8b48",
+    "reconsider.mjs": "4093e875ef62587ed32e8e1f3d4c741ba503312b1a495428391e9499b316b44f",
+    "read-again.mjs": "4202919b3576cd387ef6910597c078d7625292d75bfce75dd4a640eeddef59ed",
+    "final-run.mjs": "d8414506b996b66ff252d579bf2622f19a243048d4ea6f38a7efc1693e210237",
+    "FINAL.md": "7426f086f55d12b97ce6fce9864b1e6034d7507007968c405fdc17bb43b6d619"
+  },
+  "baseline": {
+    "format": "btf/field-1",
+    "name": "final",
+    "files": {
+      "spark.mjs": "d44543b319d961477ea8bbb3fd2e314318d0e1563126f0f24d77bff7c99859e2",
+      "capture.mjs": "b82b059cd30ae42db321cc3bd4a13a2b779bd2da04d0f280f17ff1af71891f4d",
+      "records.mjs": "71875b00760401a46637bc560b37349f35a4e0d3cf4c7868af9e04a5d8a9ad15",
+      "audit.mjs": "ec266f7834a08766a6be101859475092b193e5a82b2a3e4f0332e2b040d28522",
+      "questions.mjs": "51c0c37d99927131e805971cef2b50392bd7b946e13218b26e49abf3f37b2f78",
+      "local-questions.mjs": "7b31e50dc9bdd8a4d2922ae28cd0ac60ce88863d8c6b62a7078e3a139fa50608",
+      "crosscheck.mjs": "06ecc164151c61b6e7c7e358a31808bbfc6373924668bee22a75fb6efc3e0a6d",
+      "compare.mjs": "a93ef656c627bb9be3820e3b7714620e39c2dfb3e5e7ea0cf5969a618e86f6f4",
+      "upstream.json": "f211f43a2f367ec58617ee3d2ef498f2f732f226218bfa7723124194c01b4364",
+      "local.mjs": "56d6cce690c6c6f0640c5f3109d52f9562335745aa5cf8ae6d1ea9e7b87fd8a0",
+      "field/lens.mjs": "db8df184b457f4d581238dba285e966f89c0d4b1e7107e8b00cc18bac90796ac",
+      "field/batch.mjs": "b1a601222e11b5190e2a2f5dc5f59543bc662441f6a7149d28e7b508585d3805",
+      "field/grade.mjs": "c14e795b06891db6cc7ef6fbcc40e31eb8768e84aca2bf64d1a2dc57022cb1a7",
+      "field/run.mjs": "038b37e5e3fac1fb6e8fb7e57e63a4a07551c9b073b1348c8565a5c66fa4bdd8",
+      "field/PROTOCOL.md": "fa8346943fc8d8dee5ff441f22f306c596f2c76f34a24b57ce2fd771eef2482c"
+    },
+    "input": "5d3dc896dec313b645d2d8de33109ab174fed7b55e2db9f1754a0f8c48f54366",
+    "key": "357d1c01022e76984902c80901f62be16faf0513a960a57b17b17cc5d6800958"
+  },
+  "utc": "2026-12-28T06:29:53.006Z"
+}

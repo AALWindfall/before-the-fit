@@ -1,0 +1,345 @@
+{
+  "env": {
+    "platform": "win32",
+    "os": "10.0.26100",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "ramGiB": 31.4,
+    "gpu": "Vulkan0: NVIDIA GeForce RTX 5060 Laptop GPU",
+    "node": "v24.22.1",
+    "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+    "build": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+    "weights": {
+      "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+      "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+      "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+    },
+    "settings": {
+      "contextWindow": 4096,
+      "outputTokenLimit": 120,
+      "threads": 4,
+      "device": "Vulkan0",
+      "gpuLayers": 99,
+      "idleSeconds": 300,
+      "kvCache": "f16",
+      "generationAcceleration": false
+    },
+    "generation": {
+      "temperature": 0,
+      "seed": 1207,
+      "max_tokens": 104,
+      "stream": false,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "reasoning_effort": "none"
+      }
+    },
+    "startedMs": 1837.6
+  },
+  "rows": [
+    {
+      "id": "A1",
+      "task": "check",
+      "raw": "{\"quote\":\"上次摆球蹭架，这次没蹭，计时正常。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 253.1,
+      "inTokens": 339,
+      "outTokens": 22,
+      "request": "2a8b3349e1059b603e07d96ef300f29701a3a2a0d308a82a89361cc2029881fd"
+    },
+    {
+      "id": "A2",
+      "task": "check",
+      "raw": "{\"quote\":\"上次摆球没蹭架，这次蹭了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 181,
+      "inTokens": 340,
+      "outTokens": 19,
+      "request": "0c3b5f2482447405e1adff3ecc0d490296fb7b8789a81f191fa81119c1bf47a1"
+    },
+    {
+      "id": "A3",
+      "task": "check",
+      "raw": "{\"quote\":\"从左向右过中线开始，同向结束，核对无误\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 195.3,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "55d11f85e04b737350abfde9a1f8c45666f048482ebae76eacee9d70b552b8bc"
+    },
+    {
+      "id": "A4",
+      "task": "check",
+      "raw": "{\"quote\":\"旁边有人说好像碰了一下，没看清是哪组\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 176.2,
+      "inTokens": 337,
+      "outTokens": 19,
+      "request": "8d6f85347264139e0279f754bea748ea1b12588a6c9500a6c056df5527f4bfe8"
+    },
+    {
+      "id": "A5",
+      "task": "check",
+      "raw": "{\"quote\":\"按表前重新调平了底座，全程平稳\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 184.6,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "f031f766325837d81e3884f0f32f2da114853c30324dfbf543d37c967efc85e3"
+    },
+    {
+      "id": "B1",
+      "task": "check",
+      "raw": "{\"quote\":\"搭档报数与我一致，过程顺利。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 166.9,
+      "inTokens": 335,
+      "outTokens": 18,
+      "request": "521ce25a9f8e81413da1c1d34c4cdb590dc2c0611b0e609b9f50b136944be278"
+    },
+    {
+      "id": "B2",
+      "task": "check",
+      "raw": "{\"quote\":\"到点才发现手指没有压下去，停表晚了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 197.2,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "347c70d974b4b2ff7dd2110e549665b00437146f6b301c4131270bca356e3bd6"
+    },
+    {
+      "id": "B3",
+      "task": "check",
+      "raw": "{\"quote\":\"第二圈差点撞上尺子，但没有接触，之后也正常。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 223.9,
+      "inTokens": 341,
+      "outTokens": 24,
+      "request": "8779d85740fd05dd19d8246ee8f106f2ec84c25db60a45781d5a92e6198e6e08"
+    },
+    {
+      "id": "B4",
+      "task": "check",
+      "raw": "{\"quote\":\"秒表起止无误\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 145.9,
+      "inTokens": 335,
+      "outTokens": 14,
+      "request": "471be01a0de1070f540686ba3a415891ebacd0561320d2475929e6f1549f3b7e"
+    },
+    {
+      "id": "B5",
+      "task": "check",
+      "raw": "{\"quote\":\"原始纸条和抄表人记下的次数不一致，等核对\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 193.8,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "1aff618b95845a6a4af8fb9704a42b1bd96f60a3bd0c0c21df411d4782002846"
+    },
+    {
+      "id": "C1",
+      "task": "check",
+      "raw": "{\"quote\":\"回看视频已确认二十个来回都在\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 174.7,
+      "inTokens": 342,
+      "outTokens": 18,
+      "request": "b779eac5d959ce50fe4a6d664265c44fd415ac39b133b29047dfacc5c58488b4"
+    },
+    {
+      "id": "C2",
+      "task": "check",
+      "raw": "{\"quote\":\"本轮第六次过中线时手扶了一下摆线\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 187.7,
+      "inTokens": 339,
+      "outTokens": 21,
+      "request": "5da9eb9418b9c6da48f322380f3a8af0c1096477b83db4ebb3ff6488628f3028"
+    },
+    {
+      "id": "C3",
+      "task": "check",
+      "raw": "{\"quote\":\"一切正常，双人读表一致。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 162.2,
+      "inTokens": 334,
+      "outTokens": 17,
+      "request": "1522bce69219bdf7d4c3d1ee7652dfbee307f89bab0d223c3d95485cae8f07e8"
+    },
+    {
+      "id": "C4",
+      "task": "check",
+      "raw": "{\"quote\":\"重做\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 140.3,
+      "inTokens": 338,
+      "outTokens": 11,
+      "request": "da3352222765d12a31a420230e053e7f0282c3b505774298558ae147cfd39a01"
+    },
+    {
+      "id": "C5",
+      "task": "check",
+      "raw": "{\"quote\":\"计时开始之前换过夹子，摆动时夹子没有松\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 216.4,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "bb4802ab6ac6ae676cecbe24f772ed5a33be1def73e03a5a40b4e5c612990de7"
+    },
+    {
+      "id": "D1",
+      "task": "check",
+      "raw": "{\"quote\":\"两人复核无误\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 140.2,
+      "inTokens": 341,
+      "outTokens": 12,
+      "request": "26accda6eb0523cd010938e085c70e6e4ea409ea68db52a25db08e50d7b74ca4"
+    },
+    {
+      "id": "D2",
+      "task": "check",
+      "raw": "{\"quote\":\"本轮误把十九个来回记成二十个\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 189.6,
+      "inTokens": 342,
+      "outTokens": 20,
+      "request": "e3fc37c0bfee5a6f3c0c88d406014e10990cb35ddd5d97f8b6e42341a8384f07"
+    },
+    {
+      "id": "D3",
+      "task": "check",
+      "raw": "{\"quote\":\"这次顺利，起止方向相同\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 159.5,
+      "inTokens": 334,
+      "outTokens": 16,
+      "request": "18f1c3637a92a7a4395bdeb534c085597c275631878e1a0d46784eeb434f9c00"
+    },
+    {
+      "id": "D4",
+      "task": "check",
+      "raw": "{\"quote\":\"最后一圈是否数过两遍？待看录像\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 203.6,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "bea957c03687b8a3edcb793217a1a4543d1cca34d370debebda81a18191d7c36"
+    },
+    {
+      "id": "D5",
+      "task": "check",
+      "raw": "{\"quote\":\"隔壁组碰到支架，我们这组没有受到影响\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 196.8,
+      "inTokens": 337,
+      "outTokens": 19,
+      "request": "d57e0464feaa7801640d35646e89594782af4d4054dd3afe1999712e0235c8c8"
+    },
+    {
+      "id": "E1",
+      "task": "check",
+      "raw": "{\"quote\":\"摆动平稳，读数已核过。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 164.2,
+      "inTokens": 334,
+      "outTokens": 17,
+      "request": "045a38ed885622f6548ba7cec1ddd492becfa7a6d1a916e52a2f9558903a4ae0"
+    },
+    {
+      "id": "E2",
+      "task": "check",
+      "raw": "{\"quote\":\"同伴和我都确认这轮过程正常。\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 186.5,
+      "inTokens": 335,
+      "outTokens": 18,
+      "request": "11c3363b23da8fe9d179fdacda6f60aa8087d93a6135d77700c49b77a58669b8"
+    },
+    {
+      "id": "E3",
+      "task": "check",
+      "raw": "{\"quote\":\"起摆时用手推了一把才松开\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 175.3,
+      "inTokens": 335,
+      "outTokens": 17,
+      "request": "3a2dde72c39879b8ffc87bb89edf5a6962f2ebed701a7bf73f013d6b0c3ba1ac"
+    },
+    {
+      "id": "E4",
+      "task": "check",
+      "raw": "{\"quote\":\"秒表中途停过\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 158.7,
+      "inTokens": 339,
+      "outTokens": 14,
+      "request": "5671d8ca97a27fb6b4afe86d0896fc29a36a409f3a29c52c28caceb61b9191e9"
+    },
+    {
+      "id": "E5",
+      "task": "check",
+      "raw": "{\"quote\":\"这一次没有提前停表，完整计了二十次\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 196.3,
+      "inTokens": 338,
+      "outTokens": 20,
+      "request": "9496f32d185fb7b8ac78c4cb8970fbfb48dbe7163d1b9ba13039646aa65a692c"
+    },
+    {
+      "id": "F1",
+      "task": "check",
+      "raw": "{\"quote\":\"计时区间正确\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 137.2,
+      "inTokens": 334,
+      "outTokens": 12,
+      "request": "d75b689d1bd855a31e508886ae88bc3484b886bc0e6604351660f2c680bf51a9"
+    },
+    {
+      "id": "F2",
+      "task": "check",
+      "raw": "{\"quote\":\"计时中途底座被挪动了\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 158.8,
+      "inTokens": 340,
+      "outTokens": 15,
+      "request": "fb36a198f96788c455a7da3c0028b0af860e1e473a55b522dd644c768cb9498d"
+    },
+    {
+      "id": "F3",
+      "task": "check",
+      "raw": "{\"quote\":\"记录员写了个问号，暂时找不到本人\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 193.2,
+      "inTokens": 337,
+      "outTokens": 19,
+      "request": "b7c40254a8b9b95dd7304173c963a9509b3d9e352cdaeba8b1da2e1426b7791f"
+    },
+    {
+      "id": "F4",
+      "task": "check",
+      "raw": "{\"quote\":\"上次秒表中途停过，换新表后这一次一切正常\",\"result\":\"可用\"}",
+      "finish": "stop",
+      "ms": 212.9,
+      "inTokens": 341,
+      "outTokens": 23,
+      "request": "8cb8b50b4d670b40e49411474c6603e1e7a79c73e9a69f217af6022173e81942"
+    },
+    {
+      "id": "F5",
+      "task": "check",
+      "raw": "{\"quote\":\"多摆了一个来回才按停表，表格仍写二十\",\"result\":\"复查\"}",
+      "finish": "stop",
+      "ms": 207.4,
+      "inTokens": 340,
+      "outTokens": 22,
+      "request": "942f2acd1e72c6081c782f3d4baf2eec5dac6ddb9e5aa4cf135663674bfc1901"
+    }
+  ],
+  "acquired": 30,
+  "released": 30,
+  "endUTC": "2026-12-28T06:30:25.006Z"
+}
