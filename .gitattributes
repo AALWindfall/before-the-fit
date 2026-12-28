@@ -1,0 +1,16 @@
+* -text
+*.mjs text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.cjs text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.vtt text eol=lf
+field/data/unseen/* -text
+field/data/holdout/* -text
+field/camera/raw/* -text
+
+field/data/reference-trap.json -text
+field/data/probe/run.mjs -text
