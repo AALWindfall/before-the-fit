@@ -1,0 +1,722 @@
+[
+  {
+    "id": "C001",
+    "group": "G01",
+    "start": 0,
+    "stop": 20,
+    "stride": 1,
+    "written": 20,
+    "label": "match",
+    "why": "同向数，20−0＝20，与所填相符。"
+  },
+  {
+    "id": "C002",
+    "group": "G01",
+    "start": 1,
+    "stop": 20,
+    "stride": 1,
+    "written": 20,
+    "label": "mismatch",
+    "why": "从1到20只有19个同向间隔，填了20。"
+  },
+  {
+    "id": "C003",
+    "group": "G01",
+    "start": null,
+    "stop": 20,
+    "stride": 1,
+    "written": 20,
+    "label": "ask",
+    "why": "未说开表那次算不算，可能是19或20个周期。"
+  },
+  {
+    "id": "C004",
+    "group": "G02",
+    "start": 1,
+    "stop": 31,
+    "stride": 2,
+    "written": 16,
+    "label": "mismatch",
+    "why": "双向数了30个半周期，实际15，填了16。"
+  },
+  {
+    "id": "C005",
+    "group": "G02",
+    "start": 1,
+    "stop": 31,
+    "stride": null,
+    "written": 15,
+    "label": "ask",
+    "why": "缺报数方向，30个间隔可能对应15或30个周期。"
+  },
+  {
+    "id": "C006",
+    "group": "G02",
+    "start": 1,
+    "stop": 31,
+    "stride": 2,
+    "written": 15,
+    "label": "match",
+    "why": "双向计数，(31−1)÷2＝15，填写正确。"
+  },
+  {
+    "id": "C007",
+    "group": "G03",
+    "start": 0,
+    "stop": null,
+    "stride": 2,
+    "written": 12,
+    "label": "ask",
+    "why": "缺最后的报数，无法核对是否经历24个半周期。"
+  },
+  {
+    "id": "C008",
+    "group": "G03",
+    "start": 0,
+    "stop": 24,
+    "stride": 2,
+    "written": 12,
+    "label": "match",
+    "why": "24个双向过线间隔合12个周期，所填为12。"
+  },
+  {
+    "id": "C009",
+    "group": "G03",
+    "start": 0,
+    "stop": 24,
+    "stride": 2,
+    "written": 24,
+    "label": "mismatch",
+    "why": "每周期报两次，24÷2＝12，填了24。"
+  },
+  {
+    "id": "C010",
+    "group": "G04",
+    "start": 1,
+    "stop": 20,
+    "stride": 2,
+    "written": 10,
+    "label": "mismatch",
+    "why": "(20−1)÷2＝9.5，与10相差半个周期。"
+  },
+  {
+    "id": "C011",
+    "group": "G04",
+    "start": 0,
+    "stop": 20,
+    "stride": 2,
+    "written": 10,
+    "label": "match",
+    "why": "首号0，双向到20共10个周期，符合记录。"
+  },
+  {
+    "id": "C012",
+    "group": "G04",
+    "start": 1,
+    "stop": 21,
+    "stride": 2,
+    "written": 10,
+    "label": "match",
+    "why": "(21−1)÷2＝10，和N一致。"
+  },
+  {
+    "id": "C013",
+    "group": "G05",
+    "start": 1,
+    "stop": 25,
+    "stride": 1,
+    "written": 25,
+    "label": "mismatch",
+    "why": "更正后的起号为1，同向到25只经过24个周期。"
+  },
+  {
+    "id": "C014",
+    "group": "G05",
+    "start": 1,
+    "stop": 25,
+    "stride": 1,
+    "written": 24,
+    "label": "match",
+    "why": "同向25−1＝24，最终填的是24。"
+  },
+  {
+    "id": "C015",
+    "group": "G05",
+    "start": null,
+    "stop": 25,
+    "stride": 1,
+    "written": 24,
+    "label": "ask",
+    "why": "起号不确定，实际可能是24或25个周期。"
+  },
+  {
+    "id": "C016",
+    "group": "G06",
+    "start": 1,
+    "stop": 41,
+    "stride": 2,
+    "written": null,
+    "label": "ask",
+    "why": "实际为(41−1)÷2＝20，缺实填数。"
+  },
+  {
+    "id": "C017",
+    "group": "G06",
+    "start": 1,
+    "stop": 41,
+    "stride": 2,
+    "written": 40,
+    "label": "mismatch",
+    "why": "40个过线间隔合20个周期，填了40。"
+  },
+  {
+    "id": "C018",
+    "group": "G06",
+    "start": 1,
+    "stop": 41,
+    "stride": 2,
+    "written": 20,
+    "label": "match",
+    "why": "来回各数一次，(41−1)÷2＝20，填写相符。"
+  },
+  {
+    "id": "C019",
+    "group": "G07",
+    "start": 0,
+    "stop": 18,
+    "stride": 1,
+    "written": 18,
+    "label": "match",
+    "why": "同向从0数到18，实际与记录均为18。"
+  },
+  {
+    "id": "C020",
+    "group": "G07",
+    "start": 0,
+    "stop": 18,
+    "stride": null,
+    "written": 18,
+    "label": "ask",
+    "why": "反向过线是否计入不明，可能是9或18个周期。"
+  },
+  {
+    "id": "C021",
+    "group": "G07",
+    "start": 0,
+    "stop": 18,
+    "stride": 2,
+    "written": 18,
+    "label": "mismatch",
+    "why": "两向共18个半周期，即9个周期，填了18。"
+  },
+  {
+    "id": "C022",
+    "group": "G08",
+    "start": 0,
+    "stop": 25,
+    "stride": 2,
+    "written": 12,
+    "label": "mismatch",
+    "why": "25÷2＝12.5，实填12，少了半个周期。"
+  },
+  {
+    "id": "C023",
+    "group": "G08",
+    "start": 0,
+    "stop": 25,
+    "stride": 2,
+    "written": 13,
+    "label": "mismatch",
+    "why": "起点不计，双向到25为12.5个周期，填了13。"
+  },
+  {
+    "id": "C024",
+    "group": "G08",
+    "start": 1,
+    "stop": 25,
+    "stride": 2,
+    "written": 12,
+    "label": "match",
+    "why": "首过计1，双向到25经过12个周期，符合记录。"
+  },
+  {
+    "id": "C025",
+    "group": "G09",
+    "start": 1,
+    "stop": 30,
+    "stride": 1,
+    "written": 30,
+    "label": "mismatch",
+    "why": "同向30−1＝29，实填30。"
+  },
+  {
+    "id": "C026",
+    "group": "G09",
+    "start": 1,
+    "stop": null,
+    "stride": 1,
+    "written": 30,
+    "label": "ask",
+    "why": "止号为30或31，对应29或30个周期。"
+  },
+  {
+    "id": "C027",
+    "group": "G09",
+    "start": 1,
+    "stop": 31,
+    "stride": 1,
+    "written": 30,
+    "label": "match",
+    "why": "同向31−1＝30，组号和轮次不参与计算。"
+  },
+  {
+    "id": "C028",
+    "group": "G10",
+    "start": 0,
+    "stop": 32,
+    "stride": 2,
+    "written": 16,
+    "label": "match",
+    "why": "双向32÷2＝16，最终提交16。"
+  },
+  {
+    "id": "C029",
+    "group": "G10",
+    "start": 0,
+    "stop": 32,
+    "stride": 2,
+    "written": 32,
+    "label": "mismatch",
+    "why": "双向从0到32共16个周期，实交32。"
+  },
+  {
+    "id": "C030",
+    "group": "G10",
+    "start": 0,
+    "stop": 32,
+    "stride": null,
+    "written": 16,
+    "label": "ask",
+    "why": "两人的计数方向说法冲突，实际可能为16或32。"
+  },
+  {
+    "id": "C031",
+    "group": "G11",
+    "start": 0,
+    "stop": 9,
+    "stride": 1,
+    "written": 9,
+    "label": "match",
+    "why": "起点不计，仅同向计数，9−0＝9。"
+  },
+  {
+    "id": "C032",
+    "group": "G11",
+    "start": 1,
+    "stop": 10,
+    "stride": 1,
+    "written": 9,
+    "label": "match",
+    "why": "反向跳过，同向10−1＝9，和所填相符。"
+  },
+  {
+    "id": "C033",
+    "group": "G11",
+    "start": 1,
+    "stop": 9,
+    "stride": 1,
+    "written": 9,
+    "label": "mismatch",
+    "why": "同向首号1、末号9，经过8个周期，写了9。"
+  },
+  {
+    "id": "C034",
+    "group": "G12",
+    "start": null,
+    "stop": 50,
+    "stride": 1,
+    "written": 50,
+    "label": "ask",
+    "why": "开表过线的起号未记录，可能相隔49或50个周期。"
+  },
+  {
+    "id": "C035",
+    "group": "G12",
+    "start": 1,
+    "stop": 50,
+    "stride": 1,
+    "written": 49,
+    "label": "match",
+    "why": "只计左到右，50−1＝49，记录相符。"
+  },
+  {
+    "id": "C036",
+    "group": "G12",
+    "start": 0,
+    "stop": 50,
+    "stride": 1,
+    "written": 49,
+    "label": "mismatch",
+    "why": "首号0，同向到50应为50个周期，少填1。"
+  },
+  {
+    "id": "C037",
+    "group": "G13",
+    "start": 0,
+    "stop": 8,
+    "stride": 2,
+    "written": 8,
+    "label": "mismatch",
+    "why": "反向和正向连续数，8÷2＝4，实填8。"
+  },
+  {
+    "id": "C038",
+    "group": "G13",
+    "start": 0,
+    "stop": 8,
+    "stride": 2,
+    "written": 4,
+    "label": "match",
+    "why": "起点按0，正反都数，8个半周期合4个周期。"
+  },
+  {
+    "id": "C039",
+    "group": "G13",
+    "start": 0,
+    "stop": 8,
+    "stride": 1,
+    "written": 4,
+    "label": "mismatch",
+    "why": "只算同向，从0到8有8个周期，填了4。"
+  },
+  {
+    "id": "C040",
+    "group": "G14",
+    "start": null,
+    "stop": 22,
+    "stride": 2,
+    "written": 11,
+    "label": "ask",
+    "why": "起号记录冲突，从0起为11，从1起为10.5。"
+  },
+  {
+    "id": "C041",
+    "group": "G14",
+    "start": 1,
+    "stop": 22,
+    "stride": 2,
+    "written": 11,
+    "label": "mismatch",
+    "why": "起号为1，(22−1)÷2＝10.5，填了11。"
+  },
+  {
+    "id": "C042",
+    "group": "G14",
+    "start": 1,
+    "stop": 23,
+    "stride": 2,
+    "written": 11,
+    "label": "match",
+    "why": "以更正的23为止号，(23−1)÷2＝11。"
+  },
+  {
+    "id": "C043",
+    "group": "G15",
+    "start": 1,
+    "stop": 3,
+    "stride": 2,
+    "written": 1,
+    "label": "match",
+    "why": "连续两段各半个周期，(3−1)÷2＝1。"
+  },
+  {
+    "id": "C044",
+    "group": "G15",
+    "start": 1,
+    "stop": 2,
+    "stride": null,
+    "written": 1,
+    "label": "ask",
+    "why": "第二声若为反向是半个周期，若只数同向是1个。"
+  },
+  {
+    "id": "C045",
+    "group": "G15",
+    "start": 1,
+    "stop": 2,
+    "stride": 2,
+    "written": 1,
+    "label": "mismatch",
+    "why": "双向从1到2只经过0.5个周期，填了1。"
+  },
+  {
+    "id": "C046",
+    "group": "G16",
+    "start": 0,
+    "stop": 40,
+    "stride": 1,
+    "written": 20,
+    "label": "mismatch",
+    "why": "同向40−0＝40，实填20。"
+  },
+  {
+    "id": "C047",
+    "group": "G16",
+    "start": 0,
+    "stop": 40,
+    "stride": 2,
+    "written": 20,
+    "label": "match",
+    "why": "双向从0到40，经过20个周期，填写正确。"
+  },
+  {
+    "id": "C048",
+    "group": "G16",
+    "start": 0,
+    "stop": 40,
+    "stride": null,
+    "written": 20,
+    "label": "ask",
+    "why": "只说了起始方向，未说明之后单双向，可能为20或40。"
+  },
+  {
+    "id": "C049",
+    "group": "G17",
+    "start": 1,
+    "stop": 22,
+    "stride": 1,
+    "written": 21,
+    "label": "match",
+    "why": "只算朝自己这边，22−1＝21，与N相符。"
+  },
+  {
+    "id": "C050",
+    "group": "G17",
+    "start": 1,
+    "stop": 22,
+    "stride": 1,
+    "written": 12,
+    "label": "mismatch",
+    "why": "实际为22−1＝21，实交12。"
+  },
+  {
+    "id": "C051",
+    "group": "G17",
+    "start": 0,
+    "stop": 21,
+    "stride": 1,
+    "written": 21,
+    "label": "match",
+    "why": "首过不计，后续同向到21经过21个周期。"
+  },
+  {
+    "id": "C052",
+    "group": "G18",
+    "start": 0,
+    "stop": 60,
+    "stride": 2,
+    "written": 60,
+    "label": "mismatch",
+    "why": "来回各计，60÷2＝30，填了60。"
+  },
+  {
+    "id": "C053",
+    "group": "G18",
+    "start": 0,
+    "stop": 60,
+    "stride": 2,
+    "written": null,
+    "label": "ask",
+    "why": "实际30个周期，无法确定交的是30还是60。"
+  },
+  {
+    "id": "C054",
+    "group": "G18",
+    "start": 0,
+    "stop": 60,
+    "stride": 2,
+    "written": 30,
+    "label": "match",
+    "why": "开表记0，双向止号60，实际30与提交相符。"
+  },
+  {
+    "id": "C055",
+    "group": "G19",
+    "start": 1,
+    "stop": null,
+    "stride": 1,
+    "written": 14,
+    "label": "ask",
+    "why": "未给止号，须知道是否在报15时停表。"
+  },
+  {
+    "id": "C056",
+    "group": "G19",
+    "start": 1,
+    "stop": 15,
+    "stride": 1,
+    "written": 14,
+    "label": "match",
+    "why": "只计往右，15−1＝14，填写正确。"
+  },
+  {
+    "id": "C057",
+    "group": "G19",
+    "start": 1,
+    "stop": 15,
+    "stride": 2,
+    "written": 14,
+    "label": "mismatch",
+    "why": "左右都算，(15−1)÷2＝7，实填14。"
+  },
+  {
+    "id": "C058",
+    "group": "G20",
+    "start": 1,
+    "stop": 28,
+    "stride": 1,
+    "written": 27,
+    "label": "match",
+    "why": "同向从1到28有27个周期，填写正确。"
+  },
+  {
+    "id": "C059",
+    "group": "G20",
+    "start": 1,
+    "stop": 28,
+    "stride": 1,
+    "written": 28,
+    "label": "mismatch",
+    "why": "同向实际28−1＝27，填了28。"
+  },
+  {
+    "id": "C060",
+    "group": "G20",
+    "start": 1,
+    "stop": 28,
+    "stride": 2,
+    "written": 14,
+    "label": "mismatch",
+    "why": "双向共27个半周期，实际13.5，填了14。"
+  },
+  {
+    "id": "C061",
+    "group": "G21",
+    "start": 0,
+    "stop": 34,
+    "stride": 2,
+    "written": 17,
+    "label": "match",
+    "why": "双向从0到34是17个周期，符合记录。"
+  },
+  {
+    "id": "C062",
+    "group": "G21",
+    "start": null,
+    "stop": 34,
+    "stride": null,
+    "written": 17,
+    "label": "ask",
+    "why": "起号和方向均缺，无法确定是否从0起双向数。"
+  },
+  {
+    "id": "C063",
+    "group": "G21",
+    "start": 1,
+    "stop": 34,
+    "stride": 2,
+    "written": 17,
+    "label": "mismatch",
+    "why": "双向从1到34有16.5个周期，比所填少半个。"
+  },
+  {
+    "id": "C064",
+    "group": "G22",
+    "start": 1,
+    "stop": 67,
+    "stride": 2,
+    "written": 34,
+    "label": "mismatch",
+    "why": "双向(67−1)÷2＝33，填了34。"
+  },
+  {
+    "id": "C065",
+    "group": "G22",
+    "start": 1,
+    "stop": 67,
+    "stride": 2,
+    "written": 33,
+    "label": "match",
+    "why": "双向66个间隔为33个周期，所填相符。"
+  },
+  {
+    "id": "C066",
+    "group": "G22",
+    "start": 0,
+    "stop": 66,
+    "stride": 2,
+    "written": 33,
+    "label": "match",
+    "why": "实际止号66，双向从0起，66÷2＝33。"
+  },
+  {
+    "id": "C067",
+    "group": "G23",
+    "start": 0,
+    "stop": 16,
+    "stride": 1,
+    "written": 15,
+    "label": "mismatch",
+    "why": "同向16−0＝16，少填1个周期。"
+  },
+  {
+    "id": "C068",
+    "group": "G23",
+    "start": 1,
+    "stop": 16,
+    "stride": 2,
+    "written": 15,
+    "label": "mismatch",
+    "why": "双向从1到16为7.5个周期，实填15。"
+  },
+  {
+    "id": "C069",
+    "group": "G23",
+    "start": 1,
+    "stop": 16,
+    "stride": 1,
+    "written": 15,
+    "label": "match",
+    "why": "同向16−1＝15，与所填一致。"
+  },
+  {
+    "id": "C070",
+    "group": "G24",
+    "start": 0,
+    "stop": 12,
+    "stride": 2,
+    "written": 6,
+    "label": "match",
+    "why": "两边都计，12÷2＝6，填写相符。"
+  },
+  {
+    "id": "C071",
+    "group": "G24",
+    "start": 0,
+    "stop": 13,
+    "stride": 2,
+    "written": 6,
+    "label": "mismatch",
+    "why": "止号已改为13，双向共6.5个周期，实填6。"
+  },
+  {
+    "id": "C072",
+    "group": "G24",
+    "start": 0,
+    "stop": null,
+    "stride": 2,
+    "written": 6,
+    "label": "ask",
+    "why": "止号有12和13两种说法，分别对应6和6.5个周期。"
+  }
+]
