@@ -1,0 +1,106 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.15569631",
+  "summary": {
+    "figure_4a_s": {
+      "mean_absolute_gap_ms": {
+        "first_10_mean_period_s": 3.319,
+        "first_10_assume_30hz_s": 16.696,
+        "whole_file_spectrum_s": 0.238
+      },
+      "fixed_30hz_closer_mm": [
+        288,
+        573
+      ]
+    },
+    "figure_4b_s": {
+      "mean_absolute_gap_ms": {
+        "first_10_mean_period_s": 3.313,
+        "first_10_assume_30hz_s": 16.633,
+        "whole_file_spectrum_s": 0.175
+      },
+      "fixed_30hz_closer_mm": [
+        288,
+        573
+      ]
+    }
+  },
+  "periods": {
+    "dados-quarto-esfera-23.5cm.txt": {
+      "nominal_mm": 235,
+      "figure_4a_s": 0.9813864,
+      "figure_4b_s": 0.9812752,
+      "first_10_mean_period_s": 0.9825448,
+      "first_10_assume_30hz_s": 0.9766724,
+      "whole_file_spectrum_s": 0.9810409
+    },
+    "dados-quarto-esfera-28.8cm.txt": {
+      "nominal_mm": 288,
+      "figure_4a_s": 1.0796497,
+      "figure_4b_s": 1.0795396,
+      "first_10_mean_period_s": 1.0840231,
+      "first_10_assume_30hz_s": 1.0774747,
+      "whole_file_spectrum_s": 1.0794954
+    },
+    "dados-quarto-esfera-34.2cm.txt": {
+      "nominal_mm": 342,
+      "figure_4a_s": 1.1796942,
+      "figure_4b_s": 1.1795596,
+      "first_10_mean_period_s": 1.1770914,
+      "first_10_assume_30hz_s": 1.157163,
+      "whole_file_spectrum_s": 1.179414
+    },
+    "dados-quarto-esfera-40.2cm.txt": {
+      "nominal_mm": 402,
+      "figure_4a_s": 1.2729108,
+      "figure_4b_s": 1.2728075,
+      "first_10_mean_period_s": 1.2756098,
+      "first_10_assume_30hz_s": 1.2491162,
+      "whole_file_spectrum_s": 1.2725496
+    },
+    "dados-quarto-esfera-46.6cm.txt": {
+      "nominal_mm": 466,
+      "figure_4a_s": 1.3682054,
+      "figure_4b_s": 1.3682251,
+      "first_10_mean_period_s": 1.3722756,
+      "first_10_assume_30hz_s": 1.3455315,
+      "whole_file_spectrum_s": 1.3679151
+    },
+    "dados-quarto-esfera-51.7cm.txt": {
+      "nominal_mm": 517,
+      "figure_4a_s": 1.4495473,
+      "figure_4b_s": 1.4494641,
+      "first_10_mean_period_s": 1.4460782,
+      "first_10_assume_30hz_s": 1.4226576,
+      "whole_file_spectrum_s": 1.4492824
+    },
+    "dados-quarto-esfera-57.3cm.txt": {
+      "nominal_mm": 573,
+      "figure_4a_s": 1.5172332,
+      "figure_4b_s": 1.5172814,
+      "first_10_mean_period_s": 1.5240584,
+      "first_10_assume_30hz_s": 1.5111576,
+      "whole_file_spectrum_s": 1.5170912
+    },
+    "dados-quarto-esfera-61.5cm.txt": {
+      "nominal_mm": 615,
+      "figure_4a_s": 1.5843254,
+      "figure_4b_s": 1.584359,
+      "first_10_mean_period_s": 1.582685,
+      "first_10_assume_30hz_s": 1.566004,
+      "whole_file_spectrum_s": 1.5842807
+    },
+    "dados-quarto-esfera-69cm.txt": {
+      "nominal_mm": 690,
+      "figure_4a_s": 1.6766513,
+      "figure_4b_s": 1.6765215,
+      "first_10_mean_period_s": 1.673616,
+      "first_10_assume_30hz_s": 1.6535583,
+      "whole_file_spectrum_s": 1.676392
+    }
+  },
+  "unmatched": [
+    "dados-quarto-esfera-37.3cm.txt",
+    "dados-quarto-esfera-63.3_v1cm.txt",
+    "dados-quarto-esfera-63.3_v2cm.txt"
+  ]
+}

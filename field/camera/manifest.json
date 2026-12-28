@@ -1,0 +1,124 @@
+{
+  "title": "Pendulum Tracker – SimuFísica application data",
+  "creator": "Moreno de Souza, Marco Polo",
+  "version_doi": "10.5281/zenodo.15569631",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "published": "2025-06-01",
+  "source": "https://zenodo.org/api/records/15569631",
+  "files": {
+    "31.2cm.txt": {
+      "bytes": 257239,
+      "zenodo_checksum": "md5:483675c4fe8a9e4f09862548f0ae0e14",
+      "sha256": "532e7c6ba256709c283321208e3b5d6bda49a69c225923ecbd79f36d6e37addd",
+      "url": "https://zenodo.org/api/records/15569631/files/31.2cm.txt/content"
+    },
+    "L=45.8cm.txt": {
+      "bytes": 57600,
+      "zenodo_checksum": "md5:6f1bde8f9ffa303591a9fd2e7196f423",
+      "sha256": "ea8c2586a7a22ab2ecf4e97287c28c44600016ee85da0d2261d509e855916065",
+      "url": "https://zenodo.org/api/records/15569631/files/L=45.8cm.txt/content"
+    },
+    "dados-quarto-esfera-23.5cm.txt": {
+      "bytes": 49878,
+      "zenodo_checksum": "md5:59259ac3b0287383ff3e3ae21b1906fb",
+      "sha256": "5e0b5cb2175729123399cf6e897c3b9df09eeb5b092d5695d056eca00d0037a3",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-23.5cm.txt/content"
+    },
+    "dados-quarto-esfera-28.8cm.txt": {
+      "bytes": 49269,
+      "zenodo_checksum": "md5:0733fed7acbd6088e8759dfe3152a660",
+      "sha256": "533701eb12eaeb4eb0097bb0ade8a65a9ab1ee2d62634c267c7dcc8e09c922b0",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-28.8cm.txt/content"
+    },
+    "dados-quarto-esfera-34.2cm.txt": {
+      "bytes": 48597,
+      "zenodo_checksum": "md5:d1b32ddcdea46fcade02292f334278f2",
+      "sha256": "0883cdffb7501017ee6ad0926e0cf3cfb7b91037f9f89e2bc5f4e5f8831e63b8",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-34.2cm.txt/content"
+    },
+    "dados-quarto-esfera-37.3cm.csv": {
+      "bytes": 23021,
+      "zenodo_checksum": "md5:603e066389083f1cd043cecc023661f4",
+      "sha256": "543d00f63a802c518e7fa3c035643024744015728b0d7e04311b97c745ee773d",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-37.3cm.csv/content"
+    },
+    "dados-quarto-esfera-37.3cm.txt": {
+      "bytes": 18731,
+      "zenodo_checksum": "md5:2a47a5cdab92a83d9024b2fbbfa6fefa",
+      "sha256": "5907e1258b3d724df5c5d31d6fca0fa1bc46a12cfc121ffc9e43dd351c040f0d",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-37.3cm.txt/content"
+    },
+    "dados-quarto-esfera-40.2cm.txt": {
+      "bytes": 48251,
+      "zenodo_checksum": "md5:34648d16a3a169d0d1015eb8d53ddbbb",
+      "sha256": "56d7d88a8795ac510dce536fcd9b49137a39050c18dbf79bfb35adc7665d229f",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-40.2cm.txt/content"
+    },
+    "dados-quarto-esfera-46.6cm.txt": {
+      "bytes": 48995,
+      "zenodo_checksum": "md5:359dfa3a91154f6473636a382dd353aa",
+      "sha256": "c2bcef52d3275518849c4ed634c020d86603a613121baab78367365df7137e78",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-46.6cm.txt/content"
+    },
+    "dados-quarto-esfera-51.7cm.txt": {
+      "bytes": 49102,
+      "zenodo_checksum": "md5:272e238bd43ff5accf54c10faa0d0849",
+      "sha256": "cec79b62dda92a071277d03e51dfc5ed96569f7ac6a8a40256e75c19b2511ef4",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-51.7cm.txt/content"
+    },
+    "dados-quarto-esfera-57.3cm.txt": {
+      "bytes": 49110,
+      "zenodo_checksum": "md5:7d1d5794cd6d38afd55b2880c2e2cc4d",
+      "sha256": "53ce5fda991b940365ab75492886cfa4387f39db4bd2e8c746b34e81b783100b",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-57.3cm.txt/content"
+    },
+    "dados-quarto-esfera-61.5cm.txt": {
+      "bytes": 51122,
+      "zenodo_checksum": "md5:adaeb390ab9acf8c837484ec326f6045",
+      "sha256": "316fba24b3b22b0131aa2fd23121f0f24a0f6eb08b538a0e8395c4349dec5e59",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-61.5cm.txt/content"
+    },
+    "dados-quarto-esfera-63.3_v1cm.txt": {
+      "bytes": 51214,
+      "zenodo_checksum": "md5:b2d62ba211ba82a12a35a901798a2899",
+      "sha256": "03d68c93e56ea0a1fb6e8cb0bd77e6f980b3511327df36947244053b0058a08a",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-63.3_v1cm.txt/content"
+    },
+    "dados-quarto-esfera-63.3_v2cm.txt": {
+      "bytes": 50269,
+      "zenodo_checksum": "md5:da82207db36a521239a5f0f7e30ca7d0",
+      "sha256": "7ba2ded26f70fc7e9ae3eaa7dd6bf5182f4aa54d5c6e7e29df80d8a7a2ae53ec",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-63.3_v2cm.txt/content"
+    },
+    "dados-quarto-esfera-69cm.txt": {
+      "bytes": 62805,
+      "zenodo_checksum": "md5:58a9e6d48b038b3c4a76eb8f176060e3",
+      "sha256": "cd6d940eb47454d36f1e270ad2965a02bfc52e6ad927509b72f40f507bd66769",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-quarto-esfera-69cm.txt/content"
+    },
+    "dados-sala-cadeado-44.2cm.csv": {
+      "bytes": 21378,
+      "zenodo_checksum": "md5:97d72a51831afd089df640bac758858c",
+      "sha256": "26469ed4c75b1c94eb45f753ff0501178c41f99f77d05bbf461444ee9a4059ac",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-sala-cadeado-44.2cm.csv/content"
+    },
+    "dados-sala-cadeado-44.2cm.txt": {
+      "bytes": 17376,
+      "zenodo_checksum": "md5:10f2d368a1cf93c7a058a8658c9276ca",
+      "sha256": "50f32c886cc242aec31245c1f1cbf5a7e4da3390531a23eaaa19a2d8469e07ee",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-sala-cadeado-44.2cm.txt/content"
+    },
+    "dados-sala-esfera-37.3cm.csv": {
+      "bytes": 21326,
+      "zenodo_checksum": "md5:411f3c90c8fb07af8bccb603abc2f3fb",
+      "sha256": "c7392257fb2e8b3218aa630968d6fd9921d69158cd14db1344a73b832a9ce368",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-sala-esfera-37.3cm.csv/content"
+    },
+    "dados-sala-esfera-37.3cm.txt": {
+      "bytes": 17396,
+      "zenodo_checksum": "md5:5239824a385fdfd6ee86ca1043917d79",
+      "sha256": "5c147e8454d54e80aa5e528db241d91c262ae495393a1535a3a42be7d4a20f27",
+      "url": "https://zenodo.org/api/records/15569631/files/dados-sala-esfera-37.3cm.txt/content"
+    }
+  }
+}

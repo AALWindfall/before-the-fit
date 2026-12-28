@@ -1,0 +1,479 @@
+{
+  "exports": 19,
+  "export_rows": 37349,
+  "different_series": 16,
+  "different_series_rows": 35312,
+  "nominal_length_count": 14,
+  "equal_export_groups": [
+    [
+      "dados-quarto-esfera-37.3cm.csv",
+      "dados-quarto-esfera-37.3cm.txt"
+    ],
+    [
+      "dados-sala-cadeado-44.2cm.csv",
+      "dados-sala-cadeado-44.2cm.txt"
+    ],
+    [
+      "dados-sala-esfera-37.3cm.csv",
+      "dados-sala-esfera-37.3cm.txt"
+    ]
+  ],
+  "quarto_esfera_traces": [
+    "dados-quarto-esfera-23.5cm.txt",
+    "dados-quarto-esfera-28.8cm.txt",
+    "dados-quarto-esfera-34.2cm.txt",
+    "dados-quarto-esfera-37.3cm.txt",
+    "dados-quarto-esfera-40.2cm.txt",
+    "dados-quarto-esfera-46.6cm.txt",
+    "dados-quarto-esfera-51.7cm.txt",
+    "dados-quarto-esfera-57.3cm.txt",
+    "dados-quarto-esfera-61.5cm.txt",
+    "dados-quarto-esfera-63.3_v1cm.txt",
+    "dados-quarto-esfera-63.3_v2cm.txt",
+    "dados-quarto-esfera-69cm.txt"
+  ],
+  "traces": {
+    "31.2cm.txt": {
+      "files": [
+        "31.2cm.txt"
+      ],
+      "nominal_length_mm": 312,
+      "samples": 9743,
+      "observed_bounds_s": [
+        0.037,
+        381.148
+      ],
+      "rising_events": 252
+    },
+    "L=45.8cm.txt": {
+      "files": [
+        "L=45.8cm.txt"
+      ],
+      "nominal_length_mm": 458,
+      "samples": 2167,
+      "observed_bounds_s": [
+        0.015,
+        73.267
+      ],
+      "rising_events": 53
+    },
+    "dados-quarto-esfera-23.5cm.txt": {
+      "files": [
+        "dados-quarto-esfera-23.5cm.txt"
+      ],
+      "nominal_length_mm": 235,
+      "samples": 1923,
+      "observed_bounds_s": [
+        0.033,
+        64.683
+      ],
+      "rising_events": 66,
+      "first_11_rises_s": [
+        0.646254414,
+        1.628225292,
+        2.639409697,
+        3.61548858,
+        4.59808697,
+        5.585241115,
+        6.56104465,
+        7.530379144,
+        8.52362372,
+        9.485367571,
+        10.471702346
+      ],
+      "first_10_cycles_s": 9.825447932,
+      "rise_21_s": 20.272161969,
+      "first_20_cycles_s": 19.625907555
+    },
+    "dados-quarto-esfera-28.8cm.txt": {
+      "files": [
+        "dados-quarto-esfera-28.8cm.txt"
+      ],
+      "nominal_length_mm": 288,
+      "samples": 1894,
+      "observed_bounds_s": [
+        0.033,
+        63.716
+      ],
+      "rising_events": 59,
+      "first_11_rises_s": [
+        0.883039559,
+        1.965171771,
+        3.074687294,
+        4.155796457,
+        5.236753365,
+        6.322755805,
+        7.398906786,
+        8.482635885,
+        9.566353058,
+        10.646537304,
+        11.723270906
+      ],
+      "first_10_cycles_s": 10.840231348,
+      "rise_21_s": 22.543371247,
+      "first_20_cycles_s": 21.660331688
+    },
+    "dados-quarto-esfera-34.2cm.txt": {
+      "files": [
+        "dados-quarto-esfera-34.2cm.txt"
+      ],
+      "nominal_length_mm": 342,
+      "samples": 1879,
+      "observed_bounds_s": [
+        0.051,
+        63.75
+      ],
+      "rising_events": 54,
+      "first_11_rises_s": [
+        1.032322103,
+        2.201929317,
+        3.38331587,
+        4.560664298,
+        5.736715823,
+        6.916255279,
+        8.095103521,
+        9.272508094,
+        10.449593283,
+        11.627359476,
+        12.803235992
+      ],
+      "first_10_cycles_s": 11.770913888,
+      "rise_21_s": 24.582275233,
+      "first_20_cycles_s": 23.549953129
+    },
+    "dados-quarto-esfera-37.3cm.txt": {
+      "files": [
+        "dados-quarto-esfera-37.3cm.csv",
+        "dados-quarto-esfera-37.3cm.txt"
+      ],
+      "nominal_length_mm": 373,
+      "samples": 715,
+      "observed_bounds_s": [
+        0.048,
+        24.1
+      ],
+      "rising_events": 19,
+      "first_11_rises_s": [
+        1.108013564,
+        2.340574649,
+        3.573566312,
+        4.806013426,
+        6.041688723,
+        7.266192457,
+        8.49847881,
+        9.729804861,
+        10.961045607,
+        12.194343347,
+        13.426850375
+      ],
+      "first_10_cycles_s": 12.318836811,
+      "rise_21_s": null,
+      "first_20_cycles_s": null
+    },
+    "dados-quarto-esfera-40.2cm.txt": {
+      "files": [
+        "dados-quarto-esfera-40.2cm.txt"
+      ],
+      "nominal_length_mm": 402,
+      "samples": 1867,
+      "observed_bounds_s": [
+        0.032,
+        63.447
+      ],
+      "rising_events": 50,
+      "first_11_rises_s": [
+        0.841874129,
+        2.115869921,
+        3.389683383,
+        4.66557285,
+        5.935512298,
+        7.213861524,
+        8.493746049,
+        9.765677735,
+        11.042273283,
+        12.32065067,
+        13.597972585
+      ],
+      "first_10_cycles_s": 12.756098456,
+      "rise_21_s": 26.355688557,
+      "first_20_cycles_s": 25.513814428
+    },
+    "dados-quarto-esfera-46.6cm.txt": {
+      "files": [
+        "dados-quarto-esfera-46.6cm.txt"
+      ],
+      "nominal_length_mm": 466,
+      "samples": 1885,
+      "observed_bounds_s": [
+        0.032,
+        64.08
+      ],
+      "rising_events": 47,
+      "first_11_rises_s": [
+        0.241417688,
+        1.620861804,
+        2.987243423,
+        4.366315403,
+        5.732283367,
+        7.109840297,
+        8.484196027,
+        9.86418539,
+        11.236842452,
+        12.594221762,
+        13.964173876
+      ],
+      "first_10_cycles_s": 13.722756188,
+      "rise_21_s": 27.709895682,
+      "first_20_cycles_s": 27.468477993
+    },
+    "dados-quarto-esfera-51.7cm.txt": {
+      "files": [
+        "dados-quarto-esfera-51.7cm.txt"
+      ],
+      "nominal_length_mm": 517,
+      "samples": 1884,
+      "observed_bounds_s": [
+        0.0,
+        63.782
+      ],
+      "rising_events": 44,
+      "first_11_rises_s": [
+        0.247956328,
+        1.699605584,
+        3.130001005,
+        4.585568112,
+        6.019900468,
+        7.479652048,
+        8.909787679,
+        10.368259622,
+        11.819438374,
+        13.24525843,
+        14.708738703
+      ],
+      "first_10_cycles_s": 14.460782375,
+      "rise_21_s": 29.15273205,
+      "first_20_cycles_s": 28.904775722
+    },
+    "dados-quarto-esfera-57.3cm.txt": {
+      "files": [
+        "dados-quarto-esfera-57.3cm.txt"
+      ],
+      "nominal_length_mm": 573,
+      "samples": 1876,
+      "observed_bounds_s": [
+        0.031,
+        63.548
+      ],
+      "rising_events": 41,
+      "first_11_rises_s": [
+        1.159064351,
+        2.68357402,
+        4.210748234,
+        5.731369725,
+        7.256063539,
+        8.780759747,
+        10.308956949,
+        11.825963985,
+        13.352999293,
+        14.878459288,
+        16.399648407
+      ],
+      "first_10_cycles_s": 15.240584056,
+      "rise_21_s": 31.66639789,
+      "first_20_cycles_s": 30.507333539
+    },
+    "dados-quarto-esfera-61.5cm.txt": {
+      "files": [
+        "dados-quarto-esfera-61.5cm.txt"
+      ],
+      "nominal_length_mm": 615,
+      "samples": 1941,
+      "observed_bounds_s": [
+        0.001,
+        65.482
+      ],
+      "rising_events": 41,
+      "first_11_rises_s": [
+        1.051079714,
+        2.634820645,
+        4.214861277,
+        5.796957434,
+        7.380008267,
+        8.96140459,
+        10.540580683,
+        12.136075295,
+        13.714387819,
+        15.298072819,
+        16.877929319
+      ],
+      "first_10_cycles_s": 15.826849605,
+      "rise_21_s": 32.684543091,
+      "first_20_cycles_s": 31.633463377
+    },
+    "dados-quarto-esfera-63.3_v1cm.txt": {
+      "files": [
+        "dados-quarto-esfera-63.3_v1cm.txt"
+      ],
+      "nominal_length_mm": 633,
+      "samples": 1931,
+      "observed_bounds_s": [
+        0.0,
+        64.419
+      ],
+      "rising_events": 40,
+      "first_11_rises_s": [
+        0.802655299,
+        2.412138612,
+        4.013098031,
+        5.613243619,
+        7.210707132,
+        8.814440202,
+        10.422851302,
+        12.020540051,
+        13.614369176,
+        15.215502806,
+        16.81708592
+      ],
+      "first_10_cycles_s": 16.014430621,
+      "rise_21_s": 32.8224638,
+      "first_20_cycles_s": 32.019808501
+    },
+    "dados-quarto-esfera-63.3_v2cm.txt": {
+      "files": [
+        "dados-quarto-esfera-63.3_v2cm.txt"
+      ],
+      "nominal_length_mm": 633,
+      "samples": 1902,
+      "observed_bounds_s": [
+        0.031,
+        65.016
+      ],
+      "rising_events": 41,
+      "first_11_rises_s": [
+        0.564284965,
+        2.162130339,
+        3.763173785,
+        5.351592221,
+        6.941416417,
+        8.551921119,
+        10.150468578,
+        11.749296803,
+        13.340996492,
+        14.941592486,
+        16.530064047
+      ],
+      "first_10_cycles_s": 15.965779083,
+      "rise_21_s": 32.52280918,
+      "first_20_cycles_s": 31.958524216
+    },
+    "dados-quarto-esfera-69cm.txt": {
+      "files": [
+        "dados-quarto-esfera-69cm.txt"
+      ],
+      "nominal_length_mm": 690,
+      "samples": 2383,
+      "observed_bounds_s": [
+        0.033,
+        80.416
+      ],
+      "rising_events": 48,
+      "first_11_rises_s": [
+        0.188015238,
+        1.850189376,
+        3.524955932,
+        5.198219182,
+        6.874835934,
+        8.550075479,
+        10.22543638,
+        11.900933145,
+        13.575646683,
+        15.250383465,
+        16.924175146
+      ],
+      "first_10_cycles_s": 16.736159908,
+      "rise_21_s": 33.67630187,
+      "first_20_cycles_s": 33.488286632
+    },
+    "dados-sala-cadeado-44.2cm.txt": {
+      "files": [
+        "dados-sala-cadeado-44.2cm.csv",
+        "dados-sala-cadeado-44.2cm.txt"
+      ],
+      "nominal_length_mm": 442,
+      "samples": 667,
+      "observed_bounds_s": [
+        0.001,
+        22.915
+      ],
+      "rising_events": 18
+    },
+    "dados-sala-esfera-37.3cm.txt": {
+      "files": [
+        "dados-sala-esfera-37.3cm.csv",
+        "dados-sala-esfera-37.3cm.txt"
+      ],
+      "nominal_length_mm": 373,
+      "samples": 655,
+      "observed_bounds_s": [
+        0.001,
+        22.276
+      ],
+      "rising_events": 18
+    }
+  },
+  "anchor": {
+    "file": "L=45.8cm.txt",
+    "window_s": [
+      0,
+      60
+    ],
+    "rows": 1776,
+    "observed_bounds_s": [
+      0.015,
+      59.966
+    ],
+    "min_median_max_step_s": [
+      0.013,
+      0.033,
+      0.068
+    ],
+    "peak_abs_deg": 15.7672,
+    "rising_events": 44,
+    "falling_events": 44,
+    "first_last_rise_s": [
+      1.021413603,
+      59.830807909
+    ],
+    "ascending_period_s": 1.367660333,
+    "descending_period_s": 1.367671659,
+    "harmonic_period_s": 1.367601,
+    "same_rises_assuming_30hz_s": 1.349010907,
+    "assumed_30hz_minus_recorded_ms": -18.649425815,
+    "preprint_spectral_period_s": 1.363,
+    "ascending_minus_preprint_ms": 4.660332702
+  },
+  "damped": {
+    "file": "31.2cm.txt",
+    "samples": 9743,
+    "early_window_s": [
+      0,
+      60
+    ],
+    "early_rises": 53,
+    "early_period_s": 1.124085417,
+    "last_rise_s": 296.039024845,
+    "tail_min_time_s": 300,
+    "tail_samples": 1451,
+    "tail_observed_bounds_s": [
+      300.032,
+      381.148
+    ],
+    "tail_angle_bounds_deg": [
+      -2.759,
+      -0.3201
+    ],
+    "tail_rises": 0,
+    "tail_falls": 0,
+    "tail_period_s": null
+  }
+}
