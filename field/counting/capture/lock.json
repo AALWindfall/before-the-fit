@@ -1,0 +1,18 @@
+{
+  "policy": {
+    "files": {
+      "count.mjs": "364107ef9fdd65d137d9c250a2035f1ca1d1b8923474cac0679a94b157dc10a8",
+      "prompts.mjs": "59a9736479cba04670d290a0673083e74eecfbd7acd79b94af37c7d2b8b96795",
+      "PROTOCOL.md": "bfbb478df4af57bfd2005c08f94e3e818d0253c097abef34dd37432b74bb200b",
+      "trial.mjs": "6850521fe23855e016db4f39480fcbd6dc0e575586a78af8102431eb24ef3a45",
+      "run.mjs": "8e73221a99c7c2d9227555236b1ce38d1c05fabc2ff1e45771aef3bb7fe4141d",
+      "../local-router.mjs": "56c2d91d51d69c15a09deeebcf612d00c0bd55b9f87da4dc749c11cbc5ae9bb3",
+      "../batch.mjs": "b1a601222e11b5190e2a2f5dc5f59543bc662441f6a7149d28e7b508585d3805",
+      "../../spark.mjs": "d44543b319d961477ea8bbb3fd2e314318d0e1563126f0f24d77bff7c99859e2",
+      "../../records.mjs": "71875b00760401a46637bc560b37349f35a4e0d3cf4c7868af9e04a5d8a9ad15"
+    },
+    "input": "d52b58d2c4e1d863a88c0865ef8a3fb85653c408d1d5d9c3072550dfd9f87152",
+    "key": "1a347d4ee7e139056017874d5bfd5b37153fb162bd99624a8e283dc93f428ae2"
+  },
+  "startUTC": "2026-12-28T07:16:07.569Z"
+}

@@ -1,0 +1,1485 @@
+{
+  "env": {
+    "platform": "win32",
+    "os": "10.0.26100",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "ramGiB": 31.4,
+    "gpu": "Vulkan0: NVIDIA GeForce RTX 5060 Laptop GPU",
+    "node": "v24.22.1",
+    "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+    "build": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+    "weights": {
+      "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+      "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+      "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+    },
+    "settings": {
+      "contextWindow": 4096,
+      "outputTokenLimit": 120,
+      "threads": 4,
+      "device": "Vulkan0",
+      "gpuLayers": 99,
+      "idleSeconds": 300,
+      "kvCache": "f16",
+      "generationAcceleration": false
+    },
+    "generation": {
+      "temperature": 0,
+      "seed": 1207,
+      "max_tokens": 104,
+      "stream": false,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "reasoning_effort": "none"
+      }
+    },
+    "startedMs": 4099.5
+  },
+  "rows": [
+    {
+      "id": "C001",
+      "task": "direct",
+      "raw": "{\"quote\":\"第一次往右过线按表喊0，往左不数，再往右数1，喊到20停。周期数写20。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 18849.3,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "a34d4580a1262feb96665f811adc551d02d2393f1243a2ee27d5b29df28288b4"
+    },
+    {
+      "id": "C002",
+      "task": "direct",
+      "raw": "{\"quote\":\"往右过线开表就算第1次，只点往右的，数到20按停，我填了20个周期。\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 551.5,
+      "inTokens": 495,
+      "outTokens": 44,
+      "request": "45f4581b7d6564691c5f266031322b1f5fdc956c622db69d55d10c1571088270"
+    },
+    {
+      "id": "C003",
+      "task": "direct",
+      "raw": "{\"quote\":\"我记的是20个周期。开表和停表都在球往右过线时，只数往右的，最后喊20。\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 345.8,
+      "inTokens": 494,
+      "outTokens": 43,
+      "request": "1866ae46d530ba38277b2892d89797d2a65ed25a922f886da888f7d1455a1fa7"
+    },
+    {
+      "id": "C004",
+      "task": "direct",
+      "raw": "{\"quote\":\"填了16个周期。来回过线我都报数，第一次一过线就按表报一，报到三十一停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 308.2,
+      "inTokens": 492,
+      "outTokens": 39,
+      "request": "0f5499ee881a865772c04eeb4cdd113f6dcce1212c733ad368f0745cb1091cba"
+    },
+    {
+      "id": "C005",
+      "task": "direct",
+      "raw": "{\"quote\":\"过中线报一就开表，报三十一关表，记了十五个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 256.8,
+      "inTokens": 483,
+      "outTokens": 30,
+      "request": "9404b073111d0855524e74692a765f36eb53f382ab7e6dbf40fb02d83df03ec6"
+    },
+    {
+      "id": "C006",
+      "task": "direct",
+      "raw": "{\"quote\":\"首过线开表算1，往返都点，报31收。周期数填15。\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 293.6,
+      "inTokens": 486,
+      "outTokens": 35,
+      "request": "c8dc45adc82d39aa6bba42e11e456fee7abb47e15b7731a8c23cc187314ffb2c"
+    },
+    {
+      "id": "C007",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线开表喊零，两边过都喊。最后一声忘了，周期栏填了12。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 273.8,
+      "inTokens": 486,
+      "outTokens": 33,
+      "request": "fa078cbe80591740e6579b9cddf8231afceca7e23922dfbb62484164cb79ecf3"
+    },
+    {
+      "id": "C008",
+      "task": "direct",
+      "raw": "{\"quote\":\"周期栏12。过线开表念零，之后不管往哪边过线都加一，念到二十四停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 317.1,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "e369c459002d8be594548e99d8e4fc16aea6e140df47022a4e1f38cf7526adfd"
+    },
+    {
+      "id": "C009",
+      "task": "direct",
+      "raw": "{\"quote\":\"周期填的是24。第一次过线按表报0，回过来报1，来回都报，到24停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 313.9,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "6f54e3fc158e54052407982e14fd0040dedee1ce9c9be8ec83cd86a3383295b2"
+    },
+    {
+      "id": "C010",
+      "task": "direct",
+      "raw": "{\"quote\":\"过中线开表，喊的一。之后每次过线都数，到二十停，N写10。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 280.6,
+      "inTokens": 487,
+      "outTokens": 34,
+      "request": "3acd2deca4d498461edcbfc5bd903ae7231988975dfd1f2d147b806c586db27a"
+    },
+    {
+      "id": "C011",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线按表记零，正反过线全数，报到20停，填10周。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 278,
+      "inTokens": 487,
+      "outTokens": 34,
+      "request": "2a3322177046401bea010d0acc5523a86f62fb118779a6425a0091091e8e70fc"
+    },
+    {
+      "id": "C012",
+      "task": "direct",
+      "raw": "{\"quote\":\"N=10，来回穿过刻线都数，首过开表记作1，末次报21。\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 298,
+      "inTokens": 489,
+      "outTokens": 36,
+      "request": "2cea2e7608ba37067bf7593b7c01413d6a09158b7dd573c0e3cf7cd599b226b0"
+    },
+    {
+      "id": "C013",
+      "task": "direct",
+      "raw": "{\"quote\":\"周期数交了25。开表那下过线我没喊零，喊的是一，后面只数同向过线，喊25停。\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 367.8,
+      "inTokens": 496,
+      "outTokens": 45,
+      "request": "0e249da4470913cd02ca66a6046340b6c049f8c0a7be02b0527fa9a2c25c5e77"
+    },
+    {
+      "id": "C014",
+      "task": "direct",
+      "raw": "{\"quote\":\"只数向左过线，头一下向左过线开表报1，报到25关表。交的不是25，是24个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 327.8,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "b5fac18eff8446ab57d7eeab22f6dc629a751ce2a26a1e2ccc3cad13358c2611"
+    },
+    {
+      "id": "C015",
+      "task": "direct",
+      "raw": "{\"quote\":\"向左过线按表，那下好像喊了1，也可能从0起。只数向左，数到25停，周期写24。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 331.5,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "b1fdcb8af30d87ce7efb368bc9f82110151998076e326f4c93f4b6b7ede12ad0"
+    },
+    {
+      "id": "C016",
+      "task": "direct",
+      "raw": "{\"quote\":\"双向过线都算。第一次穿中线按表算1，喊到41停。周期数那格写的几我记不准了。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 340.4,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "7f21242d3b11bcf573a8ef7d64316c286f2cff20b3a98785a51f203c809b94c0"
+    },
+    {
+      "id": "C017",
+      "task": "direct",
+      "raw": "{\"quote\":\"N我填40。首过中点按表记1，两头过来都要数，末号41。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 301.9,
+      "inTokens": 488,
+      "outTokens": 35,
+      "request": "efdba51b8f95e6625d7123c1619fc91ffc4b54504e2169fba0b890e388f82ccf"
+    },
+    {
+      "id": "C018",
+      "task": "direct",
+      "raw": "{\"quote\":\"首过线按表喊一，来和回过线各喊一次，喊到四十一停，N填二十。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 302.7,
+      "inTokens": 490,
+      "outTokens": 37,
+      "request": "520559ac996fb698498e770ea2547993e06e5b78e8759154e1161a91fd628ec1"
+    },
+    {
+      "id": "C019",
+      "task": "direct",
+      "raw": "{\"quote\":\"朝门那边过线才数。开表也是朝门过线那下，记0。写了18个周期，报18收表。\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 350.7,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "347e8cb4d088617c0b2a4f4268aeed6d64819d974d3dbfe75873e61b676160f4"
+    },
+    {
+      "id": "C020",
+      "task": "direct",
+      "raw": "{\"quote\":\"朝门过线开表报0，报18停。周期一栏是18。朝窗那趟过线有没有也算我忘了。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 346.4,
+      "inTokens": 495,
+      "outTokens": 42,
+      "request": "3ea1eb90db897d13704be07c2d63bae7b96c544ff7977ca25bc5c3485e769feb"
+    },
+    {
+      "id": "C021",
+      "task": "direct",
+      "raw": "{\"quote\":\"往门那边过线按表算零，往窗那边过线也接着数，两边合起来报到18停。填了18个周期。\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 343.9,
+      "inTokens": 497,
+      "outTokens": 44,
+      "request": "78e7e7600fa261dd169a019b942c503d533170d8b640581ae138d87f278b65c0"
+    },
+    {
+      "id": "C022",
+      "task": "direct",
+      "raw": "{\"quote\":\"一过线按表算0，之后不分方向过线就报，报到二十五停，我记作12个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 318.6,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "d34d6b444558803448a69316945b048a556eb1c8dd0730250952c9ab3d9ca5f9"
+    },
+    {
+      "id": "C023",
+      "task": "direct",
+      "raw": "{\"quote\":\"周期格是13。过线开表那下没入数，后面来来回回每过线加一，报25停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 345.6,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "05e1a543129cdaccd17b0bb9fc58dcda6c82bb687c6a4fd4d646d434d575797f"
+    },
+    {
+      "id": "C024",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线开表那次也算第一下，后面每过一次线都数，来回一起喊到25停。交的是12个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 342.5,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "1b31f7492d200d310bc087c1cd22a4c6c02dd9653bc6f92f17ceb353aec0971f"
+    },
+    {
+      "id": "C025",
+      "task": "direct",
+      "raw": "{\"quote\":\"第3组，填三十周。过线开表报一，此后只记同向过线，三十停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 308.8,
+      "inTokens": 489,
+      "outTokens": 36,
+      "request": "f792100150336111f1d9f9c69ce57aae10a8d15326ac43a1e59ea823a040e450"
+    },
+    {
+      "id": "C026",
+      "task": "direct",
+      "raw": "{\"quote\":\"第3组这次只数同向过线。第一次过线按表报一，最后报的是三十还是三十一想不起来了，填的30周。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 360.5,
+      "inTokens": 498,
+      "outTokens": 45,
+      "request": "65dc7a8a346c51b5db2bb13ce47196f01cc064a74a095ae28059eaace1d795e0"
+    },
+    {
+      "id": "C027",
+      "task": "direct",
+      "raw": "{\"quote\":\"第三组第二回，我填了三十周。开表过线是第一下，以后只算同向穿线，三十一停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 328,
+      "inTokens": 493,
+      "outTokens": 40,
+      "request": "dbf4a55d95f0de95cd7fa3a324b7054879fb6875847963e38f4fb0135205d9f5"
+    },
+    {
+      "id": "C028",
+      "task": "direct",
+      "raw": "{\"quote\":\"我按表时过线算0，去也数回来也数，到32停。N原写32，交之前改成16了。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 359.7,
+      "inTokens": 497,
+      "outTokens": 44,
+      "request": "bb43f28f27c3a45b5a77a68bf4d02800a8953f10d534431a9433ef4daea28ca5"
+    },
+    {
+      "id": "C029",
+      "task": "direct",
+      "raw": "{\"quote\":\"最后交的N还是32，16写在草稿上。过中线开表叫0，两边过线都叫数，到32停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 373.9,
+      "inTokens": 497,
+      "outTokens": 44,
+      "request": "a911c88841071c4935270b055baa66de3d9c0a4d2a4897bc7b47199b2e7eddfb"
+    },
+    {
+      "id": "C030",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线开表叫0，到32停，N填16。我记得往返过线都数，搭档坚持只数了同向，没对上。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 365.9,
+      "inTokens": 499,
+      "outTokens": 46,
+      "request": "3801be0107fae30f64c8b87f5065b5e3dc1ba47f919cb37eb368959c3e58029f"
+    },
+    {
+      "id": "C031",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线开表不念，反着穿回来也不念，再跟开始一样穿过去才念一。一直只念这个方向，到九停，填九周。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 402.2,
+      "inTokens": 501,
+      "outTokens": 48,
+      "request": "261fb676e6963745c2d2492d3981511280ed5baf12bccad27f73901e96adf47c"
+    },
+    {
+      "id": "C032",
+      "task": "direct",
+      "raw": "{\"quote\":\"填九个周期。球过线我按表数一，反方向过线就跳过，回来同向才数二，照这样数到十停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 354.2,
+      "inTokens": 498,
+      "outTokens": 45,
+      "request": "a543815e782501943d4d8b9f8606df1b949f427b4a81beae252dcbac6b7944c6"
+    },
+    {
+      "id": "C033",
+      "task": "direct",
+      "raw": "{\"quote\":\"第一下过线按表数一，反向那下跳过，往后也只数同向，数到九关表。写了9个周期。\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 341.3,
+      "inTokens": 495,
+      "outTokens": 44,
+      "request": "58e5aa2f18973f7f1d352371ef8f49907c394d75bbda057144a373fb3ce60d03"
+    },
+    {
+      "id": "C034",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线起表。只算左到右，末号50，N填50。\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 264.8,
+      "inTokens": 484,
+      "outTokens": 31,
+      "request": "5107b46362c145b313996e91c7d93785124f450cf1ba2a1a7afa0195c5b58315"
+    },
+    {
+      "id": "C035",
+      "task": "direct",
+      "raw": "{\"quote\":\"左→右过线开表算第1下，右→左不计。喊到50收。周期栏49。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 299.1,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "07568868d17aefd8fd77acc2a20badea8c1f853892d16471fe71d9eee5f1f9a3"
+    },
+    {
+      "id": "C036",
+      "task": "direct",
+      "raw": "{\"quote\":\"N填49。只数左→右过线，首次左→右按表记0，末次报50。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 306.9,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "3134d09eb26fa07394006ed81a8ebc7b730e6963336d1b146857bae17092800f"
+    },
+    {
+      "id": "C037",
+      "task": "direct",
+      "raw": "{\"quote\":\"我填的周期数是8。过线开表没把这下算进去，下一回反着过线就数1，再正着过数2，一直这么数到8停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 385.7,
+      "inTokens": 504,
+      "outTokens": 51,
+      "request": "e0387389fe16ba28e71e311a1409745f0dd4cabf368a1af3a287baad56d36c25"
+    },
+    {
+      "id": "C038",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线按下表先不算，反着穿回来算一，再过去算二，照这个数到八停，填四个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 319.7,
+      "inTokens": 493,
+      "outTokens": 40,
+      "request": "b2081b8f3113fdf78315fcfe56b94ee31a0fa1fa56bedc54b836eba3234e2837"
+    },
+    {
+      "id": "C039",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线那下开表没算，反着穿回来也没算，再正着过才数1。只数正着过的，报8停，填了4个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 380,
+      "inTokens": 503,
+      "outTokens": 50,
+      "request": "e39cc95c679887c5f0b9190a2b403da51c18fe946550f862e6bb589ff2defa9c"
+    },
+    {
+      "id": "C040",
+      "task": "direct",
+      "raw": "{\"quote\":\"我填11，来回过线都接着数，报22关表。首次过线按表，我纸上记的是从0起，同桌写从1起。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 372,
+      "inTokens": 501,
+      "outTokens": 48,
+      "request": "e66f192cffb20e15cc1c246b466445e135ab3dd0d0a45226f0c6e30721fa556f"
+    },
+    {
+      "id": "C041",
+      "task": "direct",
+      "raw": "{\"quote\":\"N交了11。来回过线都数，喊二十二停。记起来了，开表头次过线算的是一，没从零喊。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 337.1,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "34a2a2bb2a6d3809a2ee2a1a9b60f40704aac259ea6d9ab6585fe90a23bd0f71"
+    },
+    {
+      "id": "C042",
+      "task": "direct",
+      "raw": "{\"quote\":\"头次过线按表喊一，来去都数。N交了11。停表那声我之前说二十二，说错了，是二十三。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 338.3,
+      "inTokens": 497,
+      "outTokens": 44,
+      "request": "d009db25cba52ee11e5e27dd8862f5c3360d7468e5b6ee1fdb8e54cdc0352829"
+    },
+    {
+      "id": "C043",
+      "task": "direct",
+      "raw": "{\"quote\":\"我就填了1个周期。第一次过中线按表说一，反向过说二，再同向过说三就停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 323.7,
+      "inTokens": 492,
+      "outTokens": 39,
+      "request": "44fc928563a5e173f1f8c44de41ec6fb03eb7823cb26809537961f6ce138b7a3"
+    },
+    {
+      "id": "C044",
+      "task": "direct",
+      "raw": "{\"quote\":\"初次过中线喊一按表，喊二就停了，周期数填1。第二声是倒着过还是同向过我忘啦。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 332.4,
+      "inTokens": 495,
+      "outTokens": 42,
+      "request": "de86fb58ce6be009b2a26c4c66ecc9532f59d5b611a2329ec17ff530cc7368b6"
+    },
+    {
+      "id": "C045",
+      "task": "direct",
+      "raw": "{\"quote\":\"第一次穿中线我喊一开表，紧接着反方向穿回来喊二就按停了，填的是1个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 294.4,
+      "inTokens": 489,
+      "outTokens": 36,
+      "request": "c1a71722c3abbbd4116496bff52e6f1ddec6a5ffa15906650b9e02b68d127645"
+    },
+    {
+      "id": "C046",
+      "task": "direct",
+      "raw": "{\"quote\":\"第一次朝黑板过线按表不算，只数朝黑板的，喊到四十按停。我把周期数写成了二十。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 304.9,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "4e210be930efcb1de179ef49a69939dfa7f7e201aeb163ff741428a7d9fad8ef"
+    },
+    {
+      "id": "C047",
+      "task": "direct",
+      "raw": "{\"quote\":\"写了二十个周期。朝黑板过线开表没数这下，背着黑板过线就数一，两个方向接着数到四十停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 324.8,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "452454d3ce1888b2dbd95602ed6d6f664847dbcddb28a9099c527c642c8a37c4"
+    },
+    {
+      "id": "C048",
+      "task": "direct",
+      "raw": "{\"quote\":\"球朝黑板那边过线按表记零，数到四十停，交的是二十个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 269.7,
+      "inTokens": 485,
+      "outTokens": 32,
+      "request": "54ca9a3d65635cc385e27ba28b4cb7a552bf21b9d7afa2ea490b7d2ec6ca9d82"
+    },
+    {
+      "id": "C049",
+      "task": "direct",
+      "raw": "{\"quote\":\"球往我这边穿线那下喊一开表，离开我那趟过线不喊，朝我来才喊。N写21，喊22停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 379.6,
+      "inTokens": 500,
+      "outTokens": 47,
+      "request": "ec3828eec83125448c37506d4a49e0a22cfd94c77c6469ca7866777e731f62dc"
+    },
+    {
+      "id": "C050",
+      "task": "direct",
+      "raw": "{\"quote\":\"喊到22停，只数球朝我过线，开表这一下就算1。周期数我交的是12。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 353.4,
+      "inTokens": 492,
+      "outTokens": 39,
+      "request": "bbea27d21541adb76af37b05c6be3bb39d8dc8659ffc30cf33068d6c5645f027"
+    },
+    {
+      "id": "C051",
+      "task": "direct",
+      "raw": "{\"quote\":\"填了二十一周。朝我过线开表没算，只数后来朝我过线的，数到二十一停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 312.9,
+      "inTokens": 490,
+      "outTokens": 37,
+      "request": "2c1a8ba68d05d37ddd73566ae61994059d6a1a9b25f1604e50d106c382ec25a9"
+    },
+    {
+      "id": "C052",
+      "task": "direct",
+      "raw": "{\"quote\":\"来回过线各算一下，过线开表时数零，数到六十就停。我周期数那栏填了60。\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 342.6,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "0c112d7543191955bd57fe6bde708bfcb9d649e6b26a72cf05bbe03489212dd4"
+    },
+    {
+      "id": "C053",
+      "task": "direct",
+      "raw": "{\"quote\":\"过线开表报0，双向接着报到60。周期栏有30跟60两个数，分不清最后填的哪个。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 343,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "883361331294bcc99ac82bdba6658e3ea5086dac58cd0039d473f8f1d5a0bd97"
+    },
+    {
+      "id": "C054",
+      "task": "direct",
+      "raw": "{\"quote\":\"最后填的是30个周期，60是停表的报数。开表那下过线没算数，后来两边经过中线都数了。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 341.4,
+      "inTokens": 498,
+      "outTokens": 44,
+      "request": "a94d7ba66d64be713cec0daeefb492e41bd58e1af66e3a94d36e7c05722a84df"
+    },
+    {
+      "id": "C055",
+      "task": "direct",
+      "raw": "{\"quote\":\"只数球从我左手边穿到右手边，首次这样过线喊1按表。交了14周，停表喊的号在草稿上没记。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 376.9,
+      "inTokens": 500,
+      "outTokens": 47,
+      "request": "3c5b6ad4134a877836f87aa75ed71c5ef41e41ea11a6bccfb123b8f2f9d4dc3b"
+    },
+    {
+      "id": "C056",
+      "task": "direct",
+      "raw": "{\"quote\":\"停表报十五，周期写十四。开始是往右过线按表喊一，往左的全跳过了。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 306,
+      "inTokens": 489,
+      "outTokens": 36,
+      "request": "f2ae081017e009722789b7f6478eb216bca48bcce241b389d6852fe780f70a98"
+    },
+    {
+      "id": "C057",
+      "task": "direct",
+      "raw": "{\"quote\":\"表格里是14个周期。往右过线开表喊1，往左过线也接着喊，左右都算，最后喊15。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 349.2,
+      "inTokens": 497,
+      "outTokens": 44,
+      "request": "03e5eac9c601e724d843caf3c169c860b7bb486ec422faa7796c6c131c368d84"
+    },
+    {
+      "id": "C058",
+      "task": "direct",
+      "raw": "{\"quote\":\"第6次我写了27周。按表那下过线算头一个，后面只记同向过线，喊到28停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 335.1,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "c3a675293694ef2ff17e627205d58ddc0203ce9da1800724abd04a54c7d4eb07"
+    },
+    {
+      "id": "C059",
+      "task": "direct",
+      "raw": "{\"quote\":\"第六回。首过线开表算一，只报同向，止号二十八，周期栏也写二十八。\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 295.2,
+      "inTokens": 489,
+      "outTokens": 36,
+      "request": "53b46ad98f2481e2653dd902c7b04cf72afbc62825d1d265292465a46a088ad6"
+    },
+    {
+      "id": "C060",
+      "task": "direct",
+      "raw": "{\"quote\":\"我这次N写14。球过线开表喊1，来回每趟过线都加1，最后一声28。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 307.1,
+      "inTokens": 492,
+      "outTokens": 39,
+      "request": "745bbc10cc1efeb0d8293b9fbf6acd1b36224a53a2aaef6cfddace8a4eb11b57"
+    },
+    {
+      "id": "C061",
+      "task": "direct",
+      "raw": "{\"quote\":\"头一回过线开表没算，之后只要穿线就数，不挑方向。周期数填十七，停表报了三十四。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 346.2,
+      "inTokens": 495,
+      "outTokens": 42,
+      "request": "bac01b057e099d540153250ddd7e2a3347d0be6f4a46ef6bc060b8fbf9c64d18"
+    },
+    {
+      "id": "C062",
+      "task": "direct",
+      "raw": "{\"quote\":\"球过线按表，报到三十四收，周期数交了十七。起头算没算、反过来过线数没数我都没记。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 336.7,
+      "inTokens": 495,
+      "outTokens": 42,
+      "request": "207c0c191681aefe48fa33b36e4bfbd24c496f9397da4e6b378f5c684e7a7496"
+    },
+    {
+      "id": "C063",
+      "task": "direct",
+      "raw": "{\"quote\":\"球过线开表直接喊一，之后每趟过线都报，到三十四停。周期数交了十七。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 296.3,
+      "inTokens": 490,
+      "outTokens": 37,
+      "request": "3c68ac1924c259974435f2db105248fd39de756ecdd9e8cbcf8aa3d76200d74c"
+    },
+    {
+      "id": "C064",
+      "task": "direct",
+      "raw": "{\"quote\":\"最后喊的六十七，周期栏写三十四。开表那次过线我就喊一了，往返过线都算。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 303.5,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "4ffd13a68e805f196e65fa0d243c47d775b353484053581cf772ce3c508d5cf8"
+    },
+    {
+      "id": "C065",
+      "task": "direct",
+      "raw": "{\"quote\":\"往返过线都报，起表那下穿线已算第一声。填的是33个周期，报67才停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 314.8,
+      "inTokens": 493,
+      "outTokens": 40,
+      "request": "15d59d023055a6a326bb449a7a663a9cd94d54b9db6a0be324e18309bf98c467"
+    },
+    {
+      "id": "C066",
+      "task": "direct",
+      "raw": "{\"quote\":\"N填33。开始过线按表算零。报六十六停的，没到六十七。过来过去每过中线我都往上数。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 342.4,
+      "inTokens": 496,
+      "outTokens": 43,
+      "request": "b22d89ac2c5d4f2c26a13bd379b89d2d596e18215ff0010d072fa0a581bfc6ea"
+    },
+    {
+      "id": "C067",
+      "task": "direct",
+      "raw": "{\"quote\":\"周期栏我填了15，过零开始不计，之后只有跟开头一样往左过线才算，报16就停。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 311.8,
+      "inTokens": 496,
+      "outTokens": 40,
+      "request": "6ed8f509ae6ffefb2eb07139206e8b2c4558513a7b4a667168645167e3d9dbf8"
+    },
+    {
+      "id": "C068",
+      "task": "direct",
+      "raw": "{\"quote\":\"开表向左过线我喊的1，向右过线不跳，来去都接着数，报16停。N填15。\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 361.7,
+      "inTokens": 495,
+      "outTokens": 44,
+      "request": "6308551940a78e11c2d8d2baa28e229e6c5a183683032966af002ceb6787be25"
+    },
+    {
+      "id": "C069",
+      "task": "direct",
+      "raw": "{\"quote\":\"报十六停。向左过线开表算头一次，反向不算，只点向左的。周期数是我填的，十五。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 322.6,
+      "inTokens": 492,
+      "outTokens": 39,
+      "request": "8bff3a0fc3579d54871ffab43385557e9712bc5ce2dfc95f6419938a1460cc03"
+    },
+    {
+      "id": "C070",
+      "task": "direct",
+      "raw": "{\"quote\":\"我在过线那下开表报0，后面两边过都算，最后报到12。交上去写的是六个周期。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 302.7,
+      "inTokens": 491,
+      "outTokens": 38,
+      "request": "de640f36cc7ab8d35b1a020d6ea8196182fc1fd980e199549cec16e5f98cb16a"
+    },
+    {
+      "id": "C071",
+      "task": "direct",
+      "raw": "{\"quote\":\"写了六周。过线按表时喊零，往返都数，停表喊十二，哦说错了，停表其实是喊十三。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 320.4,
+      "inTokens": 494,
+      "outTokens": 41,
+      "request": "8660130859ecf153a50c18f9c9e5577d32e9ba3266123864d8f816d5d0570e20"
+    },
+    {
+      "id": "C072",
+      "task": "direct",
+      "raw": "{\"quote\":\"开表那次过线记零，往返穿线都数，交的是6个周期。停表那声我听成12，按表的说是13，没确认。\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 384.8,
+      "inTokens": 502,
+      "outTokens": 49,
+      "request": "acd3e265e7673930785c68b23724d116fa413ae0db75e9bff17be61558f8f08f"
+    },
+    {
+      "id": "C001",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"20\",\"written\":\"20\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 344.7,
+      "inTokens": 554,
+      "outTokens": 28,
+      "request": "a0cc8316aac369bb39221d1794bcd87c526e9d3e5c5930f24dcea41ecc6c4916"
+    },
+    {
+      "id": "C002",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"20\",\"written\":\"20\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 224.4,
+      "inTokens": 553,
+      "outTokens": 28,
+      "request": "69621d133d702227cf89576b0dea25da36c3dd3224d63bc8c3875855ea84734f"
+    },
+    {
+      "id": "C003",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"20\",\"written\":\"20\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 211,
+      "inTokens": 552,
+      "outTokens": 26,
+      "request": "ce2e0006c0256c48bb730eefffb777d94c82587bce297974f26137fb2919047d"
+    },
+    {
+      "id": "C004",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"31\",\"written\":\"16\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 219.3,
+      "inTokens": 550,
+      "outTokens": 26,
+      "request": "dbf214f8fb52a61aca9f7c2f3841813b3aa6bd49dd020671e059715cfb459cdc"
+    },
+    {
+      "id": "C005",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"31\",\"written\":\"15\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 221.8,
+      "inTokens": 541,
+      "outTokens": 26,
+      "request": "7390593049f714f53fda51e16e02c539d6f8754908f38b8038a975c9de7abc4b"
+    },
+    {
+      "id": "C006",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"31\",\"written\":\"15\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 235.5,
+      "inTokens": 544,
+      "outTokens": 28,
+      "request": "20cf9545593df2e6ec4ef3e6bbb3153d11935a1c12b5fffb33abf8a7c595808b"
+    },
+    {
+      "id": "C007",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"12\",\"written\":\"12\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 227.1,
+      "inTokens": 544,
+      "outTokens": 28,
+      "request": "dc992e5384de095129ad527c5eb118aef0ec5eb8916c5a6ef82da2a371aaad28"
+    },
+    {
+      "id": "C008",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"24\",\"written\":\"12\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 211.1,
+      "inTokens": 549,
+      "outTokens": 26,
+      "request": "ac1d05ac3121aa881307825330d6aa259fb9141004cf4913dc429370a504a1ca"
+    },
+    {
+      "id": "C009",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"24\",\"written\":\"24\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 211.9,
+      "inTokens": 549,
+      "outTokens": 26,
+      "request": "ba5f11aa3d418c53b40861f0d7e753172bb9ceab3e976388dd3666808a89978b"
+    },
+    {
+      "id": "C010",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"20\",\"written\":\"10\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 226.6,
+      "inTokens": 545,
+      "outTokens": 28,
+      "request": "3078e751c1caaad0cb8538b9c12e1c2ead156144e88adf73c003f3a6d95dfff2"
+    },
+    {
+      "id": "C011",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"20\",\"written\":\"10\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 237.9,
+      "inTokens": 545,
+      "outTokens": 28,
+      "request": "4170b1e535fafb20b02fc7ac9168a32a0b24f41a8617a27887fd22b230f6c733"
+    },
+    {
+      "id": "C012",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"21\",\"written\":\"10\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 246.3,
+      "inTokens": 547,
+      "outTokens": 28,
+      "request": "df46acbfb376ec22f2b204e94e2f52ca55fc644bd2a2651919374f7bb898c082"
+    },
+    {
+      "id": "C013",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"25\",\"written\":\"25\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 224.8,
+      "inTokens": 554,
+      "outTokens": 26,
+      "request": "f2cba6f4c06b349d8739d130dcf7d37d04270381f80f08aa0cf3da09b8098efe"
+    },
+    {
+      "id": "C014",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"24\",\"written\":\"?\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 209.2,
+      "inTokens": 554,
+      "outTokens": 25,
+      "request": "2d804989707a23c86790befeb940896da5e829bb59a8524232d8ba6b2f878886"
+    },
+    {
+      "id": "C015",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"25\",\"written\":\"24\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 215.9,
+      "inTokens": 554,
+      "outTokens": 26,
+      "request": "dbeeea617b14e00dc68d8c4b92b960e86f94bed1af5d17b9461a7e24e020c91a"
+    },
+    {
+      "id": "C016",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"41\",\"written\":\"?\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 204.7,
+      "inTokens": 552,
+      "outTokens": 25,
+      "request": "fee3e9c0d668939ac84f4c7749683b8dd65f8b6f7c3a28cbdbb6d84635aa613f"
+    },
+    {
+      "id": "C017",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"40\",\"written\":\"41\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 216.2,
+      "inTokens": 546,
+      "outTokens": 26,
+      "request": "654856e38995ddcb706e11dd08c94f5ed1db06c0f67bfc7bd72b412e754c305f"
+    },
+    {
+      "id": "C018",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"41\",\"written\":\"20\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 244.1,
+      "inTokens": 548,
+      "outTokens": 28,
+      "request": "7c0128ee46608a6d41dbe8bdfe4565c1e9bb79a351df6e1b20cb1d216d428b5f"
+    },
+    {
+      "id": "C019",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"18\",\"written\":\"18\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 232.7,
+      "inTokens": 554,
+      "outTokens": 26,
+      "request": "54310250a889ba7166eabee7cd5b95a1d0375eda2c3c1b5363d57337c468a833"
+    },
+    {
+      "id": "C020",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"18\",\"written\":\"18\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 229.2,
+      "inTokens": 553,
+      "outTokens": 26,
+      "request": "3519062e2a8ac238b944d899005893e119be05f1383aa3bf579290df36a694dd"
+    },
+    {
+      "id": "C021",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"18\",\"written\":\"18\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 214.3,
+      "inTokens": 555,
+      "outTokens": 26,
+      "request": "c5995bdbcaef4f48dd5531c00f50b0ed9323efd2f25af7167d039f001f762655"
+    },
+    {
+      "id": "C022",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"25\",\"written\":\"12\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 220.1,
+      "inTokens": 549,
+      "outTokens": 26,
+      "request": "73ca57542c652b7857a56e7045dc9defbe5596a22e9a2d0659e19ff20abc889d"
+    },
+    {
+      "id": "C023",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"25\",\"written\":\"13\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 228.4,
+      "inTokens": 552,
+      "outTokens": 26,
+      "request": "29438d5ffcbc1cd696d3b7a9b70200d9609266df6a7b875049b8895dbeadd604"
+    },
+    {
+      "id": "C024",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"25\",\"written\":\"12\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 237,
+      "inTokens": 552,
+      "outTokens": 28,
+      "request": "44240ba75ab5b4a918d39755738bea21626b110411aecc6c4637e1679b69e113"
+    },
+    {
+      "id": "C025",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"30\",\"written\":\"15\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 213.1,
+      "inTokens": 547,
+      "outTokens": 26,
+      "request": "922e3ee608ae77a6c98667b393543d6b396345a451c0245cfb006dd0c71fe43a"
+    },
+    {
+      "id": "C026",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"30\",\"written\":\"30\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 217.9,
+      "inTokens": 556,
+      "outTokens": 26,
+      "request": "47056519043df94b5506a6a133e40637f027116f7ceb0762fec32784f521d537"
+    },
+    {
+      "id": "C027",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"31\",\"written\":\"30\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 230,
+      "inTokens": 551,
+      "outTokens": 28,
+      "request": "f33324724ce4c3c8eb435f9c3dd0ec5a1661a023766d20cb5518c3cfe34244f3"
+    },
+    {
+      "id": "C028",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"16\",\"written\":\"32\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 208.8,
+      "inTokens": 555,
+      "outTokens": 26,
+      "request": "d8a97dbbd81bc6656ee481d09989ffb8cf608bf84f8cefb2397ea8ec07926298"
+    },
+    {
+      "id": "C029",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"32\",\"written\":\"16\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 213.1,
+      "inTokens": 555,
+      "outTokens": 26,
+      "request": "27176d769e2c8368f1ebc8aec5704bf506b4c23df6e2563a91366071c53b079e"
+    },
+    {
+      "id": "C030",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"32\",\"written\":\"16\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 213.1,
+      "inTokens": 557,
+      "outTokens": 26,
+      "request": "0caa33765fd9f4b309bf9d739a78bf2c3024327ce1357303ca2751c922068321"
+    },
+    {
+      "id": "C031",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"9\",\"written\":\"9\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 204.3,
+      "inTokens": 559,
+      "outTokens": 24,
+      "request": "e49a7719df4eb945b81a7502ba8cd0f14bd6e124ef007ce2182d0743b05a4070"
+    },
+    {
+      "id": "C032",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"?\",\"written\":\"9\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 211.4,
+      "inTokens": 556,
+      "outTokens": 24,
+      "request": "2e8cc73ec8bd99abd0aec7fda13d6e763069b628351bf3cf6d80a87f478235bd"
+    },
+    {
+      "id": "C033",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"9\",\"written\":\"9\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 217.4,
+      "inTokens": 553,
+      "outTokens": 24,
+      "request": "af17a1d522ef12a82010316df5caa395402c7ef6b78c2a99a3be1ebc3fe1b115"
+    },
+    {
+      "id": "C034",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"50\",\"written\":\"?\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 212.6,
+      "inTokens": 542,
+      "outTokens": 25,
+      "request": "503b89e3b60f5b6821e76665da7ff235a9fb8e675624e73a78a1e41657147f90"
+    },
+    {
+      "id": "C035",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"50\",\"written\":\"49\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 225.4,
+      "inTokens": 549,
+      "outTokens": 28,
+      "request": "9fe12bb97a6ac517c081bb339677e291d709f95773e4460b54e9a10a5e6da5ff"
+    },
+    {
+      "id": "C036",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"50\",\"written\":\"49\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 230.1,
+      "inTokens": 549,
+      "outTokens": 26,
+      "request": "60f747dcca2489d776c6d22e68d51025979bdfe61a101aced84396980f905e0c"
+    },
+    {
+      "id": "C037",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"8\",\"written\":\"8\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 216.5,
+      "inTokens": 562,
+      "outTokens": 24,
+      "request": "f855c44c8319b2ef2cf6c3772505b9e6794dd28924e8b518eb420dd0267f284b"
+    },
+    {
+      "id": "C038",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"8\",\"written\":\"4\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 205.8,
+      "inTokens": 551,
+      "outTokens": 24,
+      "request": "a9d8a608bc6db99cba24f2134c0dd3b7b8e80ef6de269d9d217ec61144857b90"
+    },
+    {
+      "id": "C039",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"8\",\"written\":\"4\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 199.6,
+      "inTokens": 561,
+      "outTokens": 24,
+      "request": "7d63e1b158715d5d719dcdfcf820c8f5bed206b2566f1dab8a40693b17601ebe"
+    },
+    {
+      "id": "C040",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"22\",\"written\":\"11\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 213.2,
+      "inTokens": 559,
+      "outTokens": 26,
+      "request": "30bc21847d477ffebee031b00abf063bda28a031f9a8315bc6c0bfb9bf2e9959"
+    },
+    {
+      "id": "C041",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"22\",\"written\":\"?\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 214.7,
+      "inTokens": 554,
+      "outTokens": 25,
+      "request": "69c9730b06ffb6e380c9e1bd7f2aa6c1a1a8e53882a63e3e87d7dcd40f12ce2d"
+    },
+    {
+      "id": "C042",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"23\",\"written\":\"11\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 230.8,
+      "inTokens": 555,
+      "outTokens": 26,
+      "request": "eb33f361192f66ccdfaa84c3869c5204c69027c56d39e4f5e0781612af828749"
+    },
+    {
+      "id": "C043",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"1\",\"written\":\"1\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 218,
+      "inTokens": 550,
+      "outTokens": 26,
+      "request": "592025b2d6f472c9f641b56a834d6e9532894a6eba7b5385164108dd0224d096"
+    },
+    {
+      "id": "C044",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"1\",\"written\":\"1\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 198,
+      "inTokens": 553,
+      "outTokens": 24,
+      "request": "a265ade965da2c1b5199958fea7463b8bccb7caab7c1e5c7a5299d4fa89833fd"
+    },
+    {
+      "id": "C045",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"1\",\"written\":\"1\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 216.2,
+      "inTokens": 547,
+      "outTokens": 26,
+      "request": "cf94b454f9ca7edd3778ccdb40831cad67e92f3cb860c4a14f3979b5587d3cce"
+    },
+    {
+      "id": "C046",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"40\",\"written\":\"20\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 219.3,
+      "inTokens": 549,
+      "outTokens": 26,
+      "request": "39a39f4b504e1adbfbf31799ccf5727b5492b68d362361d57441c58995f2b9df"
+    },
+    {
+      "id": "C047",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"40\",\"written\":\"20\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 232.8,
+      "inTokens": 552,
+      "outTokens": 26,
+      "request": "cb963dfe68a50629fa9451adaaee1ad1fced4cbff45974123a6742a4f44148b2"
+    },
+    {
+      "id": "C048",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"40\",\"written\":\"20\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 227.4,
+      "inTokens": 543,
+      "outTokens": 28,
+      "request": "8143405343947656867e213119e198335dcaca5640dc545452edbeb97b231f25"
+    },
+    {
+      "id": "C049",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"22\",\"written\":\"21\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 209.6,
+      "inTokens": 558,
+      "outTokens": 26,
+      "request": "3eedb061fe41be72004b3c9701cc46621ec44b70c1a86298b7280d8e57ceaa9b"
+    },
+    {
+      "id": "C050",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"22\",\"written\":\"12\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 234.6,
+      "inTokens": 550,
+      "outTokens": 28,
+      "request": "8e49e37b0a4818b2dd396c16b1ca6ba3eb21d03e34ac65b8b932f1a543787923"
+    },
+    {
+      "id": "C051",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"21\",\"written\":\"20\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 237.3,
+      "inTokens": 548,
+      "outTokens": 28,
+      "request": "f6c1201e225cc8989ea9d270f1c5fd499fcad5e51ffc3022f37b1f5e4949f152"
+    },
+    {
+      "id": "C052",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"60\",\"written\":\"60\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 218,
+      "inTokens": 552,
+      "outTokens": 26,
+      "request": "278228f2358b4fefea00752d46cee6ad4ea349ab290b1dfb707786e6936ff9ac"
+    },
+    {
+      "id": "C053",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"60\",\"written\":\"?\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 202.2,
+      "inTokens": 552,
+      "outTokens": 25,
+      "request": "69fda6be20dc3b2761e819d6f04346ebe51afbf41cdfe9fcfccafbd085422800"
+    },
+    {
+      "id": "C054",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"30\",\"written\":\"30\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 211.6,
+      "inTokens": 556,
+      "outTokens": 26,
+      "request": "153f037608a7117701ba915676c64d1a8ccca011120234265036f8fa4587c831"
+    },
+    {
+      "id": "C055",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"14\",\"written\":\"?\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 213.6,
+      "inTokens": 558,
+      "outTokens": 25,
+      "request": "74ee8b34712201233d3ed65d815d619c2ff52a9459d1cd86a5ea209e32871c0b"
+    },
+    {
+      "id": "C056",
+      "task": "slots",
+      "raw": "{\"start\":\"?\",\"stride\":\"?\",\"stop\":\"15\",\"written\":\"14\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 219,
+      "inTokens": 547,
+      "outTokens": 26,
+      "request": "9bcced07666dbe124d455330365a6846aa315299e66d8c0980fb18d2ab8c3c6b"
+    },
+    {
+      "id": "C057",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"15\",\"written\":\"14\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 237.8,
+      "inTokens": 555,
+      "outTokens": 28,
+      "request": "d90cc3bb7635994997cabddfe42ad8ac0ec408c29eeeb99404aa7e276b91e15f"
+    },
+    {
+      "id": "C058",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"28\",\"written\":\"27\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 221.2,
+      "inTokens": 554,
+      "outTokens": 28,
+      "request": "2b16bc4bd52aecb412ece1dfaf8239602d656c6f3707a13a32de84c6cc72ef6a"
+    },
+    {
+      "id": "C059",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"28\",\"written\":\"28\",\"judgment\":\"match\"}",
+      "finish": "stop",
+      "ms": 217.2,
+      "inTokens": 547,
+      "outTokens": 26,
+      "request": "9ee9eef74a95a8d57b87787467bbc44f1a499f4cd3bac9cea5717c940f5ef1fa"
+    },
+    {
+      "id": "C060",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"28\",\"written\":\"14\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 222.1,
+      "inTokens": 550,
+      "outTokens": 26,
+      "request": "6c880c20232bc67b58946b5f4788b94a993f17fb0a6b3f730d7f5e8aa90fa323"
+    },
+    {
+      "id": "C061",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"34\",\"written\":\"17\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 224.8,
+      "inTokens": 553,
+      "outTokens": 26,
+      "request": "4e0a52aca5d9db6393f846f7bc058556e0d95f87628d1e5e1828f8f55c19d1e4"
+    },
+    {
+      "id": "C062",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"34\",\"written\":\"17\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 222.5,
+      "inTokens": 553,
+      "outTokens": 26,
+      "request": "62c8fa63d7d57ef4a004bce855be15368f39d8b5bc6c29e8e3f78499a7b50978"
+    },
+    {
+      "id": "C063",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"1\",\"stop\":\"34\",\"written\":\"17\",\"judgment\":\"mismatch\"}",
+      "finish": "stop",
+      "ms": 223,
+      "inTokens": 548,
+      "outTokens": 28,
+      "request": "2592dccd285a0ce9f87f89fdb1b02490ef0bce1d6024138a4612c353396f7102"
+    },
+    {
+      "id": "C064",
+      "task": "slots",
+      "raw": "{\"start\":\"1\",\"stride\":\"2\",\"stop\":\"67\",\"written\":\"34\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 215.6,
+      "inTokens": 549,
+      "outTokens": 26,
+      "request": "22edf93b7eba356474bf626e1fb2959419c46345ebb18fa90eff0af7cc826a13"
+    },
+    {
+      "id": "C065",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"67\",\"written\":\"33\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 213.3,
+      "inTokens": 551,
+      "outTokens": 26,
+      "request": "3a47d44ce78a95e456c2374d6c8796ee5294fee48783e5d1cbb77be63fb3bca1"
+    },
+    {
+      "id": "C066",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"66\",\"written\":\"33\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 216.7,
+      "inTokens": 554,
+      "outTokens": 26,
+      "request": "94969f896b6fd95f11dc14f2cbc2ad40bc3222d391dca7d1e9ddcf7518511bed"
+    },
+    {
+      "id": "C067",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"16\",\"written\":\"15\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 226.9,
+      "inTokens": 554,
+      "outTokens": 26,
+      "request": "8afac6f16a6f990cf8036056c760a1ffb437c0e21c0e0c6633009d908e5ee681"
+    },
+    {
+      "id": "C068",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"16\",\"written\":\"15\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 220.2,
+      "inTokens": 553,
+      "outTokens": 26,
+      "request": "009e253efe2fc3519181d27f8f16ce991950a8417d619766f79dc773482a2a3d"
+    },
+    {
+      "id": "C069",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"1\",\"stop\":\"16\",\"written\":\"15\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 216.6,
+      "inTokens": 550,
+      "outTokens": 26,
+      "request": "6b968e8b9cd09f383f5b2267d5e9acd0e255fdad7aecf6e98c86b42dd542bcfb"
+    },
+    {
+      "id": "C070",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"12\",\"written\":\"6\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 205.6,
+      "inTokens": 549,
+      "outTokens": 25,
+      "request": "20319cac118e59bf6b0982b76ad895429e9a9103b26e9dae178bd9a913b4abe8"
+    },
+    {
+      "id": "C071",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"13\",\"written\":\"6\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 203.6,
+      "inTokens": 552,
+      "outTokens": 25,
+      "request": "44baabb16550e02bff248280a316cf432d598a41271a306c251e857c46535836"
+    },
+    {
+      "id": "C072",
+      "task": "slots",
+      "raw": "{\"start\":\"0\",\"stride\":\"2\",\"stop\":\"13\",\"written\":\"6\",\"judgment\":\"ask\"}",
+      "finish": "stop",
+      "ms": 210.9,
+      "inTokens": 560,
+      "outTokens": 25,
+      "request": "f2157baa1b6a33e7651de9e282f4c9cd272505adca533516e19d305a443fff0d"
+    }
+  ],
+  "acquired": 144,
+  "released": 144,
+  "endUTC": "2026-12-28T07:18:23.335Z"
+}
