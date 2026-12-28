@@ -1,0 +1,12 @@
+{
+  "files": {
+    "briefs.mjs": "014478d4cd74916beb41709a2b0ed0bfc8ffdd873bdb5dee30e9d70c540dccc8",
+    "REQUESTS.md": "4238a509ecae0a76f51c141677180abf4704a894a68200ff1b4bcdf4fe725cf1",
+    "trace.mjs": "b63fd93bbc2460f93c2132a01f0b6c6908e41ff3d39ddf4112328f8953ce3df6",
+    "local-router.mjs": "56c2d91d51d69c15a09deeebcf612d00c0bd55b9f87da4dc749c11cbc5ae9bb3",
+    "measure.mjs": "30e34d0032bbd396c7bea9f98812392e23b7fcb0ec38a308fea9dea547072769",
+    "camera/manifest.json": "3afeca8f449b63ff389c80d4db4b4c54534fa0e6ca0e828bba5ed571954eaf14",
+    "run-briefs.mjs": "89f0afa0d85c05b636d6920fde9d96f661f6a4f3383db48fc643bbcaf5787930"
+  },
+  "utc": "2026-12-28T06:35:40.756Z"
+}

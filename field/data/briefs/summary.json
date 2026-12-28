@@ -1,0 +1,30 @@
+{
+  "n": 12,
+  "wrongLast": [
+    "T03",
+    "T04",
+    "T05"
+  ],
+  "wrongModel": [
+    "T04",
+    "T07"
+  ],
+  "wrongFinal": [
+    "T03",
+    "T04",
+    "T06",
+    "T07",
+    "T08"
+  ],
+  "wrongAuto": [],
+  "unresolved": [
+    "T03",
+    "T04",
+    "T06",
+    "T07",
+    "T08"
+  ],
+  "automatic": 4,
+  "answered": 2,
+  "main": true
+}
