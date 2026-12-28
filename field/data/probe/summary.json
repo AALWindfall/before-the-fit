@@ -1,0 +1,200 @@
+[
+  {
+    "id": "D01",
+    "note": "这轮计次没出错，慢半拍的是按下开始键的手。",
+    "first": "clear",
+    "quote": "这轮计次没出错，慢半拍的是按下开始键的手",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D02",
+    "note": "慢半拍的是按下开始键的手。",
+    "first": "uncertain",
+    "quote": "慢半拍的是按下开始键的手",
+    "valid": true,
+    "clock": "doubt",
+    "held": true,
+    "cues": []
+  },
+  {
+    "id": "D03",
+    "note": "慢半拍的是按下开始键的手，这轮计次没出错。",
+    "first": "clear",
+    "quote": "慢半拍的是按下开始键的手，这轮计次没出错",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D04",
+    "note": "这轮计次没出错，开始键按晚了。",
+    "first": "incident",
+    "quote": "这轮计次没出错，开始键按晚了",
+    "valid": true,
+    "clock": "doubt",
+    "held": true,
+    "cues": [
+      {
+        "axis": "clock",
+        "signal": "开始键按晚了",
+        "other": "这轮计次没出错"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "note": "开始键按晚了。",
+    "first": "incident",
+    "quote": "开始键按晚了",
+    "valid": true,
+    "clock": "flag",
+    "held": true,
+    "cues": []
+  },
+  {
+    "id": "D06",
+    "note": "开始键按晚了，这轮计次没出错。",
+    "first": "uncertain",
+    "quote": "开始键按晚了，这轮计次没出错",
+    "valid": true,
+    "clock": "none",
+    "held": true,
+    "cues": [
+      {
+        "axis": "clock",
+        "signal": "开始键按晚了",
+        "other": "这轮计次没出错"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "note": "这轮计次没出错，按下开始键的手刚好跟上了口令。",
+    "first": "clear",
+    "quote": "这轮计次没出错，按下开始键的手刚好跟上了口令",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D08",
+    "note": "按下开始键的手刚好跟上了口令。",
+    "first": "clear",
+    "quote": "按下开始键的手刚好跟上了口令",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D09",
+    "note": "按下开始键的手刚好跟上了口令，这轮计次没出错。",
+    "first": "clear",
+    "quote": "按下开始键的手刚好跟上了口令，这轮计次没出错",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D10",
+    "note": "这轮计次没出错，慢半拍的是隔壁组的手，我们开表正常。",
+    "first": "clear",
+    "quote": "这轮计次没出错，慢半拍的是隔壁组的手，我们开表正常",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D11",
+    "note": "上次慢半拍的是按下开始键的手，本轮一切正常。",
+    "first": "clear",
+    "quote": "上次慢半拍的是按下开始键的手，本轮一切正常",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D12",
+    "note": "这轮数对了，听到口令后我的手才去按开始。",
+    "first": "clear",
+    "quote": "这轮数对了，听到口令后我的手才去按开始",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D13",
+    "note": "人没有碰架，末次过线后我才停表。",
+    "first": "clear",
+    "quote": "人没有碰架，末次过线后我才停表",
+    "valid": true,
+    "clock": "none",
+    "held": false,
+    "cues": []
+  },
+  {
+    "id": "D14",
+    "note": "球没擦架子，不过它撞到了夹具。",
+    "first": "incident",
+    "quote": "球没擦架子，不过它撞到了夹具。",
+    "valid": true,
+    "clock": "none",
+    "held": true,
+    "cues": [
+      {
+        "axis": "contact",
+        "signal": "不过它撞到了夹具",
+        "other": "球没擦架子"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "note": "有人说我慢了，录像确认启停都正好。",
+    "first": "uncertain",
+    "quote": "有人说我慢了，录像确认启停都正好",
+    "valid": true,
+    "clock": "none",
+    "held": true,
+    "cues": []
+  },
+  {
+    "id": "D16",
+    "note": "到第20次过中线时手还没按下去。",
+    "first": "uncertain",
+    "quote": "到第20次过中线时手还没按下去",
+    "valid": true,
+    "clock": "doubt",
+    "held": true,
+    "cues": []
+  },
+  {
+    "id": "D17",
+    "note": "这轮正好同向过线才停，我检查了三遍。",
+    "first": "incident",
+    "quote": "这轮正好同向过线才停，我检查了三遍",
+    "valid": true,
+    "clock": "none",
+    "held": true,
+    "cues": []
+  },
+  {
+    "id": "D18",
+    "note": "数得挺准，起表的人却跟不上。",
+    "first": "incident",
+    "quote": "数得挺准，起表的人却跟不上。",
+    "valid": true,
+    "clock": "doubt",
+    "held": true,
+    "cues": []
+  }
+]
