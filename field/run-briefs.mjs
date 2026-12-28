@@ -1,0 +1,21 @@
+import path from 'node:path';
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+process.env.SPARK_HARNESS ||= path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../.harness');
+const {briefLock,archive,evaluateBriefs}=await import('./measure.mjs');
+const {briefs,task}=await import('./briefs.mjs');
+const {collect}=await import('./local-router.mjs');
+const {save}=await import('./batch.mjs');
+const out=process.argv[2];
+if(!out||process.argv.length!==3)throw Error('Expected a new output folder');
+const source=archive();
+fs.mkdirSync(out);
+const write=(n,v)=>save(path.join(out,n+'.json'),v);
+write('lock',{files:briefLock(),utc:new Date().toISOString()});
+const record=await collect(async ask=>{
+  for(const {id,note} of briefs)await ask(id,'span',task(note));
+});
+write('run',record);
+const x=evaluateBriefs(record,source.series);
+write('summary',x.summary);
+console.log(x.summary);

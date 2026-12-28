@@ -1,0 +1,57 @@
+// Recreate the exact example files, exercising the pinned SparkACEHarness gate on disk.
+// Output directories are new. Faults are injected only in memory or in this private test directory.
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+import {strToU8,strFromU8} from 'fflate';
+process.env.SPARK_HARNESS ||= path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../.harness');
+const {base,harness,hash}=await import('../spark.mjs');
+const {getJSON,save,confirmHarness}=await import('./batch.mjs');
+const {loadDesk}=await import('./results.mjs');
+const {cameraData}=await import('./measure.mjs');
+const {exampleDraft,seal,start,verifyLedger}=await import('./review.mjs');
+const {encodeReceiptBook,checkReceiptBook,makeParts,compressBook}=await import('./booklet.mjs');
+const {makeGate}=await import('../gate.mjs');
+const {encodeBook}=await import('../book.mjs');
+const {viewForBook}=await import('./booklet.mjs');
+const [out,...rest]=process.argv.slice(2);
+if(!out||rest.length)throw Error('Use node field/deliver.mjs NEW_DIRECTORY');
+confirmHarness(harness);
+const layout=getJSON(path.join(base,'layout.json'));
+const data=loadDesk();
+const {rows:measures}=cameraData();
+const d=path.resolve(out);
+fs.mkdirSync(d);
+const target='Before-the-Fit.xlsx',file=path.join(d,target),receipt=path.join(d,'Decisions.json');
+const history=[await seal(data,[],exampleDraft(data))];
+save(receipt,history);
+const onDisk=await verifyLedger(data,getJSON(receipt));
+const expected=await encodeReceiptBook(layout,data,onDisk,measures);
+const check=async ()=>checkReceiptBook(fs.readFileSync(file),layout,data,await verifyLedger(data,getJSON(receipt)),measures);
+const gate=await makeGate(d);
+fs.writeFileSync(file,encodeBook(viewForBook(data,history[0]),'headers'));
+const empty=await gate('headers-only',[target]);
+assert(empty.continue&&empty.independent[0]);
+fs.writeFileSync(file,expected);
+const repaired=await gate('same-path-repair',[target]);
+assert(!repaired.continue&&!repaired.independent.some(Boolean));
+await check();
+const parts=makeParts(layout,data,history,measures);
+const key='xl/worksheets/sheet2.xml';
+const before=strFromU8(parts[key]);
+const changed=before.replace(/(<c r="I32" [^>]*><is><t[^>]*>)Hold(<\/t>)/,'$1Use$2');
+assert.notEqual(changed,before,'Expected F3 in I32');
+parts[key]=strToU8(changed);
+fs.writeFileSync(file,compressBook(parts));
+const altered=await (await makeGate(d))('changed-choice',[target]);
+try{await check()}catch(e){altered.domain=e.message}
+assert.match(altered.domain||'',/sheet2/);
+fs.writeFileSync(file,expected);
+const fresh=await (await makeGate(d))('fresh-final',[target]);
+assert(!fresh.continue&&!fresh.independent.some(Boolean));
+const valid=await check();
+const details={harness:data.env.harness,empty,repaired,altered,fresh,valid,
+  book:hash(fs.readFileSync(file)),receipt:hash(fs.readFileSync(receipt))};
+save(path.join(d,'Delivery.json'),details);
+console.log('Verified receipt, source decisions, calculated values and every exported part',details.book);

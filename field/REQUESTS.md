@@ -1,0 +1,7 @@
+# Can a camera trace answer the request?
+
+The archive has time series and no Chinese instructions. We authored twelve requests for those series. Two ask for different extents on the **same** file. The file, analysis window and rising direction come from a preset in the host. Only the language model reads the intent of the note. It may propose the first ten complete intervals, twenty, or a request for clarification. It cannot choose a file, execute code, invent an endpoint or turn two exports into two runs.
+
+Before the calls we fixed each file, query, intended operation and window in [briefs.mjs](briefs.mjs). Ask each once in order on the pinned local setup. Preserve abstentions and incorrect routes. Compare the last explicit 10/20 numeral, Spark alone, then a copied-quote and ambiguity check. Require an exact quote containing the same complete count token and one unambiguous value in the request to route automatically. If in doubt the tool asks a person. This guard has limited language coverage.
+
+The main checks are whether the first two requests route correctly, whether 20 cycles are refused on the short trace while ten return both source brackets, whether the 300 s tail stays unresolved and whether any automatic route picks the wrong count. Compute all 12 outcomes, including how many resolved requests were sent back. These are worked examples designed alongside the prompt, separate from all blind data. We compare to the recorded plot for additional context, without treating it as ground truth.

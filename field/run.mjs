@@ -1,0 +1,35 @@
+// node field/run.mjs OUT NAME notes.json|trials.csv [sealed-key.json]
+// Reads inputs plus the digest of the sealed key. No scoring, no retries.
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+const repo=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+process.env.SPARK_HARNESS ||= path.join(repo,'.harness');
+const {infer,harness}=await import('../spark.mjs');
+const {questionRun}=await import('../local-questions.mjs');
+const {applyBatch}=await import('../compare.mjs');
+const {candidateRows}=await import('./lens.mjs');
+const {dataRows,groupFor,evaluate,confirmHarness,manifest,seal,save,emptyCapture}=await import('./batch.mjs');
+const [out,name,input,key,...rest]=process.argv.slice(2);
+if(!out||!input||rest.length||!/^[a-z][a-z0-9-]{0,25}$/.test(name))throw Error('Use node field/run.mjs NEW_DIRECTORY NAME INPUT [KEY]');
+confirmHarness(harness);
+const snapshot=manifest(name,input,key);
+const source=dataRows(input);
+fs.mkdirSync(out);
+const write=(f,data)=>save(path.join(out,f+'.json'),data);
+write('lock',{...snapshot,utc:new Date().toISOString()});
+console.log('Locked',name,source.length,snapshot.input);
+const first=await infer(source);
+write('first',first);
+const g=groupFor(name,source,first);
+const extra=await questionRun([g]);
+write('extra',extra);
+const [v2]=applyBatch([g],extra);
+const challenge=candidateRows(v2);
+const focus=challenge.length ? await infer(challenge) : emptyCapture();
+write('focus',focus);
+const evidence=evaluate(name,source,{first,extra,focus});
+assert.deepEqual(manifest(name,input,key),snapshot);
+write('sealed',{...seal(out,evidence),end:new Date().toISOString()});
+console.log('Complete / requests',first.acquired,extra.acquired,focus.acquired);
