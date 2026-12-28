@@ -1,0 +1,24 @@
+{
+  "format": "btf/field-1",
+  "name": "pairs",
+  "files": {
+    "spark.mjs": "d44543b319d961477ea8bbb3fd2e314318d0e1563126f0f24d77bff7c99859e2",
+    "capture.mjs": "b82b059cd30ae42db321cc3bd4a13a2b779bd2da04d0f280f17ff1af71891f4d",
+    "records.mjs": "71875b00760401a46637bc560b37349f35a4e0d3cf4c7868af9e04a5d8a9ad15",
+    "audit.mjs": "ec266f7834a08766a6be101859475092b193e5a82b2a3e4f0332e2b040d28522",
+    "questions.mjs": "51c0c37d99927131e805971cef2b50392bd7b946e13218b26e49abf3f37b2f78",
+    "local-questions.mjs": "7b31e50dc9bdd8a4d2922ae28cd0ac60ce88863d8c6b62a7078e3a139fa50608",
+    "crosscheck.mjs": "06ecc164151c61b6e7c7e358a31808bbfc6373924668bee22a75fb6efc3e0a6d",
+    "compare.mjs": "a93ef656c627bb9be3820e3b7714620e39c2dfb3e5e7ea0cf5969a618e86f6f4",
+    "upstream.json": "f211f43a2f367ec58617ee3d2ef498f2f732f226218bfa7723124194c01b4364",
+    "local.mjs": "56d6cce690c6c6f0640c5f3109d52f9562335745aa5cf8ae6d1ea9e7b87fd8a0",
+    "field/lens.mjs": "db8df184b457f4d581238dba285e966f89c0d4b1e7107e8b00cc18bac90796ac",
+    "field/batch.mjs": "b1a601222e11b5190e2a2f5dc5f59543bc662441f6a7149d28e7b508585d3805",
+    "field/grade.mjs": "c14e795b06891db6cc7ef6fbcc40e31eb8768e84aca2bf64d1a2dc57022cb1a7",
+    "field/run.mjs": "038b37e5e3fac1fb6e8fb7e57e63a4a07551c9b073b1348c8565a5c66fa4bdd8",
+    "field/PROTOCOL.md": "fa8346943fc8d8dee5ff441f22f306c596f2c76f34a24b57ce2fd771eef2482c"
+  },
+  "input": "750bbcd3c235b907525d8368f80898befdfd7911f2d18a6f585efbbb38a7b3c1",
+  "key": "551ff243ee7a132f7066dbf9f2fa8a5df8cc3a08c99fff5cae05823bc931d814",
+  "utc": "2026-12-28T06:19:25.379Z"
+}
