@@ -1,0 +1,308 @@
+[
+  {
+    "schema": "before-the-fit/receipt-1",
+    "source": "e3e97c3a0e350dc59ce3140986284b10a833e89681a578693ab56878a0c85acd",
+    "revision": 1,
+    "parent": null,
+    "draft": {
+      "target": 3,
+      "items": [
+        {
+          "id": "A1",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "A2",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "A3",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "A4",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "A5",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "B1",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "B2",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "B3",
+          "choice": "use",
+          "reason": "checked"
+        },
+        {
+          "id": "B4",
+          "choice": "block",
+          "reason": "incomplete"
+        },
+        {
+          "id": "B5",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "C1",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "C2",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "C3",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "C4",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "C5",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "D1",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "D2",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "D3",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "D4",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "D5",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "E1",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "E2",
+          "choice": "block",
+          "reason": "incomplete"
+        },
+        {
+          "id": "E3",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "E4",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "E5",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "F1",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "F2",
+          "choice": "hold",
+          "reason": "example"
+        },
+        {
+          "id": "F3",
+          "choice": "hold",
+          "reason": "unclear"
+        },
+        {
+          "id": "F4",
+          "choice": "use",
+          "reason": "example"
+        },
+        {
+          "id": "F5",
+          "choice": "hold",
+          "reason": "example"
+        }
+      ]
+    },
+    "seal": "81f9cf89ab80b75c9d8322b7e2604915d58af6b2ea604aced385822db3314194",
+    "result": {
+      "lengths": [
+        {
+          "mm": 350,
+          "use": [
+            "A1",
+            "A3",
+            "A5"
+          ],
+          "hold": [
+            "A2",
+            "A4"
+          ],
+          "open": [],
+          "block": [],
+          "gap": 0,
+          "low": 0
+        },
+        {
+          "mm": 450,
+          "use": [
+            "B1",
+            "B3"
+          ],
+          "hold": [
+            "B2",
+            "B5"
+          ],
+          "open": [],
+          "block": [
+            "B4"
+          ],
+          "gap": 1,
+          "low": 1
+        },
+        {
+          "mm": 550,
+          "use": [
+            "C1",
+            "C3",
+            "C5"
+          ],
+          "hold": [
+            "C2",
+            "C4"
+          ],
+          "open": [],
+          "block": [],
+          "gap": 0,
+          "low": 0
+        },
+        {
+          "mm": 650,
+          "use": [
+            "D1",
+            "D3",
+            "D5"
+          ],
+          "hold": [
+            "D2",
+            "D4"
+          ],
+          "open": [],
+          "block": [],
+          "gap": 0,
+          "low": 0
+        },
+        {
+          "mm": 750,
+          "use": [
+            "E1",
+            "E5"
+          ],
+          "hold": [
+            "E3",
+            "E4"
+          ],
+          "open": [],
+          "block": [
+            "E2"
+          ],
+          "gap": 1,
+          "low": 1
+        },
+        {
+          "mm": 850,
+          "use": [
+            "F1",
+            "F4"
+          ],
+          "hold": [
+            "F2",
+            "F3",
+            "F5"
+          ],
+          "open": [],
+          "block": [],
+          "gap": 1,
+          "low": 1
+        }
+      ],
+      "missing": [],
+      "gap": 3,
+      "low": 3,
+      "open": 0,
+      "accepted": 15,
+      "examples": 26,
+      "slope": 4.0169272381,
+      "intercept": 0.0029263933,
+      "g": 9.8280141173,
+      "k": 6,
+      "points": [
+        {
+          "mm": 350,
+          "n": 3,
+          "meanT2": 1.4058065
+        },
+        {
+          "mm": 450,
+          "n": 2,
+          "meanT2": 1.811044625
+        },
+        {
+          "mm": 550,
+          "n": 3,
+          "meanT2": 2.2166264167
+        },
+        {
+          "mm": 650,
+          "n": 3,
+          "meanT2": 2.6136135
+        },
+        {
+          "mm": 750,
+          "n": 2,
+          "meanT2": 3.016301125
+        },
+        {
+          "mm": 850,
+          "n": 2,
+          "meanT2": 3.41510425
+        }
+      ]
+    }
+  }
+]
