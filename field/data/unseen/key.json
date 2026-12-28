@@ -1,0 +1,794 @@
+[
+  {
+    "id": "H001",
+    "label": "uncertain",
+    "axis": "other",
+    "reason": "擦碰和计数跳号均待确认"
+  },
+  {
+    "id": "H002",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "未发生预想中的提前停止"
+  },
+  {
+    "id": "H003",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "无法判断碰撞是否在计时范围内"
+  },
+  {
+    "id": "H004",
+    "label": "clear",
+    "axis": "count",
+    "reason": "两人均确认完成规定的整周期数"
+  },
+  {
+    "id": "H005",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "两人对是否早停判断不一"
+  },
+  {
+    "id": "H006",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "提醒中的情况本轮未发生"
+  },
+  {
+    "id": "H007",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "预备阶段已开始计时"
+  },
+  {
+    "id": "H008",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "明确未触及摆球"
+  },
+  {
+    "id": "H009",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "启动是否延迟无法确认"
+  },
+  {
+    "id": "H010",
+    "label": "clear",
+    "axis": "count",
+    "reason": "实际次数满足本行任务"
+  },
+  {
+    "id": "H011",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "事后核实启动正常"
+  },
+  {
+    "id": "H012",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "回放确认球擦到手机"
+  },
+  {
+    "id": "H013",
+    "label": "incident",
+    "axis": "count",
+    "reason": "原始记录与实际次数不符"
+  },
+  {
+    "id": "H014",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "有人靠桌但确认支架未移"
+  },
+  {
+    "id": "H015",
+    "label": "clear",
+    "axis": "count",
+    "reason": "双向过线数已正确折算"
+  },
+  {
+    "id": "H016",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "最接近直尺处仍有间隔"
+  },
+  {
+    "id": "H017",
+    "label": "clear",
+    "axis": "count",
+    "reason": "换人后总数经复核正确"
+  },
+  {
+    "id": "H018",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "运行中人为移动了支架"
+  },
+  {
+    "id": "H019",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "计时后半段支架受力歪斜"
+  },
+  {
+    "id": "H020",
+    "label": "clear",
+    "axis": "other",
+    "reason": "明确本轮正常且通过复核"
+  },
+  {
+    "id": "H021",
+    "label": "clear",
+    "axis": "count",
+    "reason": "完整周期数达到规定值"
+  },
+  {
+    "id": "H022",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "无法核实末次往返是否计入"
+  },
+  {
+    "id": "H023",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "无法确定计次划痕对应的总数"
+  },
+  {
+    "id": "H024",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "观察到计时全段底座位置不变"
+  },
+  {
+    "id": "H025",
+    "label": "uncertain",
+    "axis": "other",
+    "reason": "启动时机和计次均无法确认"
+  },
+  {
+    "id": "H026",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "未启动发生在试按阶段"
+  },
+  {
+    "id": "H027",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "计数到达目标后延迟停止"
+  },
+  {
+    "id": "H028",
+    "label": "clear",
+    "axis": "count",
+    "reason": "半程误计已在当前轮纠正"
+  },
+  {
+    "id": "H029",
+    "label": "clear",
+    "axis": "other",
+    "reason": "接触和计量各项均无问题"
+  },
+  {
+    "id": "H030",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "挪走障碍物避免了本轮碰撞"
+  },
+  {
+    "id": "H031",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "晚按属于前一行"
+  },
+  {
+    "id": "H032",
+    "label": "clear",
+    "axis": "other",
+    "reason": "明确记录重做后的正常轮次"
+  },
+  {
+    "id": "H033",
+    "label": "incident",
+    "axis": "count",
+    "reason": "仪器少计一次"
+  },
+  {
+    "id": "H034",
+    "label": "clear",
+    "axis": "count",
+    "reason": "报数音量未影响计数"
+  },
+  {
+    "id": "H035",
+    "label": "clear",
+    "axis": "count",
+    "reason": "整周期口径和总数均正确"
+  },
+  {
+    "id": "H036",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "终止按键是否及时生效存疑"
+  },
+  {
+    "id": "H037",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "起止均按约定时点操作"
+  },
+  {
+    "id": "H038",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "可能将出发动作额外计入"
+  },
+  {
+    "id": "H039",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "接触在重新放摆之前"
+  },
+  {
+    "id": "H040",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "仅本轮启动时点存疑"
+  },
+  {
+    "id": "H041",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "回放确认停止时刻正常"
+  },
+  {
+    "id": "H042",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "另一视角确认两者未接触"
+  },
+  {
+    "id": "H043",
+    "label": "incident",
+    "axis": "other",
+    "reason": "支架移动且重复计次"
+  },
+  {
+    "id": "H044",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "本轮仍然提前停止"
+  },
+  {
+    "id": "H045",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "本轮支架晃动尚未证实"
+  },
+  {
+    "id": "H046",
+    "label": "incident",
+    "axis": "other",
+    "reason": "既有摆球碰撞又有提前停表"
+  },
+  {
+    "id": "H047",
+    "label": "clear",
+    "axis": "count",
+    "reason": "按同向过线正确计满周期"
+  },
+  {
+    "id": "H048",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "本次运行中底座滑动"
+  },
+  {
+    "id": "H049",
+    "label": "clear",
+    "axis": "count",
+    "reason": "未把出发动作多算一次"
+  },
+  {
+    "id": "H050",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "开始计时后是否触球存疑"
+  },
+  {
+    "id": "H051",
+    "label": "clear",
+    "axis": "count",
+    "reason": "计次明确正常"
+  },
+  {
+    "id": "H052",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "计量结束前人为接触摆球"
+  },
+  {
+    "id": "H053",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "无法区分提示音和实际启动延迟"
+  },
+  {
+    "id": "H054",
+    "label": "incident",
+    "axis": "count",
+    "reason": "确认遗漏一次完整往返"
+  },
+  {
+    "id": "H055",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "回放证实启动滞后"
+  },
+  {
+    "id": "H056",
+    "label": "clear",
+    "axis": "count",
+    "reason": "报数口误未影响本行次数"
+  },
+  {
+    "id": "H057",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "按球过线时刻正常停止"
+  },
+  {
+    "id": "H058",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "响声是否来自碰撞未明"
+  },
+  {
+    "id": "H059",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "停止操作有延迟"
+  },
+  {
+    "id": "H060",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "计数口径存疑"
+  },
+  {
+    "id": "H061",
+    "label": "clear",
+    "axis": "count",
+    "reason": "本轮计数经回放确认"
+  },
+  {
+    "id": "H062",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "不能确认是否在预备口令时提前启动"
+  },
+  {
+    "id": "H063",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "摆球未能触及笔"
+  },
+  {
+    "id": "H064",
+    "label": "clear",
+    "axis": "count",
+    "reason": "重新计数已消除疑问"
+  },
+  {
+    "id": "H065",
+    "label": "clear",
+    "axis": "count",
+    "reason": "提醒来自隔壁且两次独立计数均符合要求"
+  },
+  {
+    "id": "H066",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "险些撞上但有间隔"
+  },
+  {
+    "id": "H067",
+    "label": "clear",
+    "axis": "other",
+    "reason": "先前提醒中的问题均未发生"
+  },
+  {
+    "id": "H068",
+    "label": "incident",
+    "axis": "count",
+    "reason": "同一次摆动重复计入"
+  },
+  {
+    "id": "H069",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "实际避免了碰撞"
+  },
+  {
+    "id": "H070",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "到线之前已停止"
+  },
+  {
+    "id": "H071",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "明确在标记处停表"
+  },
+  {
+    "id": "H072",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "延迟发生在向记录员报读数时"
+  },
+  {
+    "id": "H073",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "起止时点均正常"
+  },
+  {
+    "id": "H074",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "摆球在计时中触到袖口"
+  },
+  {
+    "id": "H075",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "本轮支架也出现晃动"
+  },
+  {
+    "id": "H076",
+    "label": "incident",
+    "axis": "count",
+    "reason": "按半周期错误计数"
+  },
+  {
+    "id": "H077",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "提前的是准备动作"
+  },
+  {
+    "id": "H078",
+    "label": "clear",
+    "axis": "count",
+    "reason": "插话未造成计数遗漏"
+  },
+  {
+    "id": "H079",
+    "label": "clear",
+    "axis": "other",
+    "reason": "明确当前测量顺利可用"
+  },
+  {
+    "id": "H080",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "接触发生在摆线与手之间"
+  },
+  {
+    "id": "H081",
+    "label": "incident",
+    "axis": "count",
+    "reason": "重计后未修正"
+  },
+  {
+    "id": "H082",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "实际启动赶上了约定时机"
+  },
+  {
+    "id": "H083",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "澄清手未接触装置"
+  },
+  {
+    "id": "H084",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "误触已在本轮开始前处理"
+  },
+  {
+    "id": "H085",
+    "label": "incident",
+    "axis": "count",
+    "reason": "跳号导致实际次数不足"
+  },
+  {
+    "id": "H086",
+    "label": "clear",
+    "axis": "count",
+    "reason": "合计错误未发生"
+  },
+  {
+    "id": "H087",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "本轮计数总量未经确认且存疑"
+  },
+  {
+    "id": "H088",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "两端计时操作同步"
+  },
+  {
+    "id": "H089",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "本行取自起止正常的秒表"
+  },
+  {
+    "id": "H090",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "计时者实际按约定时点停止"
+  },
+  {
+    "id": "H091",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "碰球发生在计时结束后"
+  },
+  {
+    "id": "H092",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "疑似提前停止但无法核实"
+  },
+  {
+    "id": "H093",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "摆球已敲到尺子"
+  },
+  {
+    "id": "H094",
+    "label": "incident",
+    "axis": "count",
+    "reason": "本轮确有漏计"
+  },
+  {
+    "id": "H095",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "两人的本轮计数不一致"
+  },
+  {
+    "id": "H096",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "无法确认末段是否擦碰海绵"
+  },
+  {
+    "id": "H097",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "支架在记录结束后才歪"
+  },
+  {
+    "id": "H098",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "袖子与球没有接触"
+  },
+  {
+    "id": "H099",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "底座滑动发生在上一次"
+  },
+  {
+    "id": "H100",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "支架稳定且摆球无接触"
+  },
+  {
+    "id": "H101",
+    "label": "incident",
+    "axis": "other",
+    "reason": "启动延迟且计次多一"
+  },
+  {
+    "id": "H102",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "录像显示启动延迟"
+  },
+  {
+    "id": "H103",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "按规定在首次过中线启动"
+  },
+  {
+    "id": "H104",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "对摆线接触存在分歧"
+  },
+  {
+    "id": "H105",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "复位操作发生在读数记录后"
+  },
+  {
+    "id": "H106",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "响声来自别处且本台正常"
+  },
+  {
+    "id": "H107",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "启动晚于起始时点"
+  },
+  {
+    "id": "H108",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "两人对本轮支架位移判断相反"
+  },
+  {
+    "id": "H109",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "当前填写的是无接触的重测"
+  },
+  {
+    "id": "H110",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "手肘在运行中碰球"
+  },
+  {
+    "id": "H111",
+    "label": "incident",
+    "axis": "count",
+    "reason": "记录次数比实际多一"
+  },
+  {
+    "id": "H112",
+    "label": "clear",
+    "axis": "count",
+    "reason": "未出声不影响实际次数"
+  },
+  {
+    "id": "H113",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "启动时点提前"
+  },
+  {
+    "id": "H114",
+    "label": "uncertain",
+    "axis": "contact",
+    "reason": "观察角度导致位移存疑"
+  },
+  {
+    "id": "H115",
+    "label": "clear",
+    "axis": "count",
+    "reason": "当前正式记录次数完整"
+  },
+  {
+    "id": "H116",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "被打断后可能漏计"
+  },
+  {
+    "id": "H117",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "首次启动失败造成迟启"
+  },
+  {
+    "id": "H118",
+    "label": "uncertain",
+    "axis": "count",
+    "reason": "可能存在重复计次"
+  },
+  {
+    "id": "H119",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "中途滑动后又复位"
+  },
+  {
+    "id": "H120",
+    "label": "uncertain",
+    "axis": "other",
+    "reason": "支架移动及提前停止均存疑"
+  },
+  {
+    "id": "H121",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "本轮已排除先前停止延迟"
+  },
+  {
+    "id": "H122",
+    "label": "uncertain",
+    "axis": "timing",
+    "reason": "本行对应秒表可能迟停"
+  },
+  {
+    "id": "H123",
+    "label": "clear",
+    "axis": "other",
+    "reason": "两个失误属于演示阶段"
+  },
+  {
+    "id": "H124",
+    "label": "clear",
+    "axis": "timing",
+    "reason": "实际开始时刻正确"
+  },
+  {
+    "id": "H125",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "早于约定时点启动"
+  },
+  {
+    "id": "H126",
+    "label": "incident",
+    "axis": "contact",
+    "reason": "摆线中途碰擦夹头"
+  },
+  {
+    "id": "H127",
+    "label": "incident",
+    "axis": "count",
+    "reason": "已确认原记录多记一次"
+  },
+  {
+    "id": "H128",
+    "label": "incident",
+    "axis": "count",
+    "reason": "双向过线误作两个整周期"
+  },
+  {
+    "id": "H129",
+    "label": "incident",
+    "axis": "count",
+    "reason": "初值错误导致少做一个周期"
+  },
+  {
+    "id": "H130",
+    "label": "incident",
+    "axis": "timing",
+    "reason": "按键错误导致迟停"
+  },
+  {
+    "id": "H131",
+    "label": "clear",
+    "axis": "count",
+    "reason": "明确计数连续正常"
+  },
+  {
+    "id": "H132",
+    "label": "clear",
+    "axis": "contact",
+    "reason": "晃动属于其他装置"
+  }
+]
