@@ -6,6 +6,7 @@ import {createRequire} from 'node:module';
 import * as esbuild from 'esbuild';
 import {gzipSync,strToU8} from 'fflate';
 import {experiments,loadDesk} from '../results.mjs';
+import {supplement} from '../queue/site.mjs';
 import {cameraData} from '../measure.mjs';
 import {replay as countReplay} from '../counting/trial.mjs';
 import {getJSON,here} from '../batch.mjs';
@@ -32,13 +33,13 @@ const studies=experiments();
 const camera=cameraData();
 const original=getJSON(path.join(here,'example','Delivery.json'));
 const layout=getJSON(path.join(base,'layout.json'));
-const payload={desk,studies,camera,layout,original,counting:countReplay()};
+const payload={desk,studies,camera,layout,original,counting:countReplay(),...supplement(desk,dir,file)};
 const packed=Buffer.from(gzipSync(strToU8(JSON.stringify(payload)),{level:8,mtime:0})).toString('base64');
 const code=outputFiles[0].text.replaceAll(/<\/script/gi,'<\\/script');
 const require=createRequire(import.meta.url);
 const libs=fs.readFileSync(path.resolve(path.dirname(require.resolve('fflate')),'../LICENSE'),'utf8');
 const notices=[libs,read('type/manrope-license.txt'),read('type/source-serif-4-license.txt')].join('\n\n').replaceAll('<','&lt;');
-const css=read('studio.css').replace(/URL\(([\w-]+\.woff2)\)/g,(_,f)=>'url("data:font/woff2;base64,'+fs.readFileSync(path.join(ui,'type',f)).toString('base64')+'")');
+const css=(read('studio.css')+'\n'+read('return.css')+'\n'+read('lab.css')+'\n'+read('confirm.css')).replace(/URL\(([\w-]+\.woff2)\)/g,(_,f)=>'url("data:font/woff2;base64,'+fs.readFileSync(path.join(ui,'type',f)).toString('base64')+'")');
 const html='<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'+
   '<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">'+
   '<meta name="description" content="Decide which pendulum trials to keep before the fit is visible. Check the original note, local Spark replies and camera timestamps.">'+
