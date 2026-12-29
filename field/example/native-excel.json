@@ -1,0 +1,2474 @@
+{
+  "schema": "before-the-fit/desktop-excel-1",
+  "utc": "2026-12-29T06:52:32Z",
+  "engine": "Microsoft Excel desktop",
+  "operation": "CalculateFullRebuild",
+  "tolerance": 1E-09,
+  "independentFit": "Mean squared period by length, pairwise differences with free intercept",
+  "sourceCsv": "5d3dc896dec313b645d2d8de33109ab174fed7b55e2db9f1754a0f8c48f54366",
+  "decisions": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32",
+  "returns": "6df49bd662e1721b64d4f1f352978c11c6bf549c262a173a562bdd159b4e0284",
+  "books": [
+    {
+      "file": "Before-the-Fit.xlsx",
+      "sha256": "8a1df3d34200d8cf2a50003777706cc609d3488e17d01b6cf786fb9aa5bf3c93",
+      "sheets": 5,
+      "readOnly": true,
+      "formulaCount": 117,
+      "maxCacheVsReference": 3.552713678800501E-15,
+      "maxExcelVsReference": 7.105427357601002E-15,
+      "maxExcelVsCache": 1.7763568394002505E-15,
+      "initialFormulaValues": {
+        "Plan!D5": 15.0,
+        "Plan!F5": 28.0,
+        "Plan!H5": 2.0,
+        "Plan!B8": 28.0,
+        "Plan!C8": 6.0,
+        "Plan!D8": 4.096734432142857,
+        "Plan!E8": -0.03557914053571398,
+        "Plan!F8": 9.636557667641558,
+        "Plan!B9": 15.0,
+        "Plan!C9": 6.0,
+        "Plan!D9": 4.0169272380952386,
+        "Plan!E9": 0.0029263932539684845,
+        "Plan!F9": 9.828014117347431,
+        "Plan!G9": 15.0,
+        "Plan!H9": 3.0,
+        "Plan!B12": 0.35,
+        "Plan!C12": 5.0,
+        "Plan!D12": 1.4080219,
+        "Plan!E12": 3.0,
+        "Plan!F12": 1.4058065,
+        "Plan!G12": 2.0,
+        "Plan!H12": 0.0,
+        "Plan!B13": 0.45,
+        "Plan!C13": 4.0,
+        "Plan!D13": 1.8303884375,
+        "Plan!E13": 2.0,
+        "Plan!F13": 1.811044625,
+        "Plan!G13": 3.0,
+        "Plan!H13": 1.0,
+        "Plan!B14": 0.55,
+        "Plan!C14": 5.0,
+        "Plan!D14": 2.2171263000000003,
+        "Plan!E14": 3.0,
+        "Plan!F14": 2.2166264166666667,
+        "Plan!G14": 2.0,
+        "Plan!H14": 0.0,
+        "Plan!B15": 0.65,
+        "Plan!C15": 5.0,
+        "Plan!D15": 2.5661045000000002,
+        "Plan!E15": 3.0,
+        "Plan!F15": 2.6136135,
+        "Plan!G15": 2.0,
+        "Plan!H15": 0.0,
+        "Plan!B16": 0.75,
+        "Plan!C16": 4.0,
+        "Plan!D16": 3.022386375,
+        "Plan!E16": 2.0,
+        "Plan!F16": 3.016301125,
+        "Plan!G16": 3.0,
+        "Plan!H16": 1.0,
+        "Plan!B17": 0.85,
+        "Plan!C17": 5.0,
+        "Plan!D17": 3.4907416,
+        "Plan!E17": 2.0,
+        "Plan!F17": 3.41510425,
+        "Plan!G17": 3.0,
+        "Plan!H17": 1.0,
+        "Trials!J5": "Use",
+        "Trials!K5": 1.4089689999999997,
+        "Trials!J6": "Hold",
+        "Trials!K6": 1.4089689999999997,
+        "Trials!J7": "Use",
+        "Trials!K7": 1.4030402500000003,
+        "Trials!J8": "Hold",
+        "Trials!K8": 1.4137210000000002,
+        "Trials!J9": "Use",
+        "Trials!K9": 1.40541025,
+        "Trials!J10": "Use",
+        "Trials!K10": 1.814409,
+        "Trials!J11": "Hold",
+        "Trials!K11": 1.88101225,
+        "Trials!J12": "Use",
+        "Trials!K12": 1.80768025,
+        "Trials!J13": "Block",
+        "Trials!K13": "",
+        "Trials!J14": "Hold",
+        "Trials!K14": 1.81845225,
+        "Trials!J15": "Use",
+        "Trials!K15": 2.2111689999999995,
+        "Trials!J16": "Hold",
+        "Trials!K16": 2.2275562500000006,
+        "Trials!J17": "Use",
+        "Trials!K17": 2.2201,
+        "Trials!J18": "Hold",
+        "Trials!K18": 2.208196,
+        "Trials!J19": "Use",
+        "Trials!K19": 2.2186102500000002,
+        "Trials!J20": "Use",
+        "Trials!K20": 2.6163062500000005,
+        "Trials!J21": "Hold",
+        "Trials!K21": 2.3685210000000003,
+        "Trials!J22": "Use",
+        "Trials!K22": 2.60661025,
+        "Trials!J23": "Hold",
+        "Trials!K23": 2.6211610000000007,
+        "Trials!J24": "Use",
+        "Trials!K24": 2.6179239999999995,
+        "Trials!J25": "Use",
+        "Trials!K25": 3.013696,
+        "Trials!J26": "Block",
+        "Trials!K26": "",
+        "Trials!J27": "Hold",
+        "Trials!K27": 3.0328222499999993,
+        "Trials!J28": "Hold",
+        "Trials!K28": 3.0241210000000005,
+        "Trials!J29": "Use",
+        "Trials!K29": 3.01890625,
+        "Trials!J30": "Use",
+        "Trials!K30": 3.41695225,
+        "Trials!J31": "Hold",
+        "Trials!K31": 3.4243502499999994,
+        "Trials!J32": "Hold",
+        "Trials!K32": 3.4336090000000006,
+        "Trials!J33": "Use",
+        "Trials!K33": 3.4132562500000003,
+        "Trials!J34": "Hold",
+        "Trials!K34": 3.7655402500000004
+      },
+      "cases": [
+        {
+          "name": "baseline",
+          "edits": {},
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "flip-A1",
+          "edits": {
+            "I5": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.82249041653601,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-A2",
+          "edits": {
+            "I6": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.830778298108086,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-A3",
+          "edits": {
+            "I7": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.832850814289575,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-A4",
+          "edits": {
+            "I8": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.834934704910678,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-A5",
+          "edits": {
+            "I9": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.828706655410443,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-B1",
+          "edits": {
+            "I10": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.820963652588059,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 2.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-B2",
+          "edits": {
+            "I11": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.877169107375803,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-B3",
+          "edits": {
+            "I12": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.83507471242941,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 2.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-B5",
+          "edits": {
+            "I14": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.833195093998821,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-C1",
+          "edits": {
+            "I15": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.829921971529059,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 1.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-C2",
+          "edits": {
+            "I16": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.829924593958086,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-C3",
+          "edits": {
+            "I17": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.826800175613691,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 1.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-C4",
+          "edits": {
+            "I18": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.826541032673727,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-C5",
+          "edits": {
+            "I19": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.827320774068088,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 1.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-D1",
+          "edits": {
+            "I20": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.828955381226654,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 1.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-D2",
+          "edits": {
+            "I21": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.871034144002113,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-D3",
+          "edits": {
+            "I22": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.825566941128189,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 1.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-D4",
+          "edits": {
+            "I23": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.826695287977014,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-D5",
+          "edits": {
+            "I24": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.829520960321393,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 1.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-E1",
+          "edits": {
+            "I25": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.822553871072467,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 2.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-E3",
+          "edits": {
+            "I27": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.816478699349764,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 7.105427357601002E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-E4",
+          "edits": {
+            "I28": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.822550728875301,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-E5",
+          "edits": {
+            "I29": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.833480437576767,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 2.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-F1",
+          "edits": {
+            "I30": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.834477520619517,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 2.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-F2",
+          "edits": {
+            "I31": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.817253662191586,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-F3",
+          "edits": {
+            "I32": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.8065019542671,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-F4",
+          "edits": {
+            "I33": "Hold"
+          },
+          "used": 14.0,
+          "lengths": 6.0,
+          "g": 9.82155920423542,
+          "gap": 4.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 2.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-F5",
+          "edits": {
+            "I34": "Use"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.436015876874269,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "blocked-B4",
+          "edits": {
+            "I13": "Use"
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "blocked-E2",
+          "edits": {
+            "I26": "Use"
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "blocked-both",
+          "edits": {
+            "I13": "Use",
+            "I26": "Use"
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "active-lengths-0",
+          "edits": {
+            "I17": "Hold",
+            "I15": "Hold",
+            "I7": "Hold",
+            "I9": "Hold",
+            "I25": "Hold",
+            "I29": "Hold",
+            "I33": "Hold",
+            "I22": "Hold",
+            "I10": "Hold",
+            "I30": "Hold",
+            "I19": "Hold",
+            "I20": "Hold",
+            "I5": "Hold",
+            "I12": "Hold",
+            "I24": "Hold"
+          },
+          "used": 0.0,
+          "lengths": 0.0,
+          "g": "",
+          "gap": 18.0,
+          "gapsByLength": {
+            "350": 3.0,
+            "450": 3.0,
+            "550": 3.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 3.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "active-lengths-1",
+          "edits": {
+            "I19": "Hold",
+            "I29": "Hold",
+            "I12": "Hold",
+            "I24": "Hold",
+            "I15": "Hold",
+            "I22": "Hold",
+            "I30": "Hold",
+            "I17": "Hold",
+            "I20": "Hold",
+            "I25": "Hold",
+            "I10": "Hold",
+            "I33": "Hold"
+          },
+          "used": 3.0,
+          "lengths": 1.0,
+          "g": "",
+          "gap": 15.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 3.0,
+            "550": 3.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 3.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "active-lengths-2",
+          "edits": {
+            "I29": "Hold",
+            "I30": "Hold",
+            "I12": "Hold",
+            "I24": "Hold",
+            "I22": "Hold",
+            "I20": "Hold",
+            "I25": "Hold",
+            "I10": "Hold",
+            "I33": "Hold"
+          },
+          "used": 6.0,
+          "lengths": 2.0,
+          "g": "",
+          "gap": 12.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 3.0,
+            "550": 0.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 3.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "active-lengths-3",
+          "edits": {
+            "I29": "Hold",
+            "I12": "Hold",
+            "I24": "Hold",
+            "I22": "Hold",
+            "I20": "Hold",
+            "I25": "Hold",
+            "I10": "Hold"
+          },
+          "used": 8.0,
+          "lengths": 3.0,
+          "g": 9.828504386952151,
+          "gap": 10.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 3.0,
+            "550": 0.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-1",
+          "edits": {
+            "Target": 1
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-4",
+          "edits": {
+            "Target": 4
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 9.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 2.0,
+            "550": 1.0,
+            "650": 1.0,
+            "750": 2.0,
+            "850": 2.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-10",
+          "edits": {
+            "Target": 10
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 45.0,
+          "gapsByLength": {
+            "350": 7.0,
+            "450": 8.0,
+            "550": 7.0,
+            "650": 7.0,
+            "750": 8.0,
+            "850": 8.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-0",
+          "edits": {
+            "Target": 0
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-11",
+          "edits": {
+            "Target": 11
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-2.5",
+          "edits": {
+            "Target": 2.5
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-invalid",
+          "edits": {
+            "Target": "invalid"
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "target-cleared",
+          "edits": {
+            "Target": null
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "restored",
+          "edits": {},
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15
+        }
+      ],
+      "clippedFormulaCells": 0,
+      "flipCount": 28,
+      "flipsCloserToReference": 13,
+      "snapshotsUnchanged": true,
+      "copyUnchanged": true,
+      "copyRemoved": true,
+      "camera": {
+        "rises": 19.0,
+        "twentySeconds": null,
+        "tenSeconds": 12.318836811,
+        "brackets": "35, 36, 400, 401"
+      },
+      "formulaComparisons": 5265
+    },
+    {
+      "file": "After-repeats.xlsx",
+      "sha256": "13b9bc17324bbb7d9b6ddb3e18b67b144a617619dcc8837219acbd22b9cfc5a2",
+      "sheets": 4,
+      "readOnly": true,
+      "formulaCount": 123,
+      "maxCacheVsReference": 1.7763568394002505E-15,
+      "maxExcelVsReference": 5.329070518200751E-15,
+      "maxExcelVsCache": 0.0,
+      "initialFormulaValues": {
+        "Plan!D5": 15.0,
+        "Plan!F5": 31.0,
+        "Plan!H5": 2.0,
+        "Plan!B8": 31.0,
+        "Plan!C8": 6.0,
+        "Plan!D8": 4.081681514285714,
+        "Plan!E8": -0.029297191904761544,
+        "Plan!F8": 9.67209652840003,
+        "Plan!B9": 18.0,
+        "Plan!C9": 6.0,
+        "Plan!D9": 4.018359095238095,
+        "Plan!E9": 0.002432959523809952,
+        "Plan!F9": 9.824512112703124,
+        "Plan!G9": 15.0,
+        "Plan!H9": 0.0,
+        "Plan!B12": 0.35,
+        "Plan!C12": 5.0,
+        "Plan!D12": 1.4080219,
+        "Plan!E12": 3.0,
+        "Plan!F12": 1.4058065,
+        "Plan!G12": 2.0,
+        "Plan!H12": 0.0,
+        "Plan!B13": 0.45,
+        "Plan!C13": 5.0,
+        "Plan!D13": 1.8269232,
+        "Plan!E13": 3.0,
+        "Plan!F13": 1.8117171666666667,
+        "Plan!G13": 3.0,
+        "Plan!H13": 0.0,
+        "Plan!B14": 0.55,
+        "Plan!C14": 5.0,
+        "Plan!D14": 2.2171263000000003,
+        "Plan!E14": 3.0,
+        "Plan!F14": 2.2166264166666667,
+        "Plan!G14": 2.0,
+        "Plan!H14": 0.0,
+        "Plan!B15": 0.65,
+        "Plan!C15": 5.0,
+        "Plan!D15": 2.5661045000000002,
+        "Plan!E15": 3.0,
+        "Plan!F15": 2.6136135,
+        "Plan!G15": 2.0,
+        "Plan!H15": 0.0,
+        "Plan!B16": 0.75,
+        "Plan!C16": 5.0,
+        "Plan!D16": 3.0213429,
+        "Plan!E16": 3.0,
+        "Plan!F16": 3.016590416666667,
+        "Plan!G16": 3.0,
+        "Plan!H16": 0.0,
+        "Plan!B17": 0.85,
+        "Plan!C17": 6.0,
+        "Plan!D17": 3.4787514999999996,
+        "Plan!E17": 3.0,
+        "Plan!F17": 3.4163365,
+        "Plan!G17": 3.0,
+        "Plan!H17": 0.0,
+        "Trials!J5": "Use",
+        "Trials!K5": 1.4089689999999997,
+        "Trials!J6": "Hold",
+        "Trials!K6": 1.4089689999999997,
+        "Trials!J7": "Use",
+        "Trials!K7": 1.4030402500000003,
+        "Trials!J8": "Hold",
+        "Trials!K8": 1.4137210000000002,
+        "Trials!J9": "Use",
+        "Trials!K9": 1.40541025,
+        "Trials!J10": "Use",
+        "Trials!K10": 1.814409,
+        "Trials!J11": "Hold",
+        "Trials!K11": 1.88101225,
+        "Trials!J12": "Use",
+        "Trials!K12": 1.80768025,
+        "Trials!J13": "Block",
+        "Trials!K13": "",
+        "Trials!J14": "Hold",
+        "Trials!K14": 1.81845225,
+        "Trials!J15": "Use",
+        "Trials!K15": 2.2111689999999995,
+        "Trials!J16": "Hold",
+        "Trials!K16": 2.2275562500000006,
+        "Trials!J17": "Use",
+        "Trials!K17": 2.2201,
+        "Trials!J18": "Hold",
+        "Trials!K18": 2.208196,
+        "Trials!J19": "Use",
+        "Trials!K19": 2.2186102500000002,
+        "Trials!J20": "Use",
+        "Trials!K20": 2.6163062500000005,
+        "Trials!J21": "Hold",
+        "Trials!K21": 2.3685210000000003,
+        "Trials!J22": "Use",
+        "Trials!K22": 2.60661025,
+        "Trials!J23": "Hold",
+        "Trials!K23": 2.6211610000000007,
+        "Trials!J24": "Use",
+        "Trials!K24": 2.6179239999999995,
+        "Trials!J25": "Use",
+        "Trials!K25": 3.013696,
+        "Trials!J26": "Block",
+        "Trials!K26": "",
+        "Trials!J27": "Hold",
+        "Trials!K27": 3.0328222499999993,
+        "Trials!J28": "Hold",
+        "Trials!K28": 3.0241210000000005,
+        "Trials!J29": "Use",
+        "Trials!K29": 3.01890625,
+        "Trials!J30": "Use",
+        "Trials!K30": 3.41695225,
+        "Trials!J31": "Hold",
+        "Trials!K31": 3.4243502499999994,
+        "Trials!J32": "Hold",
+        "Trials!K32": 3.4336090000000006,
+        "Trials!J33": "Use",
+        "Trials!K33": 3.4132562500000003,
+        "Trials!J34": "Hold",
+        "Trials!K34": 3.7655402500000004,
+        "Trials!J35": "Use",
+        "Trials!K35": 1.81306225,
+        "Trials!J36": "Use",
+        "Trials!K36": 3.0171690000000004,
+        "Trials!J37": "Use",
+        "Trials!K37": 3.4188009999999993
+      },
+      "cases": [
+        {
+          "name": "baseline",
+          "edits": {},
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "flip-A1",
+          "edits": {
+            "I5": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.818992346592465,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-A2",
+          "edits": {
+            "I6": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.827274323623397,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-A3",
+          "edits": {
+            "I7": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.829345362502817,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-A4",
+          "edits": {
+            "I8": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.831427767400273,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-A5",
+          "edits": {
+            "I9": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.82520415729415,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-B1",
+          "edits": {
+            "I10": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.821692373356035,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-B2",
+          "edits": {
+            "I11": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.860951049692394,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-B3",
+          "edits": {
+            "I12": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.828743884826377,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-B5",
+          "edits": {
+            "I14": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.828041948067417,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-C1",
+          "edits": {
+            "I15": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.826418607348266,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 1.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-C2",
+          "edits": {
+            "I16": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.826421227908373,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-C3",
+          "edits": {
+            "I17": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.823299035886702,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 1.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-C4",
+          "edits": {
+            "I18": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.823040077568798,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-C5",
+          "edits": {
+            "I19": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.823819263434713,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 1.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-D1",
+          "edits": {
+            "I20": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.825452705870871,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 1.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-D2",
+          "edits": {
+            "I21": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.867501419216952,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-D3",
+          "edits": {
+            "I22": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.822066679955006,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 1.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 3.552713678800501E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-D4",
+          "edits": {
+            "I23": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.823194222976058,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-D5",
+          "edits": {
+            "I24": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.826017881922997,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 1.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 3.552713678800501E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-E1",
+          "edits": {
+            "I25": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.821480229496872,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-E3",
+          "edits": {
+            "I27": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.816015471411436,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-E4",
+          "edits": {
+            "I28": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.820568359615644,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-E5",
+          "edits": {
+            "I29": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.826939281855028,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-F1",
+          "edits": {
+            "I30": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.825587552665441,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-F2",
+          "edits": {
+            "I31": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.817519639785282,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-F3",
+          "edits": {
+            "I32": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.809453213516488,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-F4",
+          "edits": {
+            "I33": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.819135825586573,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-F5",
+          "edits": {
+            "I34": "Use"
+          },
+          "used": 19.0,
+          "lengths": 6.0,
+          "g": 9.528772776294188,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-R001",
+          "edits": {
+            "I35": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.82310291360708,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": true
+        },
+        {
+          "name": "flip-R002",
+          "edits": {
+            "I36": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.825118399599909,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15,
+          "closer": false
+        },
+        {
+          "name": "flip-R003",
+          "edits": {
+            "I37": "Hold"
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.828817907531134,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 5.329070518200751E-15,
+          "closer": false
+        },
+        {
+          "name": "blocked-B4",
+          "edits": {
+            "I13": "Use"
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "blocked-E2",
+          "edits": {
+            "I26": "Use"
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "blocked-both",
+          "edits": {
+            "I13": "Use",
+            "I26": "Use"
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "active-lengths-0",
+          "edits": {
+            "I17": "Hold",
+            "I35": "Hold",
+            "I15": "Hold",
+            "I7": "Hold",
+            "I36": "Hold",
+            "I9": "Hold",
+            "I25": "Hold",
+            "I37": "Hold",
+            "I29": "Hold",
+            "I33": "Hold",
+            "I22": "Hold",
+            "I10": "Hold",
+            "I30": "Hold",
+            "I19": "Hold",
+            "I20": "Hold",
+            "I5": "Hold",
+            "I12": "Hold",
+            "I24": "Hold"
+          },
+          "used": 0.0,
+          "lengths": 0.0,
+          "g": "",
+          "gap": 18.0,
+          "gapsByLength": {
+            "350": 3.0,
+            "450": 3.0,
+            "550": 3.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 3.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "active-lengths-1",
+          "edits": {
+            "I17": "Hold",
+            "I35": "Hold",
+            "I15": "Hold",
+            "I36": "Hold",
+            "I33": "Hold",
+            "I37": "Hold",
+            "I29": "Hold",
+            "I25": "Hold",
+            "I22": "Hold",
+            "I10": "Hold",
+            "I30": "Hold",
+            "I19": "Hold",
+            "I20": "Hold",
+            "I12": "Hold",
+            "I24": "Hold"
+          },
+          "used": 3.0,
+          "lengths": 1.0,
+          "g": "",
+          "gap": 15.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 3.0,
+            "550": 3.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 3.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "active-lengths-2",
+          "edits": {
+            "I29": "Hold",
+            "I30": "Hold",
+            "I35": "Hold",
+            "I12": "Hold",
+            "I24": "Hold",
+            "I37": "Hold",
+            "I22": "Hold",
+            "I36": "Hold",
+            "I20": "Hold",
+            "I25": "Hold",
+            "I10": "Hold",
+            "I33": "Hold"
+          },
+          "used": 6.0,
+          "lengths": 2.0,
+          "g": "",
+          "gap": 12.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 3.0,
+            "550": 0.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 3.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "active-lengths-3",
+          "edits": {
+            "I29": "Hold",
+            "I35": "Hold",
+            "I12": "Hold",
+            "I24": "Hold",
+            "I22": "Hold",
+            "I36": "Hold",
+            "I20": "Hold",
+            "I25": "Hold",
+            "I10": "Hold"
+          },
+          "used": 9.0,
+          "lengths": 3.0,
+          "g": 9.822160726153333,
+          "gap": 9.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 3.0,
+            "550": 0.0,
+            "650": 3.0,
+            "750": 3.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-1",
+          "edits": {
+            "Target": 1
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-4",
+          "edits": {
+            "Target": 4
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 6.0,
+          "gapsByLength": {
+            "350": 1.0,
+            "450": 1.0,
+            "550": 1.0,
+            "650": 1.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-10",
+          "edits": {
+            "Target": 10
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 42.0,
+          "gapsByLength": {
+            "350": 7.0,
+            "450": 7.0,
+            "550": 7.0,
+            "650": 7.0,
+            "750": 7.0,
+            "850": 7.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-0",
+          "edits": {
+            "Target": 0
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-11",
+          "edits": {
+            "Target": 11
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-2.5",
+          "edits": {
+            "Target": 2.5
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-invalid",
+          "edits": {
+            "Target": "invalid"
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "target-cleared",
+          "edits": {
+            "Target": null
+          },
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": "",
+          "gapsByLength": {
+            "350": "",
+            "450": "",
+            "550": "",
+            "650": "",
+            "750": "",
+            "850": ""
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "returns-none",
+          "edits": {
+            "I35": "Hold",
+            "I36": "Hold",
+            "I37": "Hold"
+          },
+          "used": 15.0,
+          "lengths": 6.0,
+          "g": 9.828014117347431,
+          "gap": 3.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "returns-only-R001",
+          "edits": {
+            "I36": "Hold",
+            "I37": "Hold"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.82942472599623,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 3.552713678800501E-15
+        },
+        {
+          "name": "returns-only-R002",
+          "edits": {
+            "I35": "Hold",
+            "I37": "Hold"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.827407473032002,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "returns-only-R003",
+          "edits": {
+            "I35": "Hold",
+            "I36": "Hold"
+          },
+          "used": 16.0,
+          "lengths": 6.0,
+          "g": 9.823709026582957,
+          "gap": 2.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "return-cleared-choice",
+          "edits": {
+            "I35": null
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.82310291360708,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        },
+        {
+          "name": "return-missing-time",
+          "edits": {
+            "D35": null
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.82310291360708,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 1.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 3.0,
+          "maxAbsError": 3.552713678800501E-15
+        },
+        {
+          "name": "return-fractional-cycles",
+          "edits": {
+            "C36": 20.5
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.825118399599909,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 1.0,
+            "850": 0.0
+          },
+          "blocked": 3.0,
+          "maxAbsError": 3.552713678800501E-15
+        },
+        {
+          "name": "return-zero-time",
+          "edits": {
+            "D37": 0
+          },
+          "used": 17.0,
+          "lengths": 6.0,
+          "g": 9.828817907531134,
+          "gap": 1.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 1.0
+          },
+          "blocked": 3.0,
+          "maxAbsError": 5.329070518200751E-15
+        },
+        {
+          "name": "restored",
+          "edits": {},
+          "used": 18.0,
+          "lengths": 6.0,
+          "g": 9.824512112703124,
+          "gap": 0.0,
+          "gapsByLength": {
+            "350": 0.0,
+            "450": 0.0,
+            "550": 0.0,
+            "650": 0.0,
+            "750": 0.0,
+            "850": 0.0
+          },
+          "blocked": 2.0,
+          "maxAbsError": 1.7763568394002505E-15
+        }
+      ],
+      "clippedFormulaCells": 0,
+      "flipCount": 31,
+      "flipsCloserToReference": 14,
+      "snapshotsUnchanged": true,
+      "copyUnchanged": true,
+      "copyRemoved": true,
+      "formulaComparisons": 6888
+    }
+  ],
+  "version": "16.0",
+  "build": "20625",
+  "isolatedHiddenProcess": true,
+  "isolatedProcessExited": true,
+  "sourceFilesUnchanged": true,
+  "formulaComparisons": 12153
+}
