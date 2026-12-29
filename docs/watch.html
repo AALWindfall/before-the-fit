@@ -70,6 +70,18 @@ footer a{color:var(--blue)}
 @media(max-width:1070px){.screen{grid-template-columns:1fr}aside{padding:20px 16px}#chapters{display:grid;grid-template-columns:1fr 1fr}#tip{margin:9px 7px 0}.intro p{display:none}.subline{min-height:74px}.player{align-self:stretch}.intro{margin-bottom:18px}}
 @media(max-width:620px){header>div,main,footer{width:calc(100% - 30px)}header>div{min-height:62px}.brand{font-size:20px;gap:8px}.brand svg{width:32px}.action{padding:9px 12px;gap:6px}.links{gap:8px}.links,#lang{font-size:13px}#lang{padding:7px 9px}.intro{margin-bottom:18px}h1{font-size:31px}.screen{gap:15px}.subline{align-items:flex-start;min-height:101px;gap:12px;padding:14px}#stamp{font-size:14px;padding-top:2px}main{padding:24px 0 20px}#chapters{display:block}.player{border-radius:11px}.seek{min-height:46px;padding:10px}.sideHead{padding-bottom:8px}aside,details{padding:16px 13px}.sideHead h2{font-size:23px}.tools{gap:12px 18px;font-size:13px}.label{display:none}}
 @media(max-width:385px){.brand{font-size:18px}.brand svg{width:28px}.goArrow{display:none}.action{padding:9px 10px}}
+.switch{display:flex;align-items:center;gap:3px;padding:4px;background:#e5eafb;border-radius:13px;flex-shrink:0}
+.switch a{color:#3b507c;font-weight:700;font-size:14px;border-radius:9px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 17px;white-space:nowrap}
+.switch a[aria-current]{color:#2242b0;background:white;box-shadow:0 1px 5px #21346422}
+.switch a:hover{color:#a33718}
+.switch i{font:600 12px var(--mono);font-style:normal}
+.intro{align-items:center;flex-wrap:wrap}
+.jump{display:flex;align-items:center;gap:10px 21px;flex-wrap:wrap;margin:17px 0 0;font-size:14px;color:#2547b9;font-weight:700}
+.jump>span{color:var(--sub)}
+.jump a{text-decoration:none}
+.jump a:hover{text-decoration:underline}
+@media(max-width:760px){.intro{gap:14px}.switch{width:100%}.switch a{flex:1;padding:10px 5px;gap:7px;font-size:13px}.switch i{font-size:11px}.jump{font-size:13px;gap:10px 13px}}
+@media(max-width:360px){.switch a{font-size:12px;gap:4px}.switch i{font-size:10px}.brand{gap:5px}.links{gap:5px}.action{font-size:12px;padding-inline:8px}}
 </style>
 </head>
 <body>
@@ -78,13 +90,11 @@ footer a{color:var(--blue)}
 <div class="links"><button id="lang" lang="zh">中文</button><a class="action" id="enter" href="index.html"><span data-zh="试用复核台">Try the desk</span><span aria-hidden="true" class="goArrow">→</span></a></div>
 </div></header>
 <main>
-<div class="intro"><h1 data-zh="你会留下哪条记录？">Which run would you <span>keep?</span></h1><p>SPARK-X2.6 1.7B &nbsp; / &nbsp; SPARKACEHARNESS</p></div>
+<div class="intro"><h1 data-zh="你会留下哪条记录？">Which run would you <span>keep?</span></h1><nav class="switch" aria-label="Films"><a data-local href="watch.html" aria-current="page"><span data-zh="完整讲解">Walkthrough</span><i>2:31</i></a><a data-local href="minute.html" ><span data-zh="静音速览">Silent tour</span><i>1:00</i></a></nav></div>
 <div class="screen">
 <div class="player">
 <video id="film" controls playsinline preload="metadata" poster="cover.png" aria-label="Before the Fit · 02:31">
 <source src="Before-the-Fit.mp4" type="video/mp4">
-<track kind="subtitles" src="Before-the-Fit.zh-Hans.vtt" label="中文" srclang="zh-Hans">
-<track kind="captions" src="Before-the-Fit.en.vtt" label="English" srclang="en">
 <a href="Before-the-Fit.mp4">Download MP4</a>
 </video>
 <div class="subline"><span id="stamp">00:00</span><p id="phrase">Would you trust a better answer if it came from a worse decision?</p></div>
@@ -95,6 +105,7 @@ footer a{color:var(--blue)}
 <p id="tip" data-zh="星火回答来自本机运行记录。教学备注为模拟文本，摄像曲线来自公开实测数据。">Local Spark replies are replayed here. The notes are fictional. The camera measurements come from a public experiment.</p>
 </aside>
 </div>
+<div class="jump"><span data-zh="动手试">Try it</span><a data-local href="index.html#start" data-zh="先试一题">Two notes</a><a data-local href="index.html#queue" data-zh="追问实测">Three questions</a><a data-local href="index.html#proof" data-zh="互换两格">Swap two cells</a><a data-local href="index.html#bench" data-zh="实测计时表">Real timing sheet</a></div>
 <nav class="tools" aria-label="Files">
 <span class="label" data-zh="下载">Download</span>
 <a download href="Before-the-Fit.mp4" data-zh="视频 MP4">Film · MP4</a>
@@ -102,11 +113,13 @@ footer a{color:var(--blue)}
 <a download href="Before-the-Fit.xlsx" data-zh="工作簿 XLSX">Workbook</a>
 <a download href="Decisions.json" data-zh="决定记录">Decision log</a>
 <a download href="Delivery.json" data-zh="交付核验">Delivery check</a>
+<a download href="After-repeats.xlsx" data-zh="补测后 XLSX">After repeats</a>
+<a download href="Repeat-receipt.json" data-zh="补测回执">Repeat receipt</a>
 <a href="Before-the-Fit.zh-Hans.vtt" download>中文 VTT</a>
 <a href="Before-the-Fit.en.vtt" download>English VTT</a>
 </nav>
 <details><summary data-zh="逐句对照，点击跳转">Transcript · select a line to play</summary><ol id="text"></ol></details>
-<noscript>Use the video controls or download the MP4. The English captions are on the film.</noscript>
+<noscript>Use the video controls or download the MP4. Subtitle files are available below the player.</noscript>
 </main>
 <footer><span><a href="https://github.com/AALWindfall/before-the-fit" rel="noreferrer">AALWindfall</a> · <span data-zh="演示由 Codex 制作，含合成旁白。">Walkthrough by Codex with synthetic narration.</span></span>
 <span><span data-zh="摄像数据">Camera data</span> · M. P. Moreno de Souza (2025) · <a href="https://doi.org/10.5281/zenodo.15569631">Zenodo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></footer>
@@ -117,6 +130,14 @@ const $=id=>document.getElementById(id),movie=$('film'),chapters=[
  [0,'Before packing up','拆架前的判断'],[17,'A mark on the page','记录上的问号'],[36,'Two local replies','星火的两次回答'],[56,'Reveal the fit','封存后揭晓结果'],[76,'Change one cell','改动一个单元格'],[95,'A missed counting error','一次计数漏判'],[114,'Count the gaps','数间隔'],[120,'Check the camera data','核对实测曲线']
 ];
 let zh=new URLSearchParams(location.search).get('lang')==='zh';
+const links=[...document.querySelectorAll('[data-local]')].map(a=>[a,a.getAttribute('href')]);
+if(window.VTTCue){
+ for(const [key,title,language] of [['en','English','en'],['zh','中文','zh-Hans']]){
+  const track=movie.addTextTrack('subtitles',title,language);
+  for(const cue of lines)track.addCue(new VTTCue(cue.start,cue.end,cue[key]));
+  track.mode='disabled';
+ }
+}
 const copy=[...document.querySelectorAll('[data-zh]')].map(x=>[x,x.innerHTML]);
 const stamp=s=>Math.floor(s/60).toString().padStart(2,'0')+':'+Math.floor(s%60).toString().padStart(2,'0');
 function seekList(el,items){
@@ -142,9 +163,10 @@ function show(){
  document.documentElement.lang=zh?'zh-Hans':'en';$('lang').lang=zh?'en':'zh-Hans';$('lang').textContent=zh?'EN':'中文';
  for(const [el,en]of copy){if(zh)el.textContent=el.dataset.zh;else el.innerHTML=en}
  $('brand').href=$('enter').href=zh?'index.html?lang=zh':'index.html';
+ for (const [link,file] of links){const [f,k]=file.split('#');link.href=f+(zh?'?lang=zh':'')+(k?'#'+k:'')}
  seekList($('chapters'),chapters);seekList($('text'),lines.map(r=>[r.start,r.en,r.zh]));sync()
 }
-$('lang').addEventListener('click',()=>{zh=!zh;show()});
+$('lang').addEventListener('click',()=>{zh=!zh;show();if(/^https?:$/.test(location.protocol)){const u=new URL(location.href);if(zh)u.searchParams.set('lang','zh');else u.searchParams.delete('lang');history.replaceState(null,'',u.href)}});
 movie.addEventListener('timeupdate',sync);movie.addEventListener('seeked',sync);show();
 </script>
 </body></html>
