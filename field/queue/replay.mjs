@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {at} from './source.mjs';
+import {replay} from './score.mjs';
+const [folder,...extra]=process.argv.slice(2);
+if(extra.length)throw Error('Use node field/queue/replay.mjs [capture-folder]');
+const {summary:s}=replay(folder);
+if(!folder)assert.deepEqual(s,JSON.parse(fs.readFileSync(at('summary.json'),'utf8')));
+console.log('Ten lists of 12. Three questions per list. Reference totals',s.counts);
+console.table(Object.fromEntries(Object.entries(s.totals).map(([m,{found,missed,wronglyPrioritized,meanAt3}])=>[m,{found,missed,wronglyPrioritized,meanAt3}])));
+console.log('Flags',s.raw,'blocks',s.blocksVsWords,'target',s.passed,'repeat changes',s.repeat.changed.length,'same rankings',s.repeat.identicalRankings);
+console.log('Replayed captured Spark responses. No new inference.');

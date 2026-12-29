@@ -1,0 +1,24 @@
+{
+  "scope": {
+    "format": "btf/priority-1",
+    "input": "dc6580a035f36073224418e2493264a9bf801c77b047f60edf7f0b7289de484c",
+    "key": "55e737d1ef320105d49671e3fcca208a674a7a4533aa23d21ffbfd3490f71d37",
+    "rules": {
+      "PROTOCOL.md": "8c2a86cc0f0bb4e09111aa42426f8e8386b859b88ec50adfb0519d3dfd6ed33d",
+      "priority.mjs": "d642caab02b0f110265bfcee17fe60e521127f0c0274e92d58ec1b50be9a4dbd",
+      "signals.mjs": "e902e531a4d2d6b40741c98f5ed3cfc6186f630e19991c6598caa3cc47302a39",
+      "ask.mjs": "f417e4ea330e20be9c4fd2a7deea4f1e71af043b18b41a7adbe8bb032f53e11a",
+      "source.mjs": "47e2811435076254401b28e433af262b05b1428deb41a069f6c9bbc48ce83e56",
+      "run.mjs": "3e2072df8113db868b556ec24a6a429df8be0af578e9665ef97f42bee9f3e451",
+      "score.mjs": "22ded6331ba32ca731287ee78768ae98ef77c304c4029cb7b548ab00ee9d4e55",
+      "../reconsider.mjs": "4093e875ef62587ed32e8e1f3d4c741ba503312b1a495428391e9499b316b44f",
+      "../local-router.mjs": "56c2d91d51d69c15a09deeebcf612d00c0bd55b9f87da4dc749c11cbc5ae9bb3",
+      "../batch.mjs": "b1a601222e11b5190e2a2f5dc5f59543bc662441f6a7149d28e7b508585d3805",
+      "../../spark.mjs": "d44543b319d961477ea8bbb3fd2e314318d0e1563126f0f24d77bff7c99859e2",
+      "../../audit.mjs": "ec266f7834a08766a6be101859475092b193e5a82b2a3e4f0332e2b040d28522",
+      "../../records.mjs": "71875b00760401a46637bc560b37349f35a4e0d3cf4c7868af9e04a5d8a9ad15",
+      "../../upstream.json": "f211f43a2f367ec58617ee3d2ef498f2f732f226218bfa7723124194c01b4364"
+    }
+  },
+  "startUTC": "2026-12-29T06:33:12.140Z"
+}

@@ -1,0 +1,1877 @@
+{
+  "spec": {
+    "format": "btf/sparse-1",
+    "policy": "b229bdd176a415f0dfb382681d15f2b9402072364530c1d89e576ddd62f6cd1e",
+    "input": "dc6580a035f36073224418e2493264a9bf801c77b047f60edf7f0b7289de484c",
+    "original": "0210ab763dadc980c4ad72f8088668642f5c304698f96c0dd8f2570139f63011",
+    "script": "55378304d5aa700d4bbf0f654a47421546765e6462a5ebf95b1b516c50f77d80",
+    "size": 12,
+    "seats": 3,
+    "bonus": 3
+  },
+  "startUTC": "2026-12-29T06:50:51.052Z",
+  "run": {
+    "env": {
+      "platform": "win32",
+      "os": "10.0.26100",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+      "ramGiB": 31.4,
+      "gpu": "Vulkan0: NVIDIA GeForce RTX 5060 Laptop GPU",
+      "node": "v24.22.1",
+      "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+      "build": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+      "weights": {
+        "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+        "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+        "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+      },
+      "settings": {
+        "contextWindow": 4096,
+        "outputTokenLimit": 120,
+        "threads": 4,
+        "device": "Vulkan0",
+        "gpuLayers": 99,
+        "idleSeconds": 300,
+        "kvCache": "f16",
+        "generationAcceleration": false
+      },
+      "generation": {
+        "temperature": 0,
+        "seed": 1207,
+        "max_tokens": 104,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false,
+          "reasoning_effort": "none"
+        }
+      },
+      "startedMs": 1900.4
+    },
+    "rows": [
+      {
+        "id": "Q001",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"中途去挠痒，碰了暂停，发现后才续上\"}",
+        "finish": "stop",
+        "ms": 231.8,
+        "inTokens": 262,
+        "outTokens": 23,
+        "request": "99ca2ad702c748d6f9c32a64bd53234ff4790f4e582939b7ecec4ca9a7f9ad37"
+      },
+      {
+        "id": "Q002",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"我在草稿边上记了个“手滑”，两把挤一块写的，分不出了\"}",
+        "finish": "stop",
+        "ms": 239.1,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "770742e98d42a787d39765141886bd6aaff23123a0a55731b86481f2533bc779"
+      },
+      {
+        "id": "Q003",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"刚才说的抢按，是试手那把。正式这把跟口令对上了。\"}",
+        "finish": "stop",
+        "ms": 232.2,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "3306b286c6d4630044125a7c4104c2864831fe7ea0ffe33b22197fd7ab74aba9"
+      },
+      {
+        "id": "Q004",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"我喊零，他开表。按整来回数，收在同一边。\"}",
+        "finish": "stop",
+        "ms": 230.9,
+        "inTokens": 265,
+        "outTokens": 27,
+        "request": "6875b7ae67ee82cfb68bd4d4712090c35db4d12b64a2b84be4af71514dc586d9"
+      },
+      {
+        "id": "Q005",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"我数整趟，同桌拿铅笔一趟点一点，核过正好一样多\"}",
+        "finish": "stop",
+        "ms": 222.1,
+        "inTokens": 266,
+        "outTokens": 26,
+        "request": "341e89109af689ec45cac39119678242b1f12dfe204679c41811f8e85527c335"
+      },
+      {
+        "id": "Q006",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"只数朝门那一下，没捎上回程\"}",
+        "finish": "stop",
+        "ms": 199.7,
+        "inTokens": 262,
+        "outTokens": 23,
+        "request": "d4edd60f8c11551fa39bfaa7a6907206f7ffba495efa5110e552a5e7990d7add"
+      },
+      {
+        "id": "Q007",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"说好第一下过线开表，我按下去时球都从对面回来了\"}",
+        "finish": "stop",
+        "ms": 232.2,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "be99453e92d42e9db1ca483ff8067dd5ae0786b221a565d71668cf25004a0c16"
+      },
+      {
+        "id": "Q008",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"规矩是朝左过线才停，我没看清收表那下往哪儿走\"}",
+        "finish": "stop",
+        "ms": 230.7,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "e897d9794d281dcd0d1587baa3374437ce3ce27ba418bda9464d8ddd60bd0d0f"
+      },
+      {
+        "id": "Q009",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"没听见喊零？我看白线按的，跟喊的人对过，正好同时。\"}",
+        "finish": "stop",
+        "ms": 238.6,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "8b7d8f575f28c5e5ba27276a6408b0ecc7321cbd40897850c3f98f2569746a56"
+      },
+      {
+        "id": "Q010",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"起摆前扶了一下架脚，放手后架子稳稳的\"}",
+        "finish": "stop",
+        "ms": 208.7,
+        "inTokens": 263,
+        "outTokens": 24,
+        "request": "5baf175ba39880d0f4f327aa4d903d20e5b65aab26e84e70addcedf8d7bf6cd4"
+      },
+      {
+        "id": "Q011",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"末尾喊了两声“停”，我背对着拿表的，没瞧见他跟的哪声\"}",
+        "finish": "stop",
+        "ms": 249.7,
+        "inTokens": 269,
+        "outTokens": 30,
+        "request": "a6fc3b3b82a5b5e4726728228baeb7d5e09d0bbd009fb52a585b21991ffd89ec"
+      },
+      {
+        "id": "Q012",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"数到八我又报了个八，照这串数一直往下做完的\"}",
+        "finish": "stop",
+        "ms": 229.9,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "1c18d5d33d0c4c0a440a105c593cb241801b957919134def10d770aeafcd9198"
+      },
+      {
+        "id": "Q013",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"架脚压着一截粉笔，摆起来底座跟着跷\"}",
+        "finish": "stop",
+        "ms": 217.3,
+        "inTokens": 263,
+        "outTokens": 24,
+        "request": "3dd28463f0a3a63f9580197ab9f68b9acb4906cc4475b28c3680938266210ab4"
+      },
+      {
+        "id": "Q014",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"夹子没夹牢。摆到一半，线从夹口里滑出来一小截。\"}",
+        "finish": "stop",
+        "ms": 253.1,
+        "inTokens": 268,
+        "outTokens": 30,
+        "request": "6954cffaa305c794de0b006cea59a80fe6d9c760bc7c695443bd97aa3de242ff"
+      },
+      {
+        "id": "Q015",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"换了细线，结头贴着横杆，一直没往下溜\"}",
+        "finish": "stop",
+        "ms": 214.1,
+        "inTokens": 264,
+        "outTokens": 24,
+        "request": "53dc212e1a8699a575285a990178e8f52a492b9e0ebea142b702254b1e1b0dee"
+      },
+      {
+        "id": "Q016",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"皮尺垂在后面，看着和球重叠，侧面看隔着两指\"}",
+        "finish": "stop",
+        "ms": 225.3,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "a362140b29ae67646488b8b6bdaf4aeef58e36bebabcc9362e5ddbdf03b97048"
+      },
+      {
+        "id": "Q017",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"摆到靠墙那头，小球蹭上纸板，回来偏了一截。\"}",
+        "finish": "stop",
+        "ms": 240.8,
+        "inTokens": 266,
+        "outTokens": 28,
+        "request": "0194dd6e335172892eb4e7522d49c11d69508aa25f7e73d4ea4925c4b6e759cb"
+      },
+      {
+        "id": "Q018",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"那声响是旁边收砝码，咱这颗球照原路摆\"}",
+        "finish": "stop",
+        "ms": 222.6,
+        "inTokens": 266,
+        "outTokens": 26,
+        "request": "13a73a9e68553b7e37530fedc414a4a7ed133780c57bf6bf3647b2288b9e0c03"
+      },
+      {
+        "id": "Q019",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"换的还是铜球，来回一条道。\"}",
+        "finish": "stop",
+        "ms": 181.7,
+        "inTokens": 257,
+        "outTokens": 18,
+        "request": "ef92fcf247eba26c8e23f0ce3bf888b46352f0b0d6593f71a6e1158d8c65a9bb"
+      },
+      {
+        "id": "Q020",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"有人喊撞了。问过了，是他们那颗打到夹子，我们的没挨上。\"}",
+        "finish": "stop",
+        "ms": 263.7,
+        "inTokens": 268,
+        "outTokens": 30,
+        "request": "33bdf54b587bb1c00c8b879507671bdab778f95e94e0f622dc1be5ad0c25be89"
+      },
+      {
+        "id": "Q021",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"差半趟才到数，我就伸手把球兜住了\"}",
+        "finish": "stop",
+        "ms": 217.7,
+        "inTokens": 262,
+        "outTokens": 23,
+        "request": "9a9035c1b1ba26df1a511425390cf3707355a4d7de386c05a8a746962bc7effe"
+      },
+      {
+        "id": "Q022",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"沙沙响，纸边也在动，瞧不见球跟纸隔没隔开。\"}",
+        "finish": "stop",
+        "ms": 248.3,
+        "inTokens": 267,
+        "outTokens": 29,
+        "request": "3bc4899a41c19dc49119f7b49a95045ac5402b7ef1d3821f4ef1ae7be855bfca"
+      },
+      {
+        "id": "Q023",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"书拿走了，球够不着桌面\"}",
+        "finish": "stop",
+        "ms": 174.6,
+        "inTokens": 257,
+        "outTokens": 18,
+        "request": "6b8f036c12255de6b84fcf06535e04e0a39a7d4a714c35cef2521a2061fe1686"
+      },
+      {
+        "id": "Q024",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"纸条说这一排有个支点松了，没写哪张桌。\"}",
+        "finish": "stop",
+        "ms": 229.4,
+        "inTokens": 264,
+        "outTokens": 26,
+        "request": "6cba67bc074dab2e74cc56ca888dad17e257c2ed2924d0c6d9839f302d78a3fe"
+      },
+      {
+        "id": "Q025",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"要挑第一帧过线，开头糊成一片，选的那帧看不清球在哪侧\"}",
+        "finish": "stop",
+        "ms": 263.5,
+        "inTokens": 269,
+        "outTokens": 30,
+        "request": "f87cade7887bf97d55fcc095bbfac37d798d44723788941279275dacabf75e86"
+      },
+      {
+        "id": "Q026",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"声音慢半拍，用的是画面，两头的标记拍得清楚\"}",
+        "finish": "stop",
+        "ms": 214.3,
+        "inTokens": 263,
+        "outTokens": 23,
+        "request": "7e4c22cae8514d2a360bf1c431f5d049b43d3af9d4b86bb93e5f0db224fce6fe"
+      },
+      {
+        "id": "Q027",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"录进来一句“少一趟”，当时镜头在往下桌转，分不出说谁\"}",
+        "finish": "stop",
+        "ms": 246.6,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "a7f9820d12bce354c566e03fa3b7343dfa95aaeda801ead3b46885887b7e9c1a"
+      },
+      {
+        "id": "Q028",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"慢放看了两次，首尾都取球心刚好盖住黑线那一帧，都是向右\"}",
+        "finish": "stop",
+        "ms": 268.5,
+        "inTokens": 270,
+        "outTokens": 30,
+        "request": "76ab52a7f8dfa1606ec5186a9b9c707a987db826c05ea7f759d0325a1cfb5ab5"
+      },
+      {
+        "id": "Q029",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"镜头边那只手在指后面的线，慢放看跟球没碰上\"}",
+        "finish": "stop",
+        "ms": 224.9,
+        "inTokens": 266,
+        "outTokens": 26,
+        "request": "981692719d888edf5280484173607128cff806b1d1f123e87e9ec5431d3c176e"
+      },
+      {
+        "id": "Q030",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"剪片时把中间也切掉了一截，记时长用的就是这个短片\"}",
+        "finish": "stop",
+        "ms": 223.3,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "9e3482345f099a929c9d7f19d13c518339e74f83c5d9a1f10823f52993c393e9"
+      },
+      {
+        "id": "Q031",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"收尾那会儿袖口挡镜头，现场按表的说自己也拿不准早晚\"}",
+        "finish": "stop",
+        "ms": 223.8,
+        "inTokens": 266,
+        "outTokens": 27,
+        "request": "07e6ee931012e36d72740473f229f7d6f24fde734224347e434e71b88dab95b4"
+      },
+      {
+        "id": "Q032",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"画面斜的是手机。拿墙缝作参照，架子从头到尾没歪。\"}",
+        "finish": "stop",
+        "ms": 224,
+        "inTokens": 266,
+        "outTokens": 27,
+        "request": "23853c99bbefa4a1aa1ccb4e69056d30d3e103a275f1c86e2b175a307033fdd7"
+      },
+      {
+        "id": "Q033",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"从开表看到停表，录像里才十九趟，记的还是二十\"}",
+        "finish": "stop",
+        "ms": 227.7,
+        "inTokens": 270,
+        "outTokens": 26,
+        "request": "f1552c9c1361bc982145b75d6087a7b35fed8ff647a20ba5c2768317ab3e3d89"
+      },
+      {
+        "id": "Q034",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"两条片子举的号牌一样。先用后拍的，等拍的人来认。\"}",
+        "finish": "stop",
+        "ms": 240,
+        "inTokens": 266,
+        "outTokens": 28,
+        "request": "7299f780b9addb642a0c485d5326b840badff3917fa36f72a17562e6b09da2a2"
+      },
+      {
+        "id": "Q035",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"计时还没完，边上伸过来的尺已经把线拨开了\"}",
+        "finish": "stop",
+        "ms": 202.9,
+        "inTokens": 267,
+        "outTokens": 23,
+        "request": "954063e1f21e5ef0052ebe1633d3bb0fb1e371f799e05c2bc10fbb3c7b2b932a"
+      },
+      {
+        "id": "Q036",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"手机预览一卡一卡，翻原片看了，过线的几处都是连着的\"}",
+        "finish": "stop",
+        "ms": 248,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "1bff324054912bcb6c3cad46bd95ee3c18ffee590cda4cdbdceebedff9477707"
+      },
+      {
+        "id": "Q037",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"纸上原有个圈，上组说是他们的重做号。我们这把挺顺。\"}",
+        "finish": "stop",
+        "ms": 241,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "38cfb75d362b4853d19df042049e873e50e029152f3d6893c3a4ec902ba10cef"
+      },
+      {
+        "id": "Q038",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"这一下是松手还是顺带送了点劲，两边说法正相反\"}",
+        "finish": "stop",
+        "ms": 227.2,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "30ad095636f1e7f0023aa8105e9b05616f023bb5f6aeccd1c46ea1b5efaf336c"
+      },
+      {
+        "id": "Q039",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"写着“重来”的小签贴在这格和上格中间，两头都沾着\"}",
+        "finish": "stop",
+        "ms": 246.4,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "d70aaf771a2973018aca8603b437cac7ee1d0edaeac2c1bba5f87e541b8fac12"
+      },
+      {
+        "id": "Q040",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"有人说刚才那组把半趟算一趟，换位置时才听到，“刚才那组”是指咱们吗\"}",
+        "finish": "stop",
+        "ms": 265.2,
+        "inTokens": 271,
+        "outTokens": 32,
+        "request": "e628d3679d6a7df05daa92fa6631a2246d46cd5977d35b8828617d04dab6abb3"
+      },
+      {
+        "id": "Q041",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"按牢蓝签了，照指定的格放\"}",
+        "finish": "stop",
+        "ms": 177.1,
+        "inTokens": 259,
+        "outTokens": 19,
+        "request": "5cd642c57ab7dcbbb2b14084a760ff8cfef2bb37609bf8f010e7fa758cff344f"
+      },
+      {
+        "id": "Q042",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"换的是窗边那张纸，我们全程认白板线\"}",
+        "finish": "stop",
+        "ms": 191.2,
+        "inTokens": 262,
+        "outTokens": 22,
+        "request": "834a6b740008ae762bd6f4c45151650bd3e98f001167eb109558b8868e1cd6e8"
+      },
+      {
+        "id": "Q043",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"拿错球说的是接下来要换的那颗。这一趟用的木球，跟表头一样。\"}",
+        "finish": "stop",
+        "ms": 262.9,
+        "inTokens": 269,
+        "outTokens": 31,
+        "request": "96d7f72f0f94eb35981d669c919e290faf395027a6d46e95d3b93c49b42efbf5"
+      },
+      {
+        "id": "Q044",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"起先看着像转圈，换到两边看过了，来回走的都是原路\"}",
+        "finish": "stop",
+        "ms": 248.1,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "1f3e94e2eb3d575fd85ec35762b0e174e62d4ffa51cc4b33d154da0de5af92aa"
+      },
+      {
+        "id": "Q045",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"棉线被刚贴的胶布粘住，过了两趟才自己扯开\"}",
+        "finish": "stop",
+        "ms": 238,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "87a6dbf5cb7b012c3ecad0c0d12185e439d22a39c1b50ed187c2079f83945abc"
+      },
+      {
+        "id": "Q046",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"要从五度放，蓝签遮了一截弧线，没看清实际对的是哪格\"}",
+        "finish": "stop",
+        "ms": 257.1,
+        "inTokens": 269,
+        "outTokens": 30,
+        "request": "0e2c7e6ec3b2647dda48ccfc0b0addabcc9a5a4bab7dc5e1645c0a264d959c95"
+      },
+      {
+        "id": "Q047",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"上组留下的架子，螺帽拧紧了，测完还对着铅笔印\"}",
+        "finish": "stop",
+        "ms": 221.7,
+        "inTokens": 266,
+        "outTokens": 26,
+        "request": "59b5adc0b143c994ec6ae554c18dc6985ab4de573fce5de3c26ebc6ce69e4068"
+      },
+      {
+        "id": "Q048",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"回形针漏拆，来回时挂了一次\"}",
+        "finish": "stop",
+        "ms": 182.2,
+        "inTokens": 259,
+        "outTokens": 20,
+        "request": "294ba52c4ed63f83c104597f3a6f0e632f54b2437ce661e5ce589855c95b0125"
+      },
+      {
+        "id": "Q049",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"他报到十，我接十一。我们都默数了全程，数一样。\"}",
+        "finish": "stop",
+        "ms": 227.3,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "ab924e38d53a5df4c6786c6c6e13e8f53b41fe2a145cbbf8f03e3f557e3dfccd"
+      },
+      {
+        "id": "Q050",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"我从十倒着数，他从零顺着数，零和十刚好碰一块儿\"}",
+        "finish": "stop",
+        "ms": 241,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "60ecbdc730750c6dc1bc8905e731ae9f7d5521f91692469ff3b75fe0315e390c"
+      },
+      {
+        "id": "Q051",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"定的回来才报数。我这一格数成去一、回二、再去三了。\"}",
+        "finish": "stop",
+        "ms": 252.9,
+        "inTokens": 269,
+        "outTokens": 31,
+        "request": "f3fa489728129b32eee3d8c0d592e0383aad0499811ff3e5df07f79354e6e7f6"
+      },
+      {
+        "id": "Q052",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"我跟搭档的总数差一，谁从哪儿起算的还没问\"}",
+        "finish": "stop",
+        "ms": 214.5,
+        "inTokens": 264,
+        "outTokens": 25,
+        "request": "53f40766d276bf0a75d231c5613fd36762a9af169d647fcc632d8641508ff4cf"
+      },
+      {
+        "id": "Q053",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"第一声“一”是口误，当场改回零。第一次回到手边才重新报一。\"}",
+        "finish": "stop",
+        "ms": 273.4,
+        "inTokens": 271,
+        "outTokens": 33,
+        "request": "e92c686637ff40b90aa3bd2d98a63722539d9fcdb8e9a75f0d826348545e10f7"
+      },
+      {
+        "id": "Q054",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"应该左头收表。我在右头就喊停，拿表的也照办了。\"}",
+        "finish": "stop",
+        "ms": 246.5,
+        "inTokens": 267,
+        "outTokens": 29,
+        "request": "1d2ce9fc1fa9417a8c547ed6a51030a5b82a657d9714386980b0bfd28755b0f3"
+      },
+      {
+        "id": "Q055",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"低头写字漏看两趟，抬头接着纸上最后一个数报，空过去的两趟没算\"}",
+        "finish": "stop",
+        "ms": 250.2,
+        "inTokens": 269,
+        "outTokens": 30,
+        "request": "eda6fbf551b41571ec5d9523cf334ab49964ad1c8528c9e00f9f891227b74520"
+      },
+      {
+        "id": "Q056",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"有人笑那阵没听着十四，接着就是十五。\"}",
+        "finish": "stop",
+        "ms": 200.2,
+        "inTokens": 269,
+        "outTokens": 22,
+        "request": "03485b656c5430170e2bc3d2d4388cb4ec04436d98658ae399232a8f5e8a8fb9"
+      },
+      {
+        "id": "Q057",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"按约定我先喊一声“快到”，拿表的等球真到了才停。\"}",
+        "finish": "stop",
+        "ms": 237.6,
+        "inTokens": 266,
+        "outTokens": 28,
+        "request": "f622d595b4cd31b90b9cfc4ec5778f27083e31b6e7caab1b07f30cd5e3b39b3f"
+      },
+      {
+        "id": "Q058",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"接班时他比了个二，我当是还差两个，他会不会是说才数到第二个？\"}",
+        "finish": "stop",
+        "ms": 260.9,
+        "inTokens": 270,
+        "outTokens": 32,
+        "request": "4ef1da2f2ae51ac93d7dd3e3512336f7b7cbaddb3edd57982bca9b8743cd3cd5"
+      },
+      {
+        "id": "Q059",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"把“九”听成“够”，表给停在九了，还差一趟\"}",
+        "finish": "stop",
+        "ms": 238.3,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "28f993a8eee0680659566f51251af239c4c9128310a8b9da673b46a5ae0b47e0"
+      },
+      {
+        "id": "Q060",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"那个正字少一横？拿开尺子就全了，跟口头数一样。\"}",
+        "finish": "stop",
+        "ms": 253.7,
+        "inTokens": 268,
+        "outTokens": 30,
+        "request": "b4303cf0ce3cf174ebe092479787a2f58b780275a2a3aef7a2d20355cc24146b"
+      },
+      {
+        "id": "Q061",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"清零清晚了，把正式开始后头两次过门的数也清掉了\"}",
+        "finish": "stop",
+        "ms": 227.7,
+        "inTokens": 266,
+        "outTokens": 27,
+        "request": "bafe176c2a42400126f386f8de6efe92463ebc7684074940549b3be3998b9f5f"
+      },
+      {
+        "id": "Q062",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"特意看了下回程，仪器两次过门才加一圈，纸上照圈数记的\"}",
+        "finish": "stop",
+        "ms": 258.6,
+        "inTokens": 269,
+        "outTokens": 30,
+        "request": "3f301c16622913452b5edc6b57742116ba4329f9ed21bd771d85a19e1ea68a6e"
+      },
+      {
+        "id": "Q063",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"设的过门一次加一。开头屏上连加两格，视频看那一段只过了一次。\"}",
+        "finish": "stop",
+        "ms": 277,
+        "inTokens": 272,
+        "outTokens": 34,
+        "request": "b010e73f721842463bd97a4cee45e2fcd27e250c194204238638d9e3a6969c13"
+      },
+      {
+        "id": "Q064",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"光电门往低调了一格，球从槽中间走，过一回亮一下\"}",
+        "finish": "stop",
+        "ms": 226.9,
+        "inTokens": 266,
+        "outTokens": 27,
+        "request": "316815e1617683b0e58a4dc1d1cfafa68913523ccf1f8ac11900cb01cf5b6850"
+      },
+      {
+        "id": "Q065",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"手按和自动同起，十分位都能对上，取自动\"}",
+        "finish": "stop",
+        "ms": 219.5,
+        "inTokens": 264,
+        "outTokens": 24,
+        "request": "08c3e00045450d3c493122a4d45f0265dda2f57083482644130888e65f6d5aef"
+      },
+      {
+        "id": "Q066",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"听着像连响两声，我坐在屏背后，两台离得近，串了声也难说\"}",
+        "finish": "stop",
+        "ms": 278.2,
+        "inTokens": 272,
+        "outTokens": 33,
+        "request": "3813e6e172a3b2448f3b681563e1771e23e0436fe52c09df2bd307ffa95b377b"
+      },
+      {
+        "id": "Q067",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"周期档什么时候切的，做这次之前还是之后？\"}",
+        "finish": "stop",
+        "ms": 191.6,
+        "inTokens": 259,
+        "outTokens": 21,
+        "request": "a3dc3abddf446bec386caf4598d6ffa8cbaaf08771b11745afe1a2264695ac75"
+      },
+      {
+        "id": "Q068",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"信号线收进底座后面，球摆到头也扫不到\"}",
+        "finish": "stop",
+        "ms": 211.2,
+        "inTokens": 263,
+        "outTokens": 24,
+        "request": "674d7314106be57f6d476550f43f0d1e5ca8269f865c00c20f758d1b2553ec81"
+      },
+      {
+        "id": "Q069",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"演示时用指头试过光电门，记这条之前清过零了，后来过门的只有球\"}",
+        "finish": "stop",
+        "ms": 263.9,
+        "inTokens": 272,
+        "outTokens": 32,
+        "request": "cbd053b1f550cfd265452c607c1e855ef29368184dbdfc0ec51745df5e4410cc"
+      },
+      {
+        "id": "Q070",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"小三角是自动存储，查过说明，能调出这条\"}",
+        "finish": "stop",
+        "ms": 205.8,
+        "inTokens": 263,
+        "outTokens": 23,
+        "request": "ee69fb356ba3ed2921b199406e8a5074880157736682e4883356eff8965eeb5a"
+      },
+      {
+        "id": "Q071",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"有个灯一直亮着。他说亮的是电源灯，我看着又像是挡光那盏。\"}",
+        "finish": "stop",
+        "ms": 255.2,
+        "inTokens": 269,
+        "outTokens": 31,
+        "request": "cb7de8c39897eab8ce3b107e949b2c45d5335f9591b9fbb820feee662b7508d8"
+      },
+      {
+        "id": "Q072",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"遮光片正，过叉口两边都留缝\"}",
+        "finish": "stop",
+        "ms": 183,
+        "inTokens": 261,
+        "outTokens": 21,
+        "request": "55120d85e99d5d57b0a5f9c1345707738d0af5d5e2b29a6821e64b86d3eaf35d"
+      },
+      {
+        "id": "Q073",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"背着光，朝边上偏出摆道的是线还只是线影？\"}",
+        "finish": "stop",
+        "ms": 217.3,
+        "inTokens": 264,
+        "outTokens": 26,
+        "request": "443bb2af209adb1b03de6c36cc8205e3eb1701aacff6e7c67cf3027c799dd3f1"
+      },
+      {
+        "id": "Q074",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"后排喊“停一下”我没理，等自己人按约定举手才停。\"}",
+        "finish": "stop",
+        "ms": 236.3,
+        "inTokens": 266,
+        "outTokens": 28,
+        "request": "779659d76956753ddcae08fa56044bc0205cd3067d53b5edaed9aac9f92fa525"
+      },
+      {
+        "id": "Q075",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"门一开，风把摆吹得斜着走，关上以后还在画椭圆\"}",
+        "finish": "stop",
+        "ms": 245.4,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "020083f5459e865df15dc0298915662b8f78b1da93c27d5e2f136f0d1bebe552"
+      },
+      {
+        "id": "Q076",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"开窗是上一把，轮到这里早关严了，线只在一个面里摆\"}",
+        "finish": "stop",
+        "ms": 231.9,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "a0d74a1b41845ec671f6b4b378a3b3a7fbbd287ea1f4c731ab1ed489e5c4e6cd"
+      },
+      {
+        "id": "Q077",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"铃声盖住报数，响完我俩都忘了数到几，剩几趟是蒙的\"}",
+        "finish": "stop",
+        "ms": 256.9,
+        "inTokens": 271,
+        "outTokens": 32,
+        "request": "5c8da00384706239910c75453b245a8fc2bffa1cbeec67387b28aa4bb58cd7a7"
+      },
+      {
+        "id": "Q078",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"人从凳子边上挤，把拿表的胳膊顶了一下，停表键当场就按下去了，还没到点。\"}",
+        "finish": "stop",
+        "ms": 285.6,
+        "inTokens": 274,
+        "outTokens": 36,
+        "request": "6390f9dfb0f8de02ec99e8183d3da24ae6484e0212f7ae9deb0d462d5c7d2fd7"
+      },
+      {
+        "id": "Q079",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"下面抽书包把桌腿带动了，摆也跟着一抖。最后那位数还得对对。\"}",
+        "finish": "stop",
+        "ms": 260.3,
+        "inTokens": 270,
+        "outTokens": 32,
+        "request": "cab28a44600616a38a58c655648a70e99ad14f5b4b0a12d24333d62262f34112"
+      },
+      {
+        "id": "Q080",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"挪椅子带风，纸巾飞了。挡板里的球没受影响，来回贴着原线。\"}",
+        "finish": "stop",
+        "ms": 258.6,
+        "inTokens": 269,
+        "outTokens": 30,
+        "request": "6007ba3feea246fce8478fb894fb86974ff72c525a3c42357582c6d772a909ed"
+      },
+      {
+        "id": "Q081",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"刚才那把要重按\"}",
+        "finish": "stop",
+        "ms": 162.5,
+        "inTokens": 273,
+        "outTokens": 16,
+        "request": "eb0d2cfc622db02a2e18856012fbacdfb5fb61fbc1c1e0315b822e4367ecb7a7"
+      },
+      {
+        "id": "Q082",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"门口两拨人一起往下喊，问拿表的听谁的，他没答上来\"}",
+        "finish": "stop",
+        "ms": 237.7,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "d9f9c7cb4a166da88c5fbbc002b3bd601692490ba416b8566c4832cfd99c2fd4"
+      },
+      {
+        "id": "Q083",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"隔壁拍桌响，桌子不挨着，这边没晃\"}",
+        "finish": "stop",
+        "ms": 210.1,
+        "inTokens": 262,
+        "outTokens": 23,
+        "request": "d70ff2875d718f297c35c241afb5f0d40542bb864fccefba93f058b25602c3ce"
+      },
+      {
+        "id": "Q084",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"窗帘掠过来，球回来时藏在帘子后面，挨没挨上刚好看不见\"}",
+        "finish": "stop",
+        "ms": 249.9,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "d57ed29eb47c69d125ddcb9e2ac8f4bea3cde39bde20faac883c5b4fa562b4f9"
+      },
+      {
+        "id": "Q085",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"每来回按一下记圈，中间有一趟按了两下。看圈号到十五就停，实际才十四趟。\"}",
+        "finish": "stop",
+        "ms": 305.2,
+        "inTokens": 275,
+        "outTokens": 37,
+        "request": "140aeedbaf604ee246e9b71f7ffa219bc4a9a1030eb4c287483df6a82d54b6d1"
+      },
+      {
+        "id": "Q086",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"分段键没按错，要求十趟分段二十停，取总时长\"}",
+        "finish": "stop",
+        "ms": 225.4,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "4914db1dbc21dd50b18ff8004f7b0a32940d4aca93c417e7d4c10ae971a86cca"
+      },
+      {
+        "id": "Q087",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"最后两声挨得近，第一声是提醒还剩一趟，第二声才是停，按键跟的是第二声\"}",
+        "finish": "stop",
+        "ms": 270.9,
+        "inTokens": 273,
+        "outTokens": 34,
+        "request": "c1397393a69059dbfe774a04ca61f757a8292cf698fcc58d4f287652c58e65e5"
+      },
+      {
+        "id": "Q088",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"左端松手就开，第二十回到左端就停。\"}",
+        "finish": "stop",
+        "ms": 225.4,
+        "inTokens": 263,
+        "outTokens": 25,
+        "request": "820047c84e1547c34c71e00a9bc9dc8df39357ee4e365f6c1b9577b16c6af705"
+      },
+      {
+        "id": "Q089",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"接过来的表还在走，放球按一下反而停了，下一趟才发现。\"}",
+        "finish": "stop",
+        "ms": 231,
+        "inTokens": 265,
+        "outTokens": 27,
+        "request": "6c4408aea50f7d06b49fab49f6fea0d1c1ad6b77d72012e7db825d36810a1a3c"
+      },
+      {
+        "id": "Q090",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"试表时备用那块慢了两秒。换好表，这次都在左头按要求停的，读到十分位一样。\"}",
+        "finish": "stop",
+        "ms": 309.4,
+        "inTokens": 275,
+        "outTokens": 37,
+        "request": "5849233013e48cb4a1b616ae9a7327af0810abaf1c5854612f6fee5fe7d6058b"
+      },
+      {
+        "id": "Q091",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"整点报时而已，计时没断\"}",
+        "finish": "stop",
+        "ms": 171.6,
+        "inTokens": 258,
+        "outTokens": 18,
+        "request": "b6b5501c27e58a4c94cffc6ea0cfb0434996c61a7f7c29cbe8e7d8627ed57272"
+      },
+      {
+        "id": "Q092",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"抄表的读成八，我看末位是六，刚把表清了\"}",
+        "finish": "stop",
+        "ms": 218.9,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "5ca8d783c578af53f9de4c4adc37863259f160c8e12b3507a4c0855006a7d5d7"
+      },
+      {
+        "id": "Q093",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"拿表核过，分那栏是零，登记的确实是秒。\"}",
+        "finish": "stop",
+        "ms": 210.7,
+        "inTokens": 263,
+        "outTokens": 24,
+        "request": "bf0c9425bbeea6577e07f605bc21e94541593864fcaab10a58e08bcf4fe6b81b"
+      },
+      {
+        "id": "Q094",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"我念“三七”有点含糊，叫他复述了，跟表上小数点后两位一致\"}",
+        "finish": "stop",
+        "ms": 263.5,
+        "inTokens": 270,
+        "outTokens": 31,
+        "request": "15a2c70ff1e9a3d81ef2dab752d53f8e6794dc43a58c58f2f25837906e60eca7"
+      },
+      {
+        "id": "Q095",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"屏上两行，我念的是上面那行。哪行走的是全程，得借回同款看看。\"}",
+        "finish": "stop",
+        "ms": 288.8,
+        "inTokens": 272,
+        "outTokens": 34,
+        "request": "7d24d817f9130752090ccd58016db5cc660016deeea749c244212653296e3ec3"
+      },
+      {
+        "id": "Q096",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"照片对过了，小数点抄偏一位，交的秒数大了十倍。\"}",
+        "finish": "stop",
+        "ms": 234.2,
+        "inTokens": 266,
+        "outTokens": 28,
+        "request": "b3f0cfa2c60d62ae6bb287205486d92910727b5ba825365f7a8eb4f96f0d4bbb"
+      },
+      {
+        "id": "Q097",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"喊“歪了”是说后面贴的号牌！这条棉线垂下来正对底下那个点。\"}",
+        "finish": "stop",
+        "ms": 274.9,
+        "inTokens": 271,
+        "outTokens": 33,
+        "request": "33ea9c7f4c2ecf28d39b754f68651247ddb7ffa7cf968819371858b80269bfca"
+      },
+      {
+        "id": "Q098",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"蓝点对，确实挂的空心轻球\"}",
+        "finish": "stop",
+        "ms": 179.7,
+        "inTokens": 259,
+        "outTokens": 19,
+        "request": "000648194d27b78b31712c134fa811480ae2fcd72e7b340e22fb96b1c5b1f096"
+      },
+      {
+        "id": "Q099",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"抽掉挡片自然摆起，没再擦着纸片\"}",
+        "finish": "stop",
+        "ms": 205.9,
+        "inTokens": 263,
+        "outTokens": 23,
+        "request": "96b5b88b5435d448199d6aaf38a79ec678776092855602f6ae22e7e2a8f23b7d"
+      },
+      {
+        "id": "Q100",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"我推了吗？刚看了侧面拍的，手指确实跟着往前顶了球一下。\"}",
+        "finish": "stop",
+        "ms": 245.6,
+        "inTokens": 266,
+        "outTokens": 28,
+        "request": "9a9a635ef8ec6028db426514a250299134fa74f3b7a28bca9857670e327adc69"
+      },
+      {
+        "id": "Q101",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"滚到桌底下的是还没装的另一颗，架上这颗安稳摆完了\"}",
+        "finish": "stop",
+        "ms": 216.4,
+        "inTokens": 265,
+        "outTokens": 25,
+        "request": "df9f17fb662322a65393f20626d867d444a21ed02e34f0bf27012fd5d96e9da4"
+      },
+      {
+        "id": "Q102",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"绳子拧了几圈，悬着等它自己转完才做的，摆的时候红点一直朝我\"}",
+        "finish": "stop",
+        "ms": 255,
+        "inTokens": 271,
+        "outTokens": 31,
+        "request": "42517715aa5359656fc205c9eb6bc4ae0a7bd779ef3f92bdd1e16eff11894634"
+      },
+      {
+        "id": "Q103",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"手心全是汗，松开那会儿球像粘了一下，帮我看的刚好在低头。\"}",
+        "finish": "stop",
+        "ms": 248.9,
+        "inTokens": 267,
+        "outTokens": 29,
+        "request": "8d1c6101e2b941efe777ca88ae4ec0225d4a41372f570754f53a5ff3aff4e3b0"
+      },
+      {
+        "id": "Q104",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"新搭档头回配合，挺顺。先比个准备，球一出手表跟着走\"}",
+        "finish": "stop",
+        "ms": 243.6,
+        "inTokens": 269,
+        "outTokens": 29,
+        "request": "42bb366901e2e6eade7a628be7055de4e750ef01ac0cdb78b05a7d5b692d2feb"
+      },
+      {
+        "id": "Q105",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"托球的橡皮圈漏摘了，摆着摆着掉下来，球跳了一下\"}",
+        "finish": "stop",
+        "ms": 239.6,
+        "inTokens": 267,
+        "outTokens": 28,
+        "request": "301a76de787d37d63806c5d6e24b233668ebe508f6c8279658e178c1265e4a7c"
+      },
+      {
+        "id": "Q106",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"球大了一号，重新调过高低，静止时球心还在原来的横杠上\"}",
+        "finish": "stop",
+        "ms": 253.5,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "cdd67ae3f508aaa672d165e020f17b4c64d2010591869972a9da74ea339581d8"
+      },
+      {
+        "id": "Q107",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"俩球漆成一样的颜色，装上才想起一个实心一个空心。用的哪颗得问挂球的。\"}",
+        "finish": "stop",
+        "ms": 287.5,
+        "inTokens": 272,
+        "outTokens": 34,
+        "request": "2c5d34940c4ef4cdba6c4a8ec225e4e699561478f276d2a6805fc0cf41a2ef7b"
+      },
+      {
+        "id": "Q108",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"开始拉得太开，开表前收回来一格，照老师画的那道弧放的\"}",
+        "finish": "stop",
+        "ms": 248.2,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "3794696788ad35937f92c8cb5d135c8821efaac02544e1a0d3c61fa7b6123788"
+      },
+      {
+        "id": "Q109",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"起止信号均由同一人抬手给出，计时和报数同步结束\"}",
+        "finish": "stop",
+        "ms": 215.4,
+        "inTokens": 265,
+        "outTokens": 25,
+        "request": "4f8f7dc551210d8d8809ebab690d785c5a213b7a837d39135517b0f7808fcec2"
+      },
+      {
+        "id": "Q110",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"试摆时钩上多绕的一圈已解开，此次悬线自由摆动\"}",
+        "finish": "stop",
+        "ms": 218.2,
+        "inTokens": 266,
+        "outTokens": 26,
+        "request": "b8a4c1f0a4d35b8c02eaf218ed38dba7a5b6df942951d8fb2fc8790b8b934dd3"
+      },
+      {
+        "id": "Q111",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"夹口下沿才是支点。我们量这次摆长从上沿起，多算了夹片厚度。\"}",
+        "finish": "stop",
+        "ms": 268.6,
+        "inTokens": 271,
+        "outTokens": 33,
+        "request": "205c0a1126157bef5fbc1d907f258a12e45e16072787d619edcb7dc00534eba1"
+      },
+      {
+        "id": "Q112",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"录音里的“等一下”在停表提示音之后，计时内口令完整\"}",
+        "finish": "stop",
+        "ms": 225.9,
+        "inTokens": 266,
+        "outTokens": 26,
+        "request": "f156228748f7f1513e361686ed54cdbb68812d5587f11a80925aa41e5238f388"
+      },
+      {
+        "id": "Q113",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"放球前有人扶过桌沿。放手那刻桌面是否已经停稳，两位观察的意见不一致。\"}",
+        "finish": "stop",
+        "ms": 268.5,
+        "inTokens": 271,
+        "outTokens": 33,
+        "request": "31f41fd692d5c91eb7a655798a579413088e56dc3bb4ca911f2a68be4dfff71b"
+      },
+      {
+        "id": "Q114",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"收表才注意到夹子偏着。原本就偏，还是测的时候移过位置，待核\"}",
+        "finish": "stop",
+        "ms": 262.9,
+        "inTokens": 271,
+        "outTokens": 32,
+        "request": "5f3399a01e01b0a78de38dc3722f27e7bf7076592dc6eae2045281769b7b1f73"
+      },
+      {
+        "id": "Q115",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"核表发现本行抄入了上次的分段值，这次的还留在第二屏\"}",
+        "finish": "stop",
+        "ms": 226.8,
+        "inTokens": 266,
+        "outTokens": 27,
+        "request": "8e013ef5ddd11ae8a0c7872f9e837b04ba3cc2d258635b04947b4486a4879884"
+      },
+      {
+        "id": "Q116",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"放球时线是松的，落下后猛地一绷，球心往上弹了一下\"}",
+        "finish": "stop",
+        "ms": 240.5,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "9571af26a2ee6cea5c8a32df8721e240da9fa08d540767a276d8c62d150bdeb2"
+      },
+      {
+        "id": "Q117",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"线结到球心，测前测后一样长\"}",
+        "finish": "stop",
+        "ms": 189.1,
+        "inTokens": 261,
+        "outTokens": 21,
+        "request": "a3e77f913a51b1e762775ae03d24697095b3f1a1f5de7536049df4a628e5879f"
+      },
+      {
+        "id": "Q118",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"取悬点到球心的距离，另写的净线长只作草算\"}",
+        "finish": "stop",
+        "ms": 222.8,
+        "inTokens": 265,
+        "outTokens": 26,
+        "request": "62e359dabfd2bd1523ff5ceee3ded0c5d79b405af14dcf9cf81bf6bed612a440"
+      },
+      {
+        "id": "Q119",
+        "task": "first",
+        "raw": "{\"state\":\"incident\",\"quote\":\"误开倒计时。归零时球还没走完，余下的时间没计进去\"}",
+        "finish": "stop",
+        "ms": 240.7,
+        "inTokens": 268,
+        "outTokens": 29,
+        "request": "417227baf8d36f1985c58a60614990756750d78f594d78d0f627ee0a70064869"
+      },
+      {
+        "id": "Q120",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"刚才是加过半径又加了一回？草稿上有两个加号，擦掉一处看不清了\"}",
+        "finish": "stop",
+        "ms": 271.1,
+        "inTokens": 272,
+        "outTokens": 33,
+        "request": "47649dc229cdf60b920f82f812117dea813d6d07883bf57a0c0f216c6dea6d76"
+      },
+      {
+        "id": "Q002",
+        "task": "clarify",
+        "raw": "{\"原文\":\"手滑，两把挤一块写的，分不出了\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 236.5,
+        "inTokens": 272,
+        "outTokens": 22,
+        "request": "0ce64d51bfd308cf3f7ed73361b9300cb8813874bca6f3cf54c50e8544968072"
+      },
+      {
+        "id": "Q008",
+        "task": "clarify",
+        "raw": "{\"原文\":\"我没看清收表那下往哪儿走\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 178.2,
+        "inTokens": 271,
+        "outTokens": 19,
+        "request": "431e6a994e9e472b32b5e5626d47914ead481345811d1c301a6b4f39feb39348"
+      },
+      {
+        "id": "Q004",
+        "task": "clarify",
+        "raw": "{\"原文\":\"我喊零，他开表。按整来回数，收在同一边。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 231.8,
+        "inTokens": 269,
+        "outTokens": 27,
+        "request": "39b01c1585cf8f31c1d87300febcc97f3c1355e484bcf6598bfdf6b78fe4ea67"
+      },
+      {
+        "id": "Q010",
+        "task": "clarify",
+        "raw": "{\"原文\":\"起摆前扶了一下架脚，放手后架子稳稳的。\",\"判定\":\"明确\"}",
+        "finish": "stop",
+        "ms": 208.8,
+        "inTokens": 267,
+        "outTokens": 24,
+        "request": "ac3997f7a0e74012682253da089c05e1fa10360dc1a407f086e715c2f8b956cb"
+      },
+      {
+        "id": "Q011",
+        "task": "clarify",
+        "raw": "{\"原文\":\"末尾喊了两声“停”，我背对着拿表的，没瞧见他跟的哪声。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 267.5,
+        "inTokens": 273,
+        "outTokens": 31,
+        "request": "0abc88d94c7f17914fbc7a1857d44611593c412fa08b762ddb3e2ef34457ef53"
+      },
+      {
+        "id": "Q024",
+        "task": "clarify",
+        "raw": "{\"原文\":\"纸条说这一排有个支点松了，没写哪张桌。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 220,
+        "inTokens": 268,
+        "outTokens": 26,
+        "request": "909faacd9de605f1636282a33a47cd6513ae7a0c25843599132fbef18f1c7f70"
+      },
+      {
+        "id": "Q016",
+        "task": "clarify",
+        "raw": "{\"原文\":\"皮尺垂在后面，看着和球重叠，侧面看隔着两指。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 231.1,
+        "inTokens": 269,
+        "outTokens": 27,
+        "request": "9d5e27c26c7011c11393337f33997435989debbdc59342cf8a99f618b6bf87eb"
+      },
+      {
+        "id": "Q022",
+        "task": "clarify",
+        "raw": "{\"原文\":\"沙沙响，纸边也在动，瞧不见球跟纸隔没隔开。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 239.5,
+        "inTokens": 271,
+        "outTokens": 29,
+        "request": "f3f69361a07128804bf56cf4a40f557ea3531b4d3b9c3dea7b74a7e4ff41ea0d"
+      },
+      {
+        "id": "Q025",
+        "task": "clarify",
+        "raw": "{\"原文\":\"开头糊成一片，选的那帧看不清球在哪侧\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 206.1,
+        "inTokens": 273,
+        "outTokens": 23,
+        "request": "09d73b6148bfaa9e187fae720da39aa5d046d48a8bd526ef1cde21bd7a2e9adf"
+      },
+      {
+        "id": "Q027",
+        "task": "clarify",
+        "raw": "{\"原文\":\"少一趟\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 135.5,
+        "inTokens": 271,
+        "outTokens": 12,
+        "request": "6984fcf2d8c66cb83f519799990ed884d2449d07d717981a02b05e79c03c4b02"
+      },
+      {
+        "id": "Q036",
+        "task": "clarify",
+        "raw": "{\"原文\":\"手机预览一卡一卡，翻原片看了，过线的几处都是连着的。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 252.4,
+        "inTokens": 272,
+        "outTokens": 30,
+        "request": "29319d2e594e06239d43c1b1884058bd7adc730b770e24aec1825870e8cdbe59"
+      },
+      {
+        "id": "Q038",
+        "task": "clarify",
+        "raw": "{\"原文\":\"这一下是松手还是顺带送了点劲，两边说法正相反。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 224.9,
+        "inTokens": 269,
+        "outTokens": 27,
+        "request": "2e595210048cece3fa366a6b945e8987c9f634475ec70cd2aa01d612db55f6dc"
+      },
+      {
+        "id": "Q040",
+        "task": "clarify",
+        "raw": "{\"原文\":\"有人说刚才那组把半趟算一趟，换位置时才听到\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 208.8,
+        "inTokens": 275,
+        "outTokens": 24,
+        "request": "337ab73fe76395f1d85741d98f061b226c0bc135e83ce0617d539b91484882b1"
+      },
+      {
+        "id": "Q046",
+        "task": "clarify",
+        "raw": "{\"原文\":\"蓝签遮了一截弧线，没看清实际对的是哪格\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 217.8,
+        "inTokens": 273,
+        "outTokens": 25,
+        "request": "52499c99d74502f6e4deebea464896247b034cd90b2d110e8ddeb6ce39b8025c"
+      },
+      {
+        "id": "Q052",
+        "task": "clarify",
+        "raw": "{\"原文\":\"我跟搭档的总数差一，谁从哪儿起算的还没问。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 219.3,
+        "inTokens": 268,
+        "outTokens": 26,
+        "request": "6574c722d151e051dcbbe0914294ea3d5be43936bab29f050ffe0114a98afb8b"
+      },
+      {
+        "id": "Q056",
+        "task": "clarify",
+        "raw": "{\"原文\":\"有人笑那阵没听着十四，接着就是十五。是漏听还是直接跳了个数？\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 256.5,
+        "inTokens": 273,
+        "outTokens": 31,
+        "request": "8d6a27ec068a5493a637024121b57d679bd0336313b3c5b0c84d268e00871937"
+      },
+      {
+        "id": "Q058",
+        "task": "clarify",
+        "raw": "{\"原文\":\"他比了个二，我当是还差两个，他会不会是说才数到第二个？\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 255.1,
+        "inTokens": 274,
+        "outTokens": 30,
+        "request": "8cf389a12206ccb8b086e3348afd2d3a9e424cb07116f1dbcd11ded4be7da97c"
+      },
+      {
+        "id": "Q067",
+        "task": "clarify",
+        "raw": "{\"原文\":\"周期档什么时候切的，做这次之前还是之后？\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 187,
+        "inTokens": 263,
+        "outTokens": 21,
+        "request": "64c703ac22156bc9825199e1732c83111cc612f088dbf0531188fb12c78ae58f"
+      },
+      {
+        "id": "Q071",
+        "task": "clarify",
+        "raw": "{\"原文\":\"他说亮的是电源灯，我看着又像是挡光那盏。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 218.4,
+        "inTokens": 273,
+        "outTokens": 25,
+        "request": "4e4647b3c9c308fef40ed5e30f2fe2c8841f08efae8ae322fd2c04f33c8e0a28"
+      },
+      {
+        "id": "Q062",
+        "task": "clarify",
+        "raw": "{\"原文\":\"特意看了下回程，仪器两次过门才加一圈，纸上照圈数记的。\",\"判定\":\"明确\"}",
+        "finish": "stop",
+        "ms": 250,
+        "inTokens": 273,
+        "outTokens": 30,
+        "request": "630eadb4e5d20d878f61345f31f385426f92ef578f53239c9d3fccec6a7598d1"
+      },
+      {
+        "id": "Q064",
+        "task": "clarify",
+        "raw": "{\"原文\":\"光电门往低调了一格，球从槽中间走，过一回亮一下。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 232.9,
+        "inTokens": 270,
+        "outTokens": 28,
+        "request": "43a7e44a1f4f368d15884216e5ed777b0b092977296c1b36a51a9319738bd573"
+      },
+      {
+        "id": "Q066",
+        "task": "clarify",
+        "raw": "{\"原文\":\"听着像连响两声，我坐在屏背后，两台离得近，串了声也难说。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 272.8,
+        "inTokens": 276,
+        "outTokens": 34,
+        "request": "78a9fd22d8b0117984efa7b5a26469d5578e86d3f1f80518493551e0cf132950"
+      },
+      {
+        "id": "Q068",
+        "task": "clarify",
+        "raw": "{\"原文\":\"信号线收进底座后面，球摆到头也扫不到。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 216,
+        "inTokens": 267,
+        "outTokens": 25,
+        "request": "547aa1dec8f1c0be443f153f37ff029a0db6b3bd5f589e04e202334055ca7174"
+      },
+      {
+        "id": "Q073",
+        "task": "clarify",
+        "raw": "{\"原文\":\"背着光，朝边上偏出摆道的是线还只是线影？\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 224.7,
+        "inTokens": 268,
+        "outTokens": 26,
+        "request": "4389e6beec223e0f76c5cc66533824edcda22a58dbfe9c7e7ea3a5720e1d39de"
+      },
+      {
+        "id": "Q084",
+        "task": "clarify",
+        "raw": "{\"原文\":\"窗帘掠过来，球回来时藏在帘子后面，挨没挨上刚好看不见。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 249.2,
+        "inTokens": 272,
+        "outTokens": 30,
+        "request": "21c77dd58b13e768c428f6d27a1b39f8091cbe7951309903ad0bc4534573dd3c"
+      },
+      {
+        "id": "Q076",
+        "task": "clarify",
+        "raw": "{\"原文\":\"开窗是上一把，轮到这里早关严了，线只在一个面里摆。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 238.9,
+        "inTokens": 271,
+        "outTokens": 29,
+        "request": "bd52b0c514fef51a352870eb16862365e3d1054020268bd90f3a865ec5ff59dd"
+      },
+      {
+        "id": "Q083",
+        "task": "clarify",
+        "raw": "{\"原文\":\"隔壁拍桌响，桌子不挨着，这边没晃\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 211.9,
+        "inTokens": 266,
+        "outTokens": 23,
+        "request": "814739c4084ea9c36fa81eeddafc7461f36fecdc51ade29b370ad06497c7a4d7"
+      },
+      {
+        "id": "Q087",
+        "task": "clarify",
+        "raw": "{\"原文\":\"最后两声挨得近，第一声是提醒还剩一趟，第二声才是停，按键跟的是第二声。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 284,
+        "inTokens": 277,
+        "outTokens": 35,
+        "request": "09280c7321304092ac65adeb5102e7d095024549835d3afa89099fd872c1ded9"
+      },
+      {
+        "id": "Q088",
+        "task": "clarify",
+        "raw": "{\"原文\":\"左端松手就开，第二十回到左端就停。\",\"判定\":\"明确\"}",
+        "finish": "stop",
+        "ms": 213.5,
+        "inTokens": 267,
+        "outTokens": 24,
+        "request": "923f87f0caddb94a66b3f844e51281bc35ad6e08819db96241e5a09136ddece8"
+      },
+      {
+        "id": "Q094",
+        "task": "clarify",
+        "raw": "{\"原文\":\"我念“三七”有点含糊，叫他复述了，跟表上小数点后两位一致。\",\"判定\":\"明确\"}",
+        "finish": "stop",
+        "ms": 249.9,
+        "inTokens": 274,
+        "outTokens": 31,
+        "request": "4f4c7242cc247f6bcd7315eeebac436ccb1a64b8ae315c7ac24e350d51a503a2"
+      },
+      {
+        "id": "Q095",
+        "task": "clarify",
+        "raw": "{\"原文\":\"屏上两行，我念的是上面那行。哪行走的是全程，得借回同款看看。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 284.6,
+        "inTokens": 276,
+        "outTokens": 34,
+        "request": "3307c41e0d54cca4e1253e4041af924366200637ab225ed6ff4fe0026f6448c3"
+      },
+      {
+        "id": "Q086",
+        "task": "clarify",
+        "raw": "{\"原文\":\"分段键没按错，要求十趟分段二十停，取总时长。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 224.2,
+        "inTokens": 269,
+        "outTokens": 27,
+        "request": "eff8d024d1d68c46a4fc39d05b055ba585b626df3eb011f6c764d11cef0c126f"
+      },
+      {
+        "id": "Q090",
+        "task": "clarify",
+        "raw": "{\"原文\":\"试表时备用那块慢了两秒。换好表，这次都在左头按要求停的，读到十分位一样。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 297.3,
+        "inTokens": 279,
+        "outTokens": 37,
+        "request": "c9b571c5d040c83ab1b4989b94f2865ab2819c1c916dbd059878bd2f527176b4"
+      },
+      {
+        "id": "Q097",
+        "task": "clarify",
+        "raw": "{\"原文\":\"喊“歪了”是说后面贴的号牌！这条棉线垂下来正对底下那个点。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 271.4,
+        "inTokens": 275,
+        "outTokens": 33,
+        "request": "7d92fdf59e753aa2f3a5df711a82a0375b59d07c4dbb2f0fd74853361db9dfe5"
+      },
+      {
+        "id": "Q106",
+        "task": "clarify",
+        "raw": "{\"原文\":\"球大了一号，重新调过高低，静止时球心还在原来的横杠上。\",\"判定\":\"明确\"}",
+        "finish": "stop",
+        "ms": 244.9,
+        "inTokens": 272,
+        "outTokens": 29,
+        "request": "5c5eb3f80b5b4d167d2b958868ac3e808e244a7322b8d890c1d1bb29a2d1764a"
+      },
+      {
+        "id": "Q101",
+        "task": "clarify",
+        "raw": "{\"原文\":\"滚到桌底下的是还没装的另一颗，架上这颗安稳摆完了。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 225.1,
+        "inTokens": 269,
+        "outTokens": 27,
+        "request": "4ce60f7067e398f1b0e6e1b644b5e538da04903801061df55654d545c45d9d07"
+      },
+      {
+        "id": "Q103",
+        "task": "clarify",
+        "raw": "{\"原文\":\"手心全是汗，松开那会儿球像粘了一下，帮我看的刚好在低头。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 241.6,
+        "inTokens": 271,
+        "outTokens": 29,
+        "request": "6539af8dc2ae182ebba82e79fefd20d16516712908f7f425bd52f13d7846063e"
+      },
+      {
+        "id": "Q107",
+        "task": "clarify",
+        "raw": "{\"原文\":\"俩球漆成一样的颜色，装上才想起一个实心一个空心。用的哪颗得问挂球的。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 270.4,
+        "inTokens": 276,
+        "outTokens": 34,
+        "request": "230c376dd4081551759a40cd7702027590fdbb487f33963a893303add8c03fb8"
+      },
+      {
+        "id": "Q113",
+        "task": "clarify",
+        "raw": "{\"原文\":\"放球前有人扶过桌沿。放手那刻桌面是否已经停稳，两位观察的意见不一致。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 264,
+        "inTokens": 275,
+        "outTokens": 33,
+        "request": "da25bfe0b3a50fcf31029ec9a78c3258f680abd70d7bda16bb623fa6b2a1a897"
+      },
+      {
+        "id": "Q114",
+        "task": "clarify",
+        "raw": "{\"原文\":\"收表才注意到夹子偏着。原本就偏，还是测的时候移过位置，待核。\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 268.1,
+        "inTokens": 275,
+        "outTokens": 33,
+        "request": "c7866ec430ea9a23f013071ad6370b3a2d748a022650d29aeeb1f2e6b7065077"
+      },
+      {
+        "id": "Q120",
+        "task": "clarify",
+        "raw": "{\"原文\":\"草稿上有两个加号，擦掉一处看不清了\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 204.7,
+        "inTokens": 276,
+        "outTokens": 23,
+        "request": "e83a1facf19cc6bc74bee7e04763a27f1a4a913238003a474eb19a43d2ec5d09"
+      }
+    ],
+    "acquired": 161,
+    "released": 161,
+    "endUTC": "2026-12-29T06:51:32.394Z"
+  },
+  "pages": [
+    {
+      "batch": "L01",
+      "asked": [
+        "Q002",
+        "Q008",
+        "Q004",
+        "Q010",
+        "Q011"
+      ],
+      "maxUnasked": 7,
+      "cutoff": 8,
+      "top": [
+        "Q008",
+        "Q002",
+        "Q004"
+      ],
+      "tied": [
+        "Q002",
+        "Q004",
+        "Q011"
+      ]
+    },
+    {
+      "batch": "L02",
+      "asked": [
+        "Q024",
+        "Q016",
+        "Q022"
+      ],
+      "maxUnasked": 7,
+      "cutoff": 8,
+      "top": [
+        "Q024",
+        "Q016",
+        "Q022"
+      ],
+      "tied": [
+        "Q016",
+        "Q022"
+      ]
+    },
+    {
+      "batch": "L03",
+      "asked": [
+        "Q025",
+        "Q027",
+        "Q036"
+      ],
+      "maxUnasked": 7,
+      "cutoff": 8,
+      "top": [
+        "Q025",
+        "Q027",
+        "Q036"
+      ],
+      "tied": [
+        "Q036"
+      ]
+    },
+    {
+      "batch": "L04",
+      "asked": [
+        "Q038",
+        "Q040",
+        "Q046"
+      ],
+      "maxUnasked": 8,
+      "cutoff": 9,
+      "top": [
+        "Q038",
+        "Q040",
+        "Q046"
+      ],
+      "tied": [
+        "Q046"
+      ]
+    },
+    {
+      "batch": "L05",
+      "asked": [
+        "Q052",
+        "Q056",
+        "Q058"
+      ],
+      "maxUnasked": 8,
+      "cutoff": 11,
+      "top": [
+        "Q052",
+        "Q056",
+        "Q058"
+      ],
+      "tied": [
+        "Q052",
+        "Q056",
+        "Q058"
+      ]
+    },
+    {
+      "batch": "L06",
+      "asked": [
+        "Q067",
+        "Q071",
+        "Q062",
+        "Q064",
+        "Q066",
+        "Q068"
+      ],
+      "maxUnasked": 4,
+      "cutoff": 8,
+      "top": [
+        "Q067",
+        "Q071",
+        "Q064"
+      ],
+      "tied": [
+        "Q064",
+        "Q066",
+        "Q068"
+      ]
+    },
+    {
+      "batch": "L07",
+      "asked": [
+        "Q073",
+        "Q084",
+        "Q076",
+        "Q083"
+      ],
+      "maxUnasked": 7,
+      "cutoff": 8,
+      "top": [
+        "Q073",
+        "Q084",
+        "Q076"
+      ],
+      "tied": [
+        "Q076",
+        "Q083"
+      ]
+    },
+    {
+      "batch": "L08",
+      "asked": [
+        "Q087",
+        "Q088",
+        "Q094",
+        "Q095",
+        "Q086",
+        "Q090"
+      ],
+      "maxUnasked": 4,
+      "cutoff": 7,
+      "top": [
+        "Q087",
+        "Q095",
+        "Q086"
+      ],
+      "tied": [
+        "Q086",
+        "Q090"
+      ]
+    },
+    {
+      "batch": "L09",
+      "asked": [
+        "Q097",
+        "Q106",
+        "Q101",
+        "Q103",
+        "Q107"
+      ],
+      "maxUnasked": 5,
+      "cutoff": 7,
+      "top": [
+        "Q097",
+        "Q101",
+        "Q103"
+      ],
+      "tied": [
+        "Q101",
+        "Q103",
+        "Q107"
+      ]
+    },
+    {
+      "batch": "L10",
+      "asked": [
+        "Q113",
+        "Q114",
+        "Q120"
+      ],
+      "maxUnasked": 8,
+      "cutoff": 11,
+      "top": [
+        "Q113",
+        "Q114",
+        "Q120"
+      ],
+      "tied": [
+        "Q113",
+        "Q114",
+        "Q120"
+      ]
+    }
+  ],
+  "elapsedMs": 41624.3,
+  "endUTC": "2026-12-29T06:51:32.677Z",
+  "seal": "cfbd2f260d8e76cef0fa7b7de65373a5494b2f2436f7f7bc4bde15c16d53a0e2"
+}
