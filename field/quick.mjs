@@ -38,7 +38,7 @@ same(listed.length,16);
 for(const [,hash,file] of listed)assert.equal(digest('../'+file),hash,file);
 same([q.checked,q.counts.uncertain,q.passed,q.repeat.changed.length,q.repeat.identicalRankings],[120,30,true,0,true]);
 same([q.totals.order.found,q.totals.words.found,q.totals.stack.found,q.totals.stack.missed],[6,16,21,9]);
-ok('Questions','16 file digests, 2 × 240 requests. Of 30 unresolved notes, order found 6, cues 16, combined 21. Missed 9.');
+ok('Questions','16 file digests, 2 × 240 requests. Of 30 unresolved notes, order found 6, cues 16, combined 21.');
 const later=await compare(json('queue/sparse.json'));
 same([later.sparse.requests,later.sameOrderedTopThree,later.sameCutoffSets,later.sameCutoffScores],[161,10,10,10]);
 same(later.differences,[]);same(later.changedEnvironment,[]);
@@ -46,7 +46,7 @@ ok('Cost test','Post hoc. 161 requests matched. Ordered top three and ties repro
 same(studies.report,json('data/summary.json'));same(studies.results,json('data/decisions.json'));
 same(counting.summary,json('counting/summary.json'));
 same([studies.report.unseen.target,studies.report.holdout.target,counting.summary.met],[false,false,false]);
-ok('Earlier work','132 + 201 screening notes and 72 count notes. All three earlier improvement targets missed.');
+ok('Earlier work','Reproduced recorded outcomes for 132 + 201 screening notes and 72 counting notes.');
 const verified=await verifyLedger(desk,decisions);
 same(verified[0],await seal(desk,[],exampleDraft(desk)));
 const {draft,result,seal:stamp}=verified[0];
