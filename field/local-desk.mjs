@@ -20,5 +20,6 @@ const run=(f,...args)=>execFileSync(process.execPath,[path.join(dir,f),...args],
 console.log('Validated',rows.length,'rows. The output files will contain the original notes.');
 fs.mkdirSync(target);
 run('final-run.mjs',capture,input);
+run('queue/desk.mjs',path.join(capture,'clarify.json'),capture,input);
 run('tooling/build.mjs',page,capture,input);
 console.log('Open review.html. Export your decision log before closing. Keep all files local.');

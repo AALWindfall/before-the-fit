@@ -1,11 +1,11 @@
 // Shared between Node and an entirely local browser replay.
 // Choices are sealed before the UI computes any fit. No signing key is involved.
-import {fit} from '../audit.mjs';
+import {fit, receiptPlaces} from './precision.mjs';
 
 export const METHODS = ['use','hold','open','block'];
 export const REASONS = ['checked','unclear','interference','timing','count','other','example','incomplete','pending'];
 export const STAMP='before-the-fit/receipt-1';
-const fixed=x=>x==null?null:Number(x.toFixed(10));
+const fixed=x=>x==null?null:Number(x.toFixed(receiptPlaces));
 export const clone=x=>JSON.parse(JSON.stringify(x));
 export function assertThat(x,message='Receipt differs from the source or its recalculation.'){
   if(!x)throw Error(message);

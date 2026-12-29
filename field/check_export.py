@@ -1,6 +1,6 @@
 """Independently audit a five-sheet Before the Fit export against the public 30 trials.
 
-Run: python check_export.py ROOT [XLSX LOG] [--delivery Delivery.json]
+Run: python check_export.py ROOT [XLSX LOG] [--delivery Delivery.json] [--legacy-formulas]
 ROOT contains trials.csv and field/. Python 3.10+ standard library only.
 No JavaScript, spreadsheet application, model, macros or formula evaluator runs.
 """
@@ -143,6 +143,20 @@ def squared(row):
     return None if row["block"] else (Fraction(row["seconds"]) / int(row["cycles"]))**2
 
 
+def resolved_gravity(xy, slope, pairwise_spread):
+    """Check numerical resolution using exact squared spreads, without JS or Excel."""
+    step, relative = Fraction(1, 10**10), Fraction(1, 10**12)
+    if slope <= step or float(slope * step) >= 4 * math.pi**2:
+        return None
+    # sum_{i<j} (xi-xj)^2 = k^2 * population variance of the fitted lengths.
+    variance = pairwise_spread / len(xy)**2
+    mean_x = sum(x for x, _ in xy) / len(xy)
+    min_change = max(step, relative * max(y for _, y in xy))
+    if variance <= (relative * mean_x)**2 or slope**2 * variance <= min_change**2:
+        return None
+    return 4 * math.pi**2 / float(slope)
+
+
 def fit(rows, selected):
     """Equal weight per length. Pairwise differences eliminate the free intercept."""
     groups = {mm: [] for mm in sorted({r["mm"] for r in rows})}
@@ -164,7 +178,7 @@ def fit(rows, selected):
                 spread += (x-a)**2
         slope = cross / spread
         intercept = sum(y - x*slope for x, y in xy)/k
-        gravity = 4*math.pi**2/float(slope) if slope > 0 else None
+        gravity = resolved_gravity(xy, slope, spread)
     return dict(slope=slope, intercept=intercept, g=gravity, k=k, points=points)
 
 
@@ -399,7 +413,7 @@ def tables(packet, history, computed, measures):
     return sheets
 
 
-def formulas():
+def formulas(legacy_formulas=False):
     """Fixed public workbook contract. A correct cache cannot excuse a changed formula."""
     plan = {
         "D5": "COUNTA('Trials'!$A$5:$A$34)-B9",
@@ -410,9 +424,20 @@ def formulas():
     for n, cnt, avg in [(8, "C", "D"), (9, "E", "F")]:
         plan[f"B{n}"] = f"SUM({cnt}12:{cnt}17)"
         plan[f"C{n}"] = f"COUNT({avg}12:{avg}17)"
-        for col, func in (("D", "SLOPE"), ("E", "INTERCEPT")):
-            plan[f"{col}{n}"] = f'IF(C{n}>=3,{func}({avg}12:{avg}17,B12:B17),"")'
-        plan[f"F{n}"] = f'IF(AND(ISNUMBER(D{n}),D{n}>0),4*PI()^2/D{n},"")'
+        values, counts = f"{avg}12:{avg}17", f"{cnt}12:{cnt}17"
+        if legacy_formulas:
+            plan[f"D{n}"] = f'IF(C{n}>=3,SLOPE({values},B12:B17),"")'
+            plan[f"E{n}"] = f'IF(C{n}>=3,INTERCEPT({values},B12:B17),"")'
+            plan[f"F{n}"] = f'IF(AND(ISNUMBER(D{n}),D{n}>0),4*PI()^2/D{n},"")'
+            continue
+        flat = f"MAX({values})=MIN({values})"
+        plan[f"D{n}"] = f'IF(C{n}>=3,IF({flat},0,SLOPE({values},B12:B17)),"")'
+        plan[f"E{n}"] = f'IF(C{n}>=3,IF({flat},MAX({values}),INTERCEPT({values},B12:B17)),"")'
+        mean = f'AVERAGEIF({counts},">0",B12:B17)'
+        sd = f"SQRT(SUMPRODUCT(--({counts}>0),(B12:B17-{mean})^2)/C{n})"
+        plan[f"F{n}"] = (f'IF(ISNUMBER(D{n}),IF(AND(D{n}>1E-10,D{n}*1E-10<4*PI()^2,'
+                         f'{sd}>1E-12*{mean},D{n}*{sd}>MAX(1E-10,1E-12*MAX({values}))),'
+                         f'4*PI()^2/D{n},""),"")')
     for n in range(12, 18):
         length = f"'Trials'!$B$5:$B$34,$A{n}"
         chosen = length + ",'Trials'!$J$5:$J$34,\"Use\""
@@ -486,7 +511,7 @@ def worksheet(blob, name, width, height, expected, rules):
             name + ": unexpected cells or formulas outside the grid")
 
 
-def workbook(data, expected, n):
+def workbook(data, expected, n, *, legacy_formulas=False):
     # Validate a small, fixed non-ZIP64 container before materialising any XML.
     # The official writer emits one local file per part, no comments or paths outside the whitelist.
     require(len(data) >= 22 and data[:4] == b"PK\x03\x04" and data[-22:-18] == b"PK\x05\x06",
@@ -506,14 +531,14 @@ def workbook(data, expected, n):
                     and info.file_size <= 250*info.compress_size, "Unsupported ZIP entry: " + info.filename)
         for path, fingerprint in STATIC.items():
             require(sha(archive.read(path)) == fingerprint, "Different workbook metadata: " + path)
-        rules = formulas()
+        rules = formulas(legacy_formulas)
         heights = (22, 34, 1+30*n, 1+n, 13)
         for path, name, w, h in zip(paths, TITLES, WIDTHS, heights):
             worksheet(archive.read(path), name, w, h, expected[name], rules.get(name, {}))
     return sum(len(x) for x in rules.values())
 
 
-def verify(root, xlsx=None, log=None, delivery=None):
+def verify(root, xlsx=None, log=None, delivery=None, *, legacy_formulas=False):
     field = root/"field"
     require((xlsx is None) == (log is None), "Supply XLSX and LOG together")
     if xlsx is None:
@@ -524,7 +549,8 @@ def verify(root, xlsx=None, log=None, delivery=None):
     book_bytes, log_bytes = read(xlsx, 5_000_000), read(log, 2_000_000)
     history, calc = ledger(packet["rows"], log_bytes)
     measures, evidence = camera(field)
-    num_formulas = workbook(book_bytes, tables(packet, history, calc, measures), len(history))
+    num_formulas = workbook(book_bytes, tables(packet, history, calc, measures), len(history),
+                            legacy_formulas=legacy_formulas)
     book_sha, log_sha = sha(book_bytes), sha(log_bytes)
     if delivery is not None:
         report = decode(read(delivery))
@@ -539,6 +565,7 @@ def verify(root, xlsx=None, log=None, delivery=None):
     current = calc[-1]
     return dict(revisions=len(history), target=history[-1]["draft"]["target"], accepted=current["accepted"],
                 open=current["open"], gap=current["gap"], g=current["g"], formulas=num_formulas,
+                formula_contract="legacy-positive-only" if legacy_formulas else "precision-v1",
                 book_sha256=book_sha, log_sha256=log_sha, seal=history[-1]["seal"],
                 delivery_checked=delivery is not None, evidence=evidence)
 
@@ -549,6 +576,8 @@ def main():
     p.add_argument("xlsx", nargs="?", type=Path)
     p.add_argument("log", nargs="?", type=Path)
     p.add_argument("--delivery", type=Path, help="Check these exact file bytes against a delivery report")
+    p.add_argument("--legacy-formulas", action="store_true",
+                   help="Require the older five-sheet template without the numerical resolution checks")
     options = p.parse_args()
     try:
         result = verify(**vars(options))
@@ -559,6 +588,8 @@ def main():
     print("PASS: five sheets, 30 original trials, all revisions, 12 camera requests and",
           result["formulas"], "formula caches")
     print(json.dumps(result, indent=2, ensure_ascii=True))
+    if result["formula_contract"] == "legacy-positive-only":
+        print("Legacy formula check only. This workbook does not guard against unresolved positive slopes.")
     if not result["delivery_checked"]:
         print("Explicit pair checked against the public inputs and ledger only. No delivery report supplied.")
     print("Checksums test consistency. They do not establish who made a decision or when.")
