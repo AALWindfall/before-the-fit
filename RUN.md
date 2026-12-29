@@ -56,14 +56,14 @@ python -B field/camera/figure4.py
 
 **What to expect.** Keep the 26 prefilled choices, hold F3 and keep B3. At the default target of three per length the [example](field/example/) has 15 accepted runs across six lengths, three repeats and 9.8280141173 m/s². Of 19 camera exports, 16 series are distinct. [T01](field/REQUESTS.md) has only 19 rises for a request of 20 cycles. T02 uses ten cycles on the same trace and gives 12.318836811 s.
 
-Successful replay means the recorded results agree. The newer question-ordering test met its four conditions. The three earlier studies missed their predefined improvement targets. The labels are synthetic. Related examples may share wording or situations.
+Replay checks that the recorded results agree with the source files. Each linked study includes its own criteria and outcomes. The notes and labels are synthetic, and related examples can share a situation.
 
 | Study | Recorded inputs and runs | Expected result |
 | --- | --- | --- |
-| [120 notes, ten pages](field/queue/) | `field/queue/{first,repeat,sealed,summary}.json` | In three slots per page, combined ranking found 21 unresolved notes, uncertainty rule 16 and input order 6. Nine missed. |
+| [120 notes, ten pages](field/queue/) | `field/queue/{first,repeat,sealed,summary}.json` | With three slots per page, the combined order found 21 of 30 unresolved notes, the uncertainty rule 16 and input order 6. |
 | [Later cost check](field/queue/SPARSE.md) | `field/queue/sparse.json` | 161 local calls vs 240 on the same pages. The ten ordered shortlists and their cutoff ties agreed. |
-| [132 notes](field/PROTOCOL.md) | `field/data/{unseen,run-a,run-b}` | Third pass missed H102 and made 41 extra holds |
-| [201 notes](field/FINAL.md) | `field/data/{holdout,test-a,test-b}` | Reopening 12 suggestions removed 11 extra holds and introduced a fourth miss, U066 |
+| [132 notes](field/PROTOCOL.md) | `field/data/{unseen,run-a,run-b}` | Compare the initial and context checks against the [recorded counts](field/data/summary.json) and inspect H102. |
+| [201 notes](field/FINAL.md) | `field/data/{holdout,test-a,test-b}` | Reproduce 12 second opinions. Check U066 against the starting count before deciding. |
 | [72 counting examples](field/counting/PROTOCOL.md) | `field/counting/inputs.json`, `key.json` and `capture/` | Screened arithmetic matched 34/72 labels, including 21 correct definite answers |
 
 ## Use your own observations

@@ -121,7 +121,7 @@ export function cameraModal(a) {
   <p class="micro">Q = quarto / esfera · S = sala / esfera · S2 = sala / cadeado</p>`,true);
  }else if(a==='formula'){
   modal(tr('From the bracket to the period','从相邻样本到周期'),`<p>${tr('A rising crossing has θ₀ < 0 and θ₁ ≥ 0. For a falling crossing reverse both signs. Use consecutive samples and interpolate on their measured times.','向上过零要求前一点角度小于零、后一点不小于零。向下时角度取反。使用相邻样本和原始时间戳。')}</p>
-  ${code('t* = t₀ − θ₀ × (t₁ − t₀) / (θ₁ − θ₀)\nT = (t*[i+n] − t*[i]) / n')}<p>${tr('Counting 20 intervals needs 21 crossings in the same direction. The starting event is index zero. Source lines include both headers.','20 个完整周期需要 21 个同向过零点，起点计为零。行号包含两行表头。')}</p>${button('to:study',tr('How a model missed this','查看模型漏判案例')+icon('arrow'),'btn primary')}`);
+  ${code('t* = t₀ − θ₀ × (t₁ − t₀) / (θ₁ − θ₀)\nT = (t*[i+n] − t*[i]) / n')}<p>${tr('Counting 20 intervals needs 21 crossings in the same direction. The starting event is index zero. Source lines include both headers.','20 个完整周期需要 21 个同向过零点，起点计为零。行号包含两行表头。')}</p>${button('to:study',tr('Try the count on U066','用 U066 试算周期')+icon('arrow'),'btn primary')}`);
  }else if(a==='figure'){
   modal(tr('Reading the published figure','对照已发表的图'),`<p>${tr('We read nine points from the author’s vector figure. For the first ten cycles, mean absolute distance to Figure 4a changes from 16.70 to 3.32 ms when we use recorded times instead of assuming 30 Hz. Two lengths move farther away.','从作者归档的矢量图读取九个点。取前十个周期，使用原时间戳后，与图 4a 约读值的平均绝对差从 16.70 毫秒降至 3.32 毫秒。其中两项反而更远。')}</p>
   <div class="tableClip"><table><thead><tr><th>mm</th><th>30 Hz (s)</th><th>${tr('Clock','时戳')} (s)</th><th>Fig. 4a (s)</th><th>${tr('Closer','更近')}</th></tr></thead><tbody>
