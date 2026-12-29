@@ -2,25 +2,51 @@
 
 Open [docs/index.html](docs/index.html) locally in a current Chromium browser. The page includes the captured replies, workbook code and camera examples. It works offline. For the earlier two-sheet workflow see [LEGACY.md](LEGACY.md).
 
+## One command, no installation
+
+With Node.js 24.11+ available, run this from the extracted repository. Use the complete checkout. A download of only the HTML page is enough to try the desk, but lacks the independent files used by this check.
+
+~~~sh
+node field/quick.mjs
+~~~
+
+Expect **eight PASS lines**. The [script](field/quick.mjs) reads the embedded data without executing the page, checks the 16 planned digests, recomputes the rankings, recovers the recorded handoff and verifies the decision and repeat examples, Excel evidence and timing tables. It uses the Node standard library. It does not run Spark, the Harness, Excel or a browser. For a separately built HTML file use `node field/quick.mjs rebuilt.html`.
+
+| Goal | Entry point | Needs |
+| --- | --- | --- |
+| Try the two 23.74 s notes | [Start](https://aalwindfall.github.io/before-the-fit/#start) or open `docs/index.html` and select **Try two notes** | Current browser |
+| Watch without a server | `docs/minute.html` or `docs/watch.html` | Keep the matching MP4s, covers and subtitles alongside the players |
+| Independently reconstruct the question test | [Check](field/queue/CHECK.md) | Python standard library |
+| Use a real recording | [Window checks](field/camera/BRIDGE.md) | Browser or Python standard library |
+| Rerun the official sheet executor | [Read-only handoff](field/handoff/) | Node, Python with venv and one-time dependency setup |
+| Exercise the formulas | [Desktop Excel](field/DESKTOP_EXCEL.md) | Windows, PowerShell 7.2+, installed desktop Excel |
+| Run Spark on new notes | [Local setup](#optional-local-spark-inference) | Verified weights, Harness, runtime and npm dependencies |
+
 ## Verify the recorded experiments
 
 Run commands from the repository root. Preserve line endings and input bytes. The first two blocks need only Node.js 24.11+ and Python 3.11+ respectively. Use your interpreter path in place of `python` if needed.
 
 ~~~sh
+node field/queue/replay.mjs
+node field/queue/sparse.mjs
 node field/replay.mjs
 node field/counting/replay.mjs
-node --test field/field.test.mjs
+node field/verify-return.mjs
+node --test field/field.test.mjs field/queue/sparse.test.mjs field/counting/confirm.test.mjs
 ~~~
 
 ~~~sh
+python -B field/queue/check.py --self-test --explore
+python -B field/camera/check_bridge.py --details
 python -B field/verify_studies.py .
 python -B field/check_counts.py .
 python -B field/check_reference_trap.py .
 python -B field/check_export.py .
 python -B field/test_export.py .
+python -B field/test_precision.py .
 ~~~
 
-Three workbook writer tests skip when fflate is absent. The Python [export checks](field/EXPORT_CHECK.md) cover the public workbook, its log and 26 deliberate faults. For the optional camera timing and plot checks use NumPy (tested with Python 3.12.14 and NumPy 2.3.5).
+The optional workbook rebuild and writer tests need fflate. The commands report any skipped checks. The Python [export checks](field/EXPORT_CHECK.md) cover the public workbook, its log and 26 deliberate faults. For the optional camera timing and plot checks use NumPy (tested with Python 3.12.14 and NumPy 2.3.5).
 
 ~~~sh
 python -B field/camera/check.py
@@ -30,10 +56,12 @@ python -B field/camera/figure4.py
 
 **What to expect.** Keep the 26 prefilled choices, hold F3 and keep B3. At the default target of three per length the [example](field/example/) has 15 accepted runs across six lengths, three repeats and 9.8280141173 m/s². Of 19 camera exports, 16 series are distinct. [T01](field/REQUESTS.md) has only 19 rises for a request of 20 cycles. T02 uses ten cycles on the same trace and gives 12.318836811 s.
 
-Successful replay means the recorded results agree. All three synthetic studies missed their predefined targets.
+Successful replay means the recorded results agree. The newer question-ordering test met its four conditions. The three earlier studies missed their predefined improvement targets. The labels are synthetic. Related examples may share wording or situations.
 
 | Study | Recorded inputs and runs | Expected result |
 | --- | --- | --- |
+| [120 notes, ten pages](field/queue/) | `field/queue/{first,repeat,sealed,summary}.json` | In three slots per page, combined ranking found 21 unresolved notes, uncertainty rule 16 and input order 6. Nine missed. |
+| [Later cost check](field/queue/SPARSE.md) | `field/queue/sparse.json` | 161 local calls vs 240 on the same pages. The ten ordered shortlists and their cutoff ties agreed. |
 | [132 notes](field/PROTOCOL.md) | `field/data/{unseen,run-a,run-b}` | Third pass missed H102 and made 41 extra holds |
 | [201 notes](field/FINAL.md) | `field/data/{holdout,test-a,test-b}` | Reopening 12 suggestions removed 11 extra holds and introduced a fourth miss, U066 |
 | [72 counting examples](field/counting/PROTOCOL.md) | `field/counting/inputs.json`, `key.json` and `capture/` | Screened arithmetic matched 34/72 labels, including 21 correct definite answers |
@@ -53,11 +81,15 @@ N04,550,,29.80,计数待核对
 Use 1–500 rows and unique IDs ignoring case. Start with an ASCII letter and use up to 20 letters, digits, hyphens or underscores in total. Quote fields containing commas and double internal quotes. Notes may contain up to 240 UTF-16 units. Use positive decimals with a point, up to 20 characters and 15 significant digits, and whole cycles. Missing or invalid measurements block inclusion. The browser accepts up to 1.5 MB.
 
 1. Choose **CSV & files → Open CSV → Open this notebook**. This starts a manual review with no model calls or prefilled decisions. Save the previous review first.
-2. Set the target per length (1–10). Choose **Keep this run** or **Hold for review**, then **Seal choices & reveal**. Only kept rows enter the fit. The fit uses mean squared period per length, a free intercept and lengths in metres. Gravity stays blank unless at least three lengths yield a positive slope.
+2. Set the target per length (1–10). Choose **Keep this run** or **Hold for review**, then **Seal choices & reveal**. Only kept rows enter the fit. The fit uses mean squared period per length, a free intercept and lengths in metres. Gravity stays blank unless at least three lengths yield a [numerically resolved positive slope](field/EXPORT_CHECK.md).
 3. Download **Workbook** and **Decision log** before leaving. To resume, reopen the identical source in the same mode, then **CSV & files → Open decision log**. Check the untouched workbook against that revision with **Verify workbook**. Resaving in Excel can change its bytes.
-4. **Repeat sheet** provides blank runs. Append completed rows without the extra header to a copy of the original CSV. Treat it as a new source and review again.
+4. **Repeat sheet** prints the missing lengths or exports a blank CSV. Use **Enter repeats** on the original review to add readings at those lengths. Leave unmeasured rows blank. Choose Keep or Hold on each filled line. Download the new workbook and repeat receipt. Reopen the identical starting source, then choose **Open repeat receipt · JSON**. [Examples and local verification](field/RETURN.md)
 
-For camera data choose **Real traces → Open trace**. Use an original SimuFísica Pendulum Tracker TXT or semicolon CSV with both headers, increasing timestamps and four decimal places (2–50,000 samples, ≤3 MB). Check the crossing direction and count. Save **Evidence** and use **Check a receipt** with the same named trace. Camera timings stay separate from the notebook fit.
+**Ask first** prints a short list of questions. A manual CSV uses text rules alone. The fresh local Spark command below adds the model replies. The count, proposed questions and rankings never set the workbook decisions. To practice checking a written count against its source, see the [citation exercise](field/counting/CONFIRM.md).
+
+For camera data choose **Traces → Open trace**. Use an original SimuFísica Pendulum Tracker TXT or semicolon CSV with both headers, increasing timestamps and four decimal places (2–50,000 samples, ≤3 MB). Check the crossing direction and count. Save **Evidence** and use **Check a receipt** with the same named trace. These custom trace checks stay separate from the notebook fit.
+
+For the [public subset](field/camera/BRIDGE.md), open the timing sheet and choose 10 or 20 periods. You may open one derived CSV as its own manual notebook with one target per length. At 20 periods C04 lacks two intervals. Its count and time remain blank. All 23 timed windows exceed the 5° teaching assumption. The lengths in filenames are nominal. Never pool overlapping windows or interpret the example fits as calibrated gravity. The archive warning is keyed to the original CSV bytes. An edited CSV is a different source.
 
 ## Build the page and test the local delivery gate
 
@@ -66,11 +98,13 @@ Use a fresh checkout. Installation may need network access. The root lockfile pi
 ~~~sh
 npm ci --ignore-scripts --no-audit --no-fund
 npm ci --prefix field/tooling --ignore-scripts --no-audit --no-fund
-node --test tests.mjs second.test.mjs field/field.test.mjs
+node --test tests.mjs second.test.mjs field/field.test.mjs field/precision.test.mjs field/return.test.mjs field/counting/confirm.test.mjs field/queue/sparse.test.mjs field/lab.test.mjs
+node field/verify-return.mjs
 node field/tooling/build.mjs rebuilt.html
+node field/quick.mjs rebuilt.html
 ~~~
 
-With Playwright and a local Chromium executable, run `node field/tooling/smoke.cjs rebuilt.html .` as described in [SMOKE.md](field/tooling/SMOKE.md). These browser tests use the public build.
+With Playwright and a local Chromium executable, run `node field/tooling/smoke.cjs rebuilt.html .` as described in [SMOKE.md](field/tooling/SMOKE.md). Also run `node field/tooling/lab-smoke.cjs rebuilt.html .` for [seven more groups](field/tooling/LAB_TEST.md). Run both scripts without arguments to check the shipped `docs/index.html`, including the local player links. These offline browser tests use the public build.
 
 For gate checks or new inference, run `node local.mjs prepare` once. It fetches missing files from [SparkACEHarness 45b8d5f](https://github.com/XHToken/spark-ace-harness/tree/45b8d5fa06f744e035667becd115bef1b1b212e1) into `.harness` and checks all 17 SHA-256 entries in [upstream.json](upstream.json). To reuse an exact local tree set `SPARK_HARNESS` to its root first. Both trees must resolve fflate.
 
@@ -81,9 +115,20 @@ node field/finish.mjs rechecked field/example/Decisions.json
 
 Both commands run offline without a model. The first tests headers-only and altered workbooks, then writes the repaired workbook, log and `Delivery.json`. The second rebuilds from a verified log and writes `Verification.json`. For a manual CSV use `node field/finish.mjs manual-output Decisions.json my-trials.csv`. Place the corresponding downloaded log at the indicated path.
 
+## Rerun the worksheet handoff
+
+From a checkout with Node 24.11+ and Python 3.11+ with venv, the first command prepares the pinned executor files and environment. Use the second command for later offline checks. The default cache is `.harness`. Set `HANDOFF_PYTHON` to a Python executable or `SPARK_HARNESS` to another cache if necessary. This independent exercise requires no npm packages, Excel or model download.
+
+~~~sh
+node field/handoff/replay.mjs --prepare
+node field/handoff/replay.mjs
+~~~
+
+Expected sequence **MATCH → MISMATCH → MATCH**. Five inputs and no write targets per invocation. The official executor handles authorization and execution. The [project operation](field/handoff/readback.py) checks the actual choices and recomputes gaps. The host edits and restores only a temporary copy. Compare [the receipt](field/handoff/receipt.json) with the [browser exercise](https://aalwindfall.github.io/before-the-fit/#proof). In a separate check, [Excel on Windows](field/DESKTOP_EXCEL.md) recalculated both published workbooks.
+
 ## Optional local Spark inference
 
-Complete both npm installs and Harness preparation first. The recorded Windows x64 setup used Node 24.22.1, Vulkan0, runtime commit `f0a99aabf082d42a7eb5cb3a605e8909a60cb547` and the following official assets. Check existing copies before downloading.
+Complete both npm installs and Harness preparation first. The recorded Windows x64 setup used Node 24.22.1, Vulkan0, runtime commit `f0a99aabf082d42a7eb5cb3a605e8909a60cb547` and the following official assets. Check existing copies before downloading. Show the operator the chosen file and byte count and obtain consent before fetching the weights. The scripts do not download model weights.
 
 - [Spark-X2.6-1.7B Q4_K_M GGUF](https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/resolve/547ea7e236a6021ff027eab8e393f1bc38b6de81/Spark-X2.6-1.7B-Q4_K_M.gguf), 1,768,720,512 bytes
 - [Harness runtime-v1 Windows x64](https://github.com/XHToken/spark-ace-harness/releases/download/runtime-v1/sparkaceharness-runtime-win32-x64.zip), 23,010,674 bytes
@@ -110,13 +155,17 @@ node field/tooling/build.mjs ../private-copy.html ../my-run/capture my-trials.cs
 node field/finish.mjs ../private-output Decisions.json my-trials.csv ../my-run/capture
 ~~~
 
-The capture root holds `policy.json`, `alternative.json` and `outcome.json`. Its `base/` holds `lock.json`, `first.json`, `extra.json`, `focus.json` and `sealed.json`. The decision log links revisions to their source and parent. Digests check consistency without authenticating identity or time.
+The capture root holds `policy.json`, `alternative.json`, `outcome.json` and `clarify.json`. The last file adds one new question per note to the printable priority list. It cannot change the decision log. Its `base/` holds `lock.json`, `first.json`, `extra.json`, `focus.json` and `sealed.json`. The decision log links revisions to their source and parent. Digests check consistency without authenticating identity or time.
 
 ### Repeat the public captures
 
 These commands run the model again. Use separate destinations and keep both captures for comparison. Published replay reads the bundled evidence.
 
 ~~~sh
+node field/queue/run.mjs queue-new
+node field/queue/replay.mjs queue-new
+node field/queue/sparse.mjs run short-new.json
+node field/queue/sparse.mjs replay short-new.json
 node field/run.mjs unseen-a unseen field/data/unseen/inputs.json field/data/unseen/key.json
 node field/run.mjs unseen-b unseen field/data/unseen/inputs.json field/data/unseen/key.json
 node field/final-run.mjs holdout-a field/data/holdout/inputs.json field/data/holdout/key.json
@@ -125,6 +174,8 @@ node field/counting/run.mjs counts-new
 node field/counting/replay.mjs counts-new
 node field/run-briefs.mjs requests-new
 ~~~
+
+The [question runner](field/queue/run.mjs) captures two rounds of 240 local requests before scoring. Use its separate replay command to open the reference key. The later [cost experiment](field/queue/SPARSE.md) compares a new on-demand shortlist against the first published capture. The number of calls can vary. The timing measurement covers serial requests separately from startup.
 
 The counting command captures both runs. To check your own counting notes use `node field/counting/run.mjs counts-private my-trials.csv` and inspect `checks.json`. Private rows have no reference key.
 
