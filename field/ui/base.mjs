@@ -1,4 +1,5 @@
 import {gunzipSync,strFromU8} from 'fflate';
+import {archiveCycles} from '../camera/identity.mjs';
 import {start} from '../review.mjs';
 export const $=s=>document.querySelector(s);
 export const pack=JSON.parse(strFromU8(gunzipSync(Uint8Array.from(atob($('#pack').textContent),c=>c.charCodeAt(0)))));
@@ -7,11 +8,13 @@ export const {studies,camera}=pack;
 export let desk=pack.desk;
 export function selectDesk(data){
  desk=data;
- Object.assign(state,{draft:start(data),history:[],focus:data.demo?'F3':data.rows[0].id,revision:null,challenge:data.demo,view:'notes',lastAdvance:-1e5});
+ Object.assign(state,{draft:start(data,data.demo,archiveCycles(data)?1:3),history:[],focus:data.demo?'F3':data.rows[0].id,revision:null,challenge:data.demo,view:'notes',askId:null,askLimit:3,lastAdvance:-1e5});
 }
 const hash=location.hash.toLowerCase(),options=new URLSearchParams(location.search);
+export const lesson=pack.lesson||pack.desk;
 export const state={
- zh:options.get('lang')==='zh'||hash==='#zh',view:hash==='#count'?'count':hash==='#camera'?'camera':hash==='#study'||hash==='#u066'?'study':'notes',
+ windowCycles:20,windowId:'C04',pairChoice:'',askId:null,askLimit:3,budget:3,batch:'L05',questionId:null,rehearsal:null,
+ zh:options.get('lang')==='zh'||hash==='#zh',view:['#start','#proof','#queue','#ask','#bench'].includes(hash)?hash.slice(1):hash==='#count'?'count':hash==='#camera'?'camera':hash==='#study'||hash==='#u066'?'study':'notes',
  draft:start(desk),history:[],focus:desk.demo?'F3':desk.rows[0].id,revision:null,
  selectedLength:null,challenge:desk.demo,raw:false,busy:false,showModel:true,
  request:'T01',offset:0,cycles:20,dir:1,from:0,to:null,window:'default',event:0,
@@ -90,5 +93,5 @@ export const holdWord=x=>x?tr('Review','复核'):tr('Propose','候选');
 export const choiceWord=s=>({open:tr('Open','待定'),use:tr('Keep','采纳'),hold:tr('Hold','暂缓'),block:tr('Missing','缺数')})[s];
 export const whyWord=s=>({checked:tr('Reviewed','已核实'),unclear:tr('Unclear','依据不足'),interference:tr('Contact or motion','接触或移动'),timing:tr('Timing','计时'),count:tr('Count','计次'),other:tr('Other','其他'),example:tr('Staged choice','演示预填'),incomplete:tr('Incomplete','缺数据'),pending:tr('No decision','未决定')})[s];
 export const stateName=()=>'Spark-X2.6 · 1.7B';
-export const demoText=()=>desk.demo?tr('Synthetic notebook','模拟记录本'):desk.manual?tr('Local CSV · manual','本机 CSV · 人工'):tr('Local CSV · Spark','本机 CSV · 星火');
+export const demoText=()=>archiveCycles(desk)?tr('Camera · timing only','摄像轨迹 · 仅供计时'):desk.demo?tr('Synthetic notebook','模拟记录本'):desk.manual?tr('Local CSV · manual','本机 CSV · 人工'):tr('Local CSV · Spark','本机 CSV · 星火');
 export const renderHeader=(title,lead,control='')=>'<div class="heading"><div><h1>'+title+'</h1><p>'+lead+'</p></div>'+control+'</div>';

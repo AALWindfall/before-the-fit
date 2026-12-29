@@ -1,0 +1,52 @@
+/* Optional counting practice, confined to the case button and dialog. */
+.countTools .cfOpen{min-height:44px;color:var(--blue);border-color:#bfcbf3;background:#edf2ff}
+dialog:has(.cf){width:min(752px,95vw);max-height:95dvh}
+dialog:has(.cf) .dialogTop{padding:10px 21px}
+dialog:has(.cf) .dialogBody{padding:13px 21px}
+.cf{display:grid;gap:9px;min-width:0;font-size:14px}
+.cf .cfSource,.cf p,.cf h3{margin:0}
+.cf .cfSource{padding:12px 15px;border-left:3px solid #e37941;background:#faf7f0;border-radius:0 8px 8px 0}
+.cfSource [lang=zh]{font:600 19px/1.55 var(--serif)}
+.cfSource p{font-size:14px;line-height:1.4;margin-top:5px}
+.cf mark{color:inherit;border-radius:3px;background:#ffdfac;padding:0 2px}
+.cfSteps,.cfChoices{display:grid;gap:7px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cfSteps button,.cfChoices button,.cfValues button{min-height:44px;border:1px solid var(--line);border-radius:9px;padding:8px;color:#394668;font-size:14px}
+.cfSteps button{flex-direction:column;gap:2px;font-size:13px}
+.cfSteps b{font:600 17px/1.2 var(--mono)}
+.cfSteps button[aria-current=step]{background:var(--blue);border-color:var(--blue);color:#fff}
+.cfChoices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cfChoices button{text-align:left;justify-content:space-between;padding:8px 11px;gap:6px;font-weight:580}
+.cfChoices small{font:600 12px/1.35 var(--mono);color:#515f82;flex:none}
+.cfChoices span[lang=zh]{font-size:16px}
+.cfChoices em{display:block;font:500 13px/1.35 var(--sans);margin-top:2px}
+.cf button[aria-pressed=true]{color:#193d9a;background:#e8eeff;border-color:#5775cf;box-shadow:inset 0 0 0 1px #5775cf}
+.cfChoices button:not(:disabled):hover,.cfValues button:hover,.cfSteps button:not([aria-current]):hover{border-color:var(--blue);color:var(--blue)}
+.cfValues,.cfActions,.cfLine{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cfValues button{flex:1}
+.cfActions,.cfLine{justify-content:space-between}
+.cf button{min-height:44px;scroll-margin-block:80px}
+.cfActions{position:sticky;bottom:-1px;background:var(--paper);border-top:1px solid var(--line);padding:7px 0 4px}
+.cfLine{row-gap:4px}
+.cf .cfPrompt{font-size:17px;color:var(--ink)}
+.cf .cfHint{font-size:13px;line-height:1.5;color:var(--muted)}
+.cfResult{background:#eef2ff;color:#1d377e;padding:12px 14px;border-radius:10px}
+.cfResult strong{font:650 18px/1.5 var(--mono)}
+.cf .cfResult p{font-size:14px;margin-top:4px}
+.cfCompare{display:grid;gap:7px}
+.cfCompare button{min-height:48px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;text-align:left;padding:8px 12px;border:1px solid var(--line);border-radius:9px}
+.cfCompare button:hover{border-color:var(--blue)}
+.cfCompare small{grid-column:1/-1;font-size:14px;color:var(--muted);font-weight:520}
+@media(min-width:760px){
+ .cfChoices:has(button:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:550px){
+ dialog:has(.cf) .dialogTop,dialog:has(.cf) .dialogBody{padding:10px 13px}
+ .cf{gap:8px}
+ .cf .cfSource{padding:9px 11px}
+ .cfSource [lang=zh]{font-size:17px}
+ .cfChoices{grid-template-columns:minmax(0,1fr);gap:5px}
+ .cfChoices button{padding:6px 10px}
+ .cfSteps{gap:4px;grid-template-columns:.9fr 1.23fr .84fr 1fr}
+ .cfSteps button{padding:7px 3px;font-size:12px}
+ .cfValues button,.cfActions button{padding:7px 8px;font-size:13px}
+}

@@ -12,7 +12,7 @@ const interpretations={
  U185:'The first response dropped one closing quote. Our exact-substring check did not accept it.'
 };
 const armNames=()=>[
- ['keywords',tr('Keywords','关键词')],['first',tr('First pass','首轮')],['second',tr('Three questions + clauses','三问与分句')],...(s.group==='fresh'?[['third',tr('Context check','分句复读')],
+ ['keywords',tr('Keywords','关键词')],...(s.group==='fresh'?[['ruleAlone',tr('Context rules alone','仅上下文规则')]]:[['cueOnly',tr('Cue alone','仅提示规则')]]),['first',tr('First pass','首轮')],['second',tr('Three questions + clauses','三问与分句')],...(s.group==='fresh'?[['third',tr('Context check','分句复读')],
  ['alternate',tr('Alternate alone','只用另一问法')],['withoutModelAppeal',tr('Reopen by rules alone','仅凭规则复议')],['final',tr('With second opinion','加入复议')]]:[['final',tr('Context check','分句复读')]])
 ];
 export function studyPage(){
@@ -22,7 +22,7 @@ export function studyPage(){
  const r=current.find(x=>x.id===s.record),i=current.indexOf(r);
  const good=r.final===(r.label!=='clear');
  return renderHeader(tr('Where did Spark go wrong?','星火在哪些地方判断错了？'),tr('Explore every recorded answer. A second opinion never changes a sealed decision.','逐条查看原始回答。复议建议不会改动已封存的决定。'),
- `<div class="buttonrow">${button('to:count',tr('Count test','计数试验')+icon('arrow',14),'btn primary')}${button('p17','P17 · '+tr('Late start','慢半拍'),'btn light') }${button('delivery',icon('sheet')+tr('Delivery','交付核对'),'btn light')}</div>`)+`
+ `<div class="buttonrow">${button('to:queue',tr('Question test','追问评测')+icon('arrow',14),'btn primary')}${button('to:count',tr('Counting','计数试验'),'btn light')}${button('p17','P17 · '+tr('Late start','慢半拍'),'btn light') }</div>`)+`
  <div class="studyGrid">
   <section class="panel studyStats">
    <div class="seg switches">${button('group:fresh',tr('201 · Test B','201 条 · B 组'),'segItem'+(fresh?' active':''))}${button('group:blind',tr('132 · Test A','132 条 · A 组'),'segItem'+(!fresh?' active':''))}</div>
@@ -50,7 +50,7 @@ export function studyPage(){
   </section>
  </div>
  <div class="belowRow"><span>${tr('A missed review is an unsafe suggestion. An extra hold adds work.','漏放意味着有风险的记录进入候选，误拦意味着需要更多人工检查。')}</span>
- <div class="buttonrow">${button('studydata',icon('down',15)+tr('Scores','下载评分'),'link') }${href(repo+'/tree/main/field/data',tr('Raw captures','完整推理记录'))}</div></div>`;
+ <div class="buttonrow">${button('delivery',icon('sheet',15)+tr('Delivery','交付核对'),'link')}${button('studydata',icon('down',15)+tr('Scores','下载评分'),'link') }${href(repo+'/tree/main/field/data',tr('Raw captures','完整推理记录'))}</div></div>`;
 }
 export function counterResult(first,last,both) {
  if(!Number.isInteger(first)||![0,1].includes(first)||!Number.isInteger(last)||last<=first||last>999)return null;
