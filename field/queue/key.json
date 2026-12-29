@@ -1,0 +1,842 @@
+[
+  {
+    "id": "Q001",
+    "batch": "L01",
+    "label": "incident",
+    "reason": "秒表在测量中途暂停过。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q002",
+    "batch": "L01",
+    "label": "uncertain",
+    "reason": "手滑的批注无法对应到具体一轮。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q003",
+    "batch": "L01",
+    "label": "clear",
+    "reason": "抢按只发生在练习，正式计时与口令一致。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q004",
+    "batch": "L01",
+    "label": "clear",
+    "reason": "计时跟随起始口令，按完整往复计数并在同侧结束。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q005",
+    "batch": "L01",
+    "label": "clear",
+    "reason": "口头计数和逐趟点记一致。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q006",
+    "batch": "L01",
+    "label": "clear",
+    "reason": "只在同一方向过线时计数。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q007",
+    "batch": "L01",
+    "label": "incident",
+    "reason": "实际开表晚于约定的首次过线。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q008",
+    "batch": "L01",
+    "label": "uncertain",
+    "reason": "停止计时的过线方向是否符合约定未知。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q009",
+    "batch": "L01",
+    "label": "clear",
+    "reason": "按表人以白线为准且喊口令者确认两人同步。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q010",
+    "batch": "L01",
+    "label": "clear",
+    "reason": "扶架发生在起摆前，起摆后架子稳定。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q011",
+    "batch": "L01",
+    "label": "uncertain",
+    "reason": "两声口令中实际采用了哪一声尚不清楚。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q012",
+    "batch": "L01",
+    "label": "incident",
+    "reason": "重复报数后沿用错数直到结束。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q013",
+    "batch": "L02",
+    "label": "incident",
+    "reason": "摆动过程中支架底座翘动。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q014",
+    "batch": "L02",
+    "label": "incident",
+    "reason": "摆动过程中悬线从夹口滑出。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q015",
+    "batch": "L02",
+    "label": "clear",
+    "reason": "换线后结头位置保持固定。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q016",
+    "batch": "L02",
+    "label": "clear",
+    "reason": "侧面观察确认皮尺和球之间有间隔。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q017",
+    "batch": "L02",
+    "label": "incident",
+    "reason": "小球碰到纸板后偏离原路。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q018",
+    "batch": "L02",
+    "label": "clear",
+    "reason": "声音来自旁桌收拾砝码，本组摆动轨迹稳定。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q019",
+    "batch": "L02",
+    "label": "clear",
+    "reason": "铜球往返路径一致。",
+    "axis": "motion"
+  },
+  {
+    "id": "Q020",
+    "batch": "L02",
+    "label": "clear",
+    "reason": "已确认发生碰撞的是别组的球。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q021",
+    "batch": "L02",
+    "label": "incident",
+    "reason": "完成规定往复次数之前人为拦停摆球。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q022",
+    "batch": "L02",
+    "label": "uncertain",
+    "reason": "声响及纸边移动无法确认是否有球与纸接触。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q023",
+    "batch": "L02",
+    "label": "clear",
+    "reason": "移去书本后摆球全程与桌面保持间距。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q024",
+    "batch": "L02",
+    "label": "uncertain",
+    "reason": "松动的支点是否属于本桌无法确定。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q025",
+    "batch": "L03",
+    "label": "uncertain",
+    "reason": "所选起始帧是否对应首次过线无法辨明。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q026",
+    "batch": "L03",
+    "label": "clear",
+    "reason": "计时依据清晰的画面标记，声音延迟不影响取点。",
+    "axis": "recording"
+  },
+  {
+    "id": "Q027",
+    "batch": "L03",
+    "label": "uncertain",
+    "reason": "缺少一个往复的说法无法归属到具体实验桌。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q028",
+    "batch": "L03",
+    "label": "clear",
+    "reason": "起止画面经过复核且位置和运动方向一致。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q029",
+    "batch": "L03",
+    "label": "clear",
+    "reason": "回放排除了手与摆球接触的疑虑。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q030",
+    "batch": "L03",
+    "label": "incident",
+    "reason": "用于计时的片段缺少中间一段实验过程。",
+    "axis": "recording"
+  },
+  {
+    "id": "Q031",
+    "batch": "L03",
+    "label": "uncertain",
+    "reason": "现场人员对停表时机没有把握且录像无法核实。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q032",
+    "batch": "L03",
+    "label": "clear",
+    "reason": "固定参照物证实支架没有倾斜。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q033",
+    "batch": "L03",
+    "label": "incident",
+    "reason": "录像中的实际往复数少于上报数。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q034",
+    "batch": "L03",
+    "label": "uncertain",
+    "reason": "两段视频的号牌重复，当前配对仍待拍摄者核对。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q035",
+    "batch": "L03",
+    "label": "incident",
+    "reason": "尺在计时过程中拨动了摆线。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q036",
+    "batch": "L03",
+    "label": "clear",
+    "reason": "检查原始录像确认过线画面连续。",
+    "axis": "recording"
+  },
+  {
+    "id": "Q037",
+    "batch": "L04",
+    "label": "clear",
+    "reason": "重做标记属于上组且本轮已顺利完成。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q038",
+    "batch": "L04",
+    "label": "uncertain",
+    "reason": "观察者对释放时是否加力说法冲突。",
+    "axis": "release"
+  },
+  {
+    "id": "Q039",
+    "batch": "L04",
+    "label": "uncertain",
+    "reason": "重做标记所指的记录行不明确。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q040",
+    "batch": "L04",
+    "label": "uncertain",
+    "reason": "计数错误的转述没有明确所指组别。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q041",
+    "batch": "L04",
+    "label": "clear",
+    "reason": "释放时标记与规定刻度对齐。",
+    "axis": "release"
+  },
+  {
+    "id": "Q042",
+    "batch": "L04",
+    "label": "clear",
+    "reason": "本轮开始和结束均使用同一白板标线。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q043",
+    "batch": "L04",
+    "label": "clear",
+    "reason": "拿错的是下轮备选球，本轮球种符合记录。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q044",
+    "batch": "L04",
+    "label": "clear",
+    "reason": "换位置观察后确认摆球沿同一路径返回。",
+    "axis": "motion"
+  },
+  {
+    "id": "Q045",
+    "batch": "L04",
+    "label": "incident",
+    "reason": "悬线在最初两个往复中受到胶布牵制。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q046",
+    "batch": "L04",
+    "label": "uncertain",
+    "reason": "遮挡导致实际释放角度是否符合要求存疑。",
+    "axis": "release"
+  },
+  {
+    "id": "Q047",
+    "batch": "L04",
+    "label": "clear",
+    "reason": "测前紧固的螺帽在测后仍与标记对齐。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q048",
+    "batch": "L04",
+    "label": "incident",
+    "reason": "摆动中发生了挂住的情况。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q049",
+    "batch": "L05",
+    "label": "clear",
+    "reason": "两人全程默数的结果与接力报数一致。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q050",
+    "batch": "L05",
+    "label": "clear",
+    "reason": "顺数与倒数同时到达各自终点。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q051",
+    "batch": "L05",
+    "label": "incident",
+    "reason": "实际每半个往复就记了一次，与约定不符。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q052",
+    "batch": "L05",
+    "label": "uncertain",
+    "reason": "两人计数相差一且分歧尚未核实。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q053",
+    "batch": "L05",
+    "label": "clear",
+    "reason": "起始口误已立即更正，首个完整往复结束才计一。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q054",
+    "batch": "L05",
+    "label": "incident",
+    "reason": "实际停止计时的位置与约定端点相反。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q055",
+    "batch": "L05",
+    "label": "incident",
+    "reason": "低头期间的两个往复没有计入总数。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q056",
+    "batch": "L05",
+    "label": "uncertain",
+    "reason": "漏听与实际跳数两种可能尚未区分。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q057",
+    "batch": "L05",
+    "label": "clear",
+    "reason": "开始的口令是约定预告，实际按键时摆球已经到达目标位置。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q058",
+    "batch": "L05",
+    "label": "uncertain",
+    "reason": "交接手势表示已完成数还是剩余数有歧义。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q059",
+    "batch": "L05",
+    "label": "incident",
+    "reason": "听错口令导致少计一个往复就停表。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q060",
+    "batch": "L05",
+    "label": "clear",
+    "reason": "尺子挡住了一笔，移开后点记数量与口头计数一致。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q061",
+    "batch": "L06",
+    "label": "incident",
+    "reason": "正式测量的前两次过门记录被清零。",
+    "axis": "sensor"
+  },
+  {
+    "id": "Q062",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "仪器以两次过门计一个周期并按周期数登记。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q063",
+    "batch": "L06",
+    "label": "incident",
+    "reason": "一次实际过门触发了两次计数。",
+    "axis": "sensor"
+  },
+  {
+    "id": "Q064",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "调节后摆球居中通过且指示灯逐次响应。",
+    "axis": "sensor"
+  },
+  {
+    "id": "Q065",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "同步启动的两份读数核对到十分位一致。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q066",
+    "batch": "L06",
+    "label": "uncertain",
+    "reason": "两台设备距离近，无法分辨连续声响是否来自同一台。",
+    "axis": "sensor"
+  },
+  {
+    "id": "Q067",
+    "batch": "L06",
+    "label": "uncertain",
+    "reason": "切换档位时间不明，无法确定本轮使用的档位。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q068",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "收好的信号线位于摆球运动范围以外。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q069",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "演示数据已清除，正式采集期间只有摆球过门。",
+    "axis": "sensor"
+  },
+  {
+    "id": "Q070",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "已核定屏幕符号含义并查到本次存档。",
+    "axis": "recording"
+  },
+  {
+    "id": "Q071",
+    "batch": "L06",
+    "label": "uncertain",
+    "reason": "常亮的是电源指示灯还是挡光指示灯尚不明确。",
+    "axis": "sensor"
+  },
+  {
+    "id": "Q072",
+    "batch": "L06",
+    "label": "clear",
+    "reason": "遮光片通过时与叉口两侧保持间隙。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q073",
+    "batch": "L07",
+    "label": "uncertain",
+    "reason": "逆光下无法辨别横向移动的是摆线还是影子。",
+    "axis": "motion"
+  },
+  {
+    "id": "Q074",
+    "batch": "L07",
+    "label": "clear",
+    "reason": "实际停表依据本组约定信号，未受后排口令影响。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q075",
+    "batch": "L07",
+    "label": "incident",
+    "reason": "气流已使摆球偏离原摆动平面。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q076",
+    "batch": "L07",
+    "label": "clear",
+    "reason": "开窗属于前次，本次窗已关闭且摆动保持在同一平面。",
+    "axis": "motion"
+  },
+  {
+    "id": "Q077",
+    "batch": "L07",
+    "label": "incident",
+    "reason": "两人均已丢失计数且用猜测决定剩余次数。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q078",
+    "batch": "L07",
+    "label": "incident",
+    "reason": "外人碰到计时员导致提前停表。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q079",
+    "batch": "L07",
+    "label": "incident",
+    "reason": "虽有读数待核，抽书包造成的桌面和摆球抖动已经发生。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q080",
+    "batch": "L07",
+    "label": "clear",
+    "reason": "现场有气流但观察到摆球轨迹保持稳定。",
+    "axis": "motion"
+  },
+  {
+    "id": "Q081",
+    "batch": "L07",
+    "label": "uncertain",
+    "reason": "重测提醒未明确指向这名计时员负责的哪一桌。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q082",
+    "batch": "L07",
+    "label": "uncertain",
+    "reason": "两组同时报数且计时员无法确认采用了哪组口令。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q083",
+    "batch": "L07",
+    "label": "clear",
+    "reason": "相邻桌面分开，本桌没有随拍击晃动。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q084",
+    "batch": "L07",
+    "label": "uncertain",
+    "reason": "帘子遮挡导致无法确认是否接触摆球。",
+    "axis": "contact"
+  },
+  {
+    "id": "Q085",
+    "batch": "L08",
+    "label": "incident",
+    "reason": "一次重复记圈使实际计时少了一个往复。",
+    "axis": "counting"
+  },
+  {
+    "id": "Q086",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "分段操作与要求相符且最终取全程时间。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q087",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "两声用途已分清，计时员跟随真正的停止口令。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q088",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "从左端释放开始计时并在完成二十个往复时停止。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q089",
+    "batch": "L08",
+    "label": "incident",
+    "reason": "应当开始计时时实际把运行中的表按停。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q090",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "备用表异常只发生在试表阶段，换表后本次两表依要求停下且读数核对至十分位一致。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q091",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "提示音来源已查明且计时持续运行。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q092",
+    "batch": "L08",
+    "label": "uncertain",
+    "reason": "末位读数存在分歧，原显示已清除。",
+    "axis": "reading"
+  },
+  {
+    "id": "Q093",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "核对显示栏后确认所记单位和读数正确。",
+    "axis": "reading"
+  },
+  {
+    "id": "Q094",
+    "batch": "L08",
+    "label": "clear",
+    "reason": "通过复述确认小数末两位传递无误。",
+    "axis": "reading"
+  },
+  {
+    "id": "Q095",
+    "batch": "L08",
+    "label": "uncertain",
+    "reason": "所读显示行是否为全程时间仍需核实。",
+    "axis": "reading"
+  },
+  {
+    "id": "Q096",
+    "batch": "L08",
+    "label": "incident",
+    "reason": "已对照照片确认本次登记的小数点位置错误。",
+    "axis": "recording"
+  },
+  {
+    "id": "Q097",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "歪斜指的是号牌，摆线与标志点对齐。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q098",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "球上的识别点证实所用的是规定的轻球。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q099",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "撤去挡片后摆球自然释放且没有再次接触挡片。",
+    "axis": "release"
+  },
+  {
+    "id": "Q100",
+    "batch": "L09",
+    "label": "incident",
+    "reason": "侧面录像证实释放时手指给球额外推力。",
+    "axis": "release"
+  },
+  {
+    "id": "Q101",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "滚落的球未用于本次实验，实际摆球正常完成测量。",
+    "axis": "attribution"
+  },
+  {
+    "id": "Q102",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "测前已释放绳子扭转，测量中球的朝向保持稳定。",
+    "axis": "motion"
+  },
+  {
+    "id": "Q103",
+    "batch": "L09",
+    "label": "uncertain",
+    "reason": "释放者怀疑球被手粘住但缺少明确观察。",
+    "axis": "release"
+  },
+  {
+    "id": "Q104",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "搭档确认准备后释放和计时同时进行。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q105",
+    "batch": "L09",
+    "label": "incident",
+    "reason": "摆动时橡皮圈脱落导致球跳动。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q106",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "换球后已调整并核对球心高度。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q107",
+    "batch": "L09",
+    "label": "uncertain",
+    "reason": "外观相同的两种球中实际装上的是哪种尚未辨明。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q108",
+    "batch": "L09",
+    "label": "clear",
+    "reason": "初始偏角在计时前调回指定位置。",
+    "axis": "release"
+  },
+  {
+    "id": "Q109",
+    "batch": "L10",
+    "label": "clear",
+    "reason": "起止信号统一且停表与报数结束一致。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q110",
+    "batch": "L10",
+    "label": "clear",
+    "reason": "试摆时的缠绕已在正式测量前解除。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q111",
+    "batch": "L10",
+    "label": "incident",
+    "reason": "摆长测量的起点选错导致长度偏大。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q112",
+    "batch": "L10",
+    "label": "clear",
+    "reason": "要求暂停的声音出现在计时结束后。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q113",
+    "batch": "L10",
+    "label": "uncertain",
+    "reason": "两名观察者对释放时桌面是否稳定有分歧。",
+    "axis": "disturbance"
+  },
+  {
+    "id": "Q114",
+    "batch": "L10",
+    "label": "uncertain",
+    "reason": "无法确定夹子是否在测量过程中发生移动。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q115",
+    "batch": "L10",
+    "label": "incident",
+    "reason": "本轮登记误用了前一次的计时结果。",
+    "axis": "recording"
+  },
+  {
+    "id": "Q116",
+    "batch": "L10",
+    "label": "incident",
+    "reason": "摆线松弛导致摆球释放后出现额外弹跳。",
+    "axis": "release"
+  },
+  {
+    "id": "Q117",
+    "batch": "L10",
+    "label": "clear",
+    "reason": "测量前后的线结至球心距离一致。",
+    "axis": "apparatus"
+  },
+  {
+    "id": "Q118",
+    "batch": "L10",
+    "label": "clear",
+    "reason": "实际采用的是悬点到球心的距离。",
+    "axis": "setup"
+  },
+  {
+    "id": "Q119",
+    "batch": "L10",
+    "label": "incident",
+    "reason": "倒计时提前结束导致部分摆动时间漏记。",
+    "axis": "timing"
+  },
+  {
+    "id": "Q120",
+    "batch": "L10",
+    "label": "uncertain",
+    "reason": "草稿有涂改，球半径是否重复计入无法确认。",
+    "axis": "attribution"
+  }
+]

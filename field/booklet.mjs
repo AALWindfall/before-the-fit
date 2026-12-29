@@ -1,11 +1,11 @@
 import {zipSync,unzipSync,strFromU8,strToU8} from 'fflate';
+import {archiveCycles} from './camera/identity.mjs';
 import {partsOf,cell} from '../pack.mjs';
 import {letters} from '../plan.mjs';
-import {fit} from '../audit.mjs';
+import {fit,planFormulas} from './precision.mjs';
 import {verifyLedger,assertThat} from './review.mjs';
 
-// Preserve the original Plan + Trials writer and formula caches. The original
-// proposal remains available as evidence. Only affirmative choices in I count.
+// Keep the original proposal as evidence. Only affirmative choices in I count.
 export function viewForBook(data,revision) {
   const decisions=new Map(revision.draft.items.filter(x=>x.choice==='use'||x.choice==='hold').map(x=>[x.id,x.choice]));
   // The K formula uses COUNT. Keep invalid cycle counts as original text so
@@ -39,9 +39,24 @@ function addTable(parts,number,title,widths,rows){
 }
 export function makeParts(layout,data,history,measures){
   const snap=history.at(-1);
-  const parts=partsOf(layout,viewForBook(data,snap));
-  // Apply the desk palette to the template copy, leaving its style IDs,
-  // formulas and the original two-sheet workbook untouched.
+  const view=viewForBook(data,snap);
+  const parts=partsOf(layout,view);
+  // Patch only the fit cells in this copy. Reuse the writer's escaping, style
+  // and cached-value types. The original two-sheet writer stays untouched.
+  const planKey='xl/worksheets/sheet1.xml';
+  let planXml=strFromU8(parts[planKey]);
+  const end=11+Math.max(1,view.all.groups.length);
+  for(const [row,stats] of [[8,view.all],[9,view.proposed]]){
+    const formulas=planFormulas(row,end);
+    for(const [column,metric] of [['D','slope'],['E','intercept'],['F','g']]){
+      const ref=column+row;
+      const pattern=new RegExp('<c r="'+ref+'" s="(\\d+)" t="(?:n|str)"><f>[^<]*</f><v>[^<]*</v></c>');
+      assertThat(pattern.test(planXml),'Missing Plan formula '+ref);
+      planXml=planXml.replace(pattern,(_,style)=>cell({formula:formulas[metric],cache:stats[metric]??''},ref,style));
+    }
+  }
+  parts[planKey]=strToU8(planXml);
+  // Apply the desk palette to the template copy, leaving its style IDs intact.
   const palette={'FF066654':'FF2748B7','FFDDF1EB':'FFE3EBFF','FF182E46':'FF182342',
     'FF234F86':'FF2748B7','FF354D66':'FF3F4A6D','FFF1F5FA':'FFF2F5FF'};
   parts['xl/styles.xml']=strToU8(strFromU8(parts['xl/styles.xml']).replace(/rgb="([0-9A-F]{8})"/g,
@@ -58,16 +73,20 @@ export function makeParts(layout,data,history,measures){
   const demo=snap.result.examples;
   const manual=snap.draft.items.filter(x=>['hold','use'].includes(x.choice)&&x.reason!=='example').length;
   label(1,'A3','V'+snap.revision+' | '+(demo?demo+' demo choices + ':'')+manual+' manual. Only Use in Trials I counts. Open rows stay out.');
+  if(archiveCycles(data)){
+    label(1,'A3','V'+snap.revision+' | Timing study only. Nominal lengths. Archive amplitudes exceed 5°. See Trials E.');
+    label(1,'A'+(16+snap.result.lengths.length),'Illustrative g only. Angles exceed 5°. Nominal lengths from file names. de Souza (2025), Zenodo 15569631, CC BY 4.0.');
+  }
   label(1,'C5','Excluded');
   label(1,'E5','Decisions');
   label(1,'A'+(12+Math.max(1,snap.result.lengths.length)+1),'Edits affect the working fit. Review log and Revisions are snapshots. Re-export to seal changes.');
   label(2,'E2','Source   CSV SHA-256     /     '+data.csv.slice(0,12));
-  label(2,'E3',data.manual?'Manual review only. No model called. I = Use to include.':'I = Use to include. See Review log for manual vs demo choices.');
+  label(2,'E3',data.returned?'Repeats from V'+data.returned.revision+' / '+data.returned.seal.slice(0,12)+' · '+(data.returned.mode==='practice'?'simulated':'entered by hand')+'. No new Spark calls.':data.manual?'Manual review only. No model called. I = Use to include.':'I = Use to include. See Review log for manual vs demo choices.');
   const log=[['Version','ID','Choice','Basis','Initial Spark','First quote','Alternate quote','Suggestion','Request SHA-256','Decision SHA-256']];
   for(const r of history)r.draft.items.forEach((x,i)=>{
     const row=data.rows[i];
     log.push([r.revision,x.id,x.choice,x.reason,row.state,row.quote,row.altQuote||null,
-      data.manual?null:row.candidate?'check to use':'hold',row.response?.request??null,r.seal]);
+      (data.manual||row.state==='manual')?null:row.candidate?'check to use':'hold',row.response?.request??null,r.seal]);
   });
   addTable(parts,3,'Review log',[12,17,15,20,18,46,46,21,41,41],log);
   const notes=[

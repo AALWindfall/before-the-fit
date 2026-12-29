@@ -19,7 +19,7 @@
     "published": [
       {
         "path": "Before-the-Fit.xlsx",
-        "size": 20621
+        "size": 20787
       }
     ],
     "continue": false,
@@ -33,7 +33,7 @@
     "published": [
       {
         "path": "Before-the-Fit.xlsx",
-        "size": 20621
+        "size": 20787
       }
     ],
     "continue": false,
@@ -48,7 +48,7 @@
     "published": [
       {
         "path": "Before-the-Fit.xlsx",
-        "size": 20621
+        "size": 20787
       }
     ],
     "continue": false,
@@ -63,6 +63,6 @@
     "version": 1,
     "seal": "81f9cf89ab80b75c9d8322b7e2604915d58af6b2ea604aced385822db3314194"
   },
-  "book": "9e1d14e8b6295a563e60e0383358976f4d6af8fd835446c49e0bf40cf10bc7dd",
+  "book": "8a1df3d34200d8cf2a50003777706cc609d3488e17d01b6cf786fb9aa5bf3c93",
   "receipt": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32"
 }

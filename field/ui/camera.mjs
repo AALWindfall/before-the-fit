@@ -58,7 +58,7 @@ export function cameraPage(){
  else if(!r.valid) verdict=tr('Need '+(Number(s.cycles)+1)+' crossings. Only '+(r.available+1)+' are available from this start.','需要 '+(Number(s.cycles)+1)+' 次同向过零，从当前起点只能找到 '+(r.available+1)+' 次。');
  else if(!r.eligible)verdict=tr('Check for missed crossings or a recording gap before trusting this window.','请先排查漏过零或录像缺口。');
  else verdict=tr('Crossings '+(s.offset+1)+'–'+(s.offset+r.n+1)+' span '+r.n+' whole cycles.','第 '+(s.offset+1)+' 至 '+(s.offset+r.n+1)+' 个同向过零点之间有 '+r.n+' 个完整周期。');
- return renderHeader(title,subtitle,`<div class="buttonrow">${button('compare',icon('layers')+tr('19 exports','19 份导出'),'btn light')}${button('import-trace',icon('up')+tr('Open trace','本机轨迹'),'btn light')}</div>`)+`
+ return renderHeader(title,subtitle,`<div class="buttonrow">${button('to:bench',icon('sheet',16)+tr('Timing sheet','实测计时表'),'btn primary')}${button('compare',icon('layers')+tr('19 exports','19 份导出'),'btn light')}${button('import-trace',icon('up')+tr('Open trace','本机轨迹'),'btn light')}</div>`)+`
  <section class="darkPanel">
  <div class="scopeTop"><div><div class="microlabel">${s.custom?tr('LOCAL FILE','本机数据'):'SIMUFÍSICA  /  ZENODO 15569631'}</div><h2>${caption()}</h2></div>
   <div class="seg dark">${presets().map(([k,v])=>button('preset:'+k,v,'segItem'+(active===k?' active':''))).join('')}</div>
@@ -129,7 +129,7 @@ export function cameraModal(a) {
   <p>${tr('The plot and the exports are from the same study. Distance measures agreement between methods, not physical accuracy. Three traces at 37.3 and 63.3 cm have no matching marker.','图与导出文件来自同一研究，差值只代表不同计算方法间的一致程度。37.3 和 63.3 cm 的三条序列没有对应图点。')}</p>
   ${href(repo+'/blob/main/field/camera/FIGURE4.md',tr('Calibration and sources','图表标定及出处'))}`,true);
  }else if(a==='limits'){
-  modal(tr('Measurement limits','测量局限'),`<p>${tr('The default 37.3 cm window has 19 rising crossings and just 18 full intervals. Do not concatenate repeated exports. In the 31.2 cm tail after 300 s all 1,451 angles are negative. The signal exists but this method cannot give its period.','默认 37.3 cm 样例有 19 个向上过零点，只能支持 18 个整周期。不能拼接相同的导出。31.2 cm 样例从 300 秒起的 1,451 个角度全部为负，有时序也无法按过零法给出周期。')}</p>
+  modal(tr('Measurement limits','测量局限'),`<p>${tr('The default 37.3 cm window has 19 rising crossings (18 periods) or 20 falling crossings (19 periods). Neither reaches the 21 needed for 20 full periods. Do not concatenate repeated exports. In the 31.2 cm tail after 300 s all 1,451 angles are negative. The signal exists but this method cannot give its period.','默认 37.3 cm 样例有 19 个向上过零点（18 周期），换成向下有 20 个（19 周期），都不够计 20 个整周期需要的 21 个同向过零点。不能拼接相同的导出。31.2 cm 样例从 300 秒起的 1,451 个角度全部为负，有时序也无法按过零法给出周期。')}</p>
   <p>${tr('At 45.8 cm the first 60 s give 1.367660 s by rising crossings and 1.367672 s by falling crossings. The authors’ spectral result is 1.3630 s. The included independent spectral analysis uses a different window from these first 60 seconds.','45.8 cm 最初 60 秒，向上过零法给出 1.367660 秒，向下法 1.367672 秒。论文频谱结果为 1.3630 秒。附带频谱核查还单列了不同取样时间窗。')}</p>
   <p>${tr('Intervals more than 25% from the local median or timestamp gaps larger than a quarter of it warrant inspection. These engineering checks cannot rule out sampling error or bias. We do not mix the camera readings into the small-angle notebook fit.','若区间偏离本段中位数超过 25%，或采样间隔大于该中位数的四分之一，就暂缓。此检查无法排除采样误差或偏差。摄像数据与小角度教学拟合分开。')}</p>${href(repo+'/blob/main/field/camera/SOURCES.md','Data, methods & credit')}`);
  }else return false;

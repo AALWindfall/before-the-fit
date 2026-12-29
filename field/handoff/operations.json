@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "script": "readback.py",
+  "operations": {
+    "check_handoff": {
+      "description": "Read the five public Before the Fit inputs. Compare workbook choices with the recorded decision and rebuild the repeat plan from the actual choice column.",
+      "function": "check_handoff",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "trials": {"type": "string", "const": "trials.csv"},
+          "first": {"type": "string", "const": "first.json"},
+          "second": {"type": "string", "const": "alternative.json"},
+          "decisions": {"type": "string", "const": "Decisions.json"},
+          "workbook": {"type": "string", "const": "Before-the-Fit.xlsx"}
+        },
+        "required": ["trials", "first", "second", "decisions", "workbook"],
+        "additionalProperties": false
+      },
+      "args": [
+        {"parameter": "trials", "read": "path"},
+        {"parameter": "first", "read": "path"},
+        {"parameter": "second", "read": "path"},
+        {"parameter": "decisions", "read": "path"},
+        {"parameter": "workbook", "read": "path"}
+      ],
+      "reads": ["trials", "first", "second", "decisions", "workbook"],
+      "writes": [],
+      "mutates": [],
+      "dependencies": [],
+      "tool": "op_before_the_fit_check_handoff"
+    }
+  }
+}

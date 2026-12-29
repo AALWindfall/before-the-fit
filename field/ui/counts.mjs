@@ -1,5 +1,6 @@
 import {state as s,pack,tr,esc,number,button,icon,iconbutton,modal,close,eyebrow,option,renderHeader,code,fact,href,repo,$,count,chip,saveJSON} from './base.mjs';
 import {compute,keys} from '../counting/count.mjs';
+import {confirmAction} from './confirm.mjs';
 const {records,summary}=pack.counting;
 const example=()=>records.find(x=>x.id===s.countId);
 const label=k=>({match:tr('Agrees','相符'),mismatch:tr('Conflict','不符'),ask:tr('Unresolved','待澄清')})[k];
@@ -52,7 +53,7 @@ export function countPage(){
     ${textEntry('stop',tr('Stop','末号'),v.stop)}${textEntry('written',tr('Written','实填数'),v.written)}
    </div>
    <div id="liveCount" aria-live="polite">${express(v)}</div>
-   <div class="wrapLine countTools">${button('count-reset',icon('reset',14)+tr('Model fields','还原模型输入'),'link')}${button('count-key',tr('Check reference','对照参考')+icon('next',14),'link')}</div>
+   <div class="wrapLine countTools">${button('count-reset',icon('reset',14)+tr('Model fields','还原模型输入'),'link')}${button('cf-open',icon('edit',15)+tr('Check the note','核实原话'),'btn light cfOpen')}${button('count-key',tr('Check reference','对照参考')+icon('next',14),'link')}</div>
    <p class="countHint">${summaries[row.id]?tr(...summaries[row.id]):esc(row.key.why)}</p>
   </section>
   <section class="panel studyStats">
@@ -82,6 +83,7 @@ function pick(id){
 }
 export function countAction(a,id){
  const row=example();
+ if(a.startsWith('cf-'))return confirmAction(a,id,row,translations[row.id]);
  if(a==='count-pick')return pick(id);
  if(a==='count-prev'||a==='count-next')return pick(records[records.indexOf(row)+(a==='count-next'?1:-1)]?.id);
  if(a==='count-reset')return pick(s.countId);

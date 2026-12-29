@@ -1,0 +1,13 @@
+﻿id,length_mm,cycles,seconds,note
+C01,235,20,19.625907555,Derived timing | dados-quarto-esfera-23.5cm.txt | rising #1 L21-22 to #21 L604-605 | peak 9.8459 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C02,288,20,21.660331688,Derived timing | dados-quarto-esfera-28.8cm.txt | rising #1 L28-29 to #21 L673-674 | peak 11.1965 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C03,342,20,23.549953129,Derived timing | dados-quarto-esfera-34.2cm.txt | rising #1 L33-34 to #21 L727-728 | peak 10.1057 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C04,373,,,Timing withheld | dados-quarto-esfera-37.3cm.txt | requested 20 cycles | 19 rises = 18 intervals | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C05,402,20,25.513814428,Derived timing | dados-quarto-esfera-40.2cm.txt | rising #1 L26-27 to #21 L779-780 | peak 8.4223 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C06,466,20,27.468477993,Derived timing | dados-quarto-esfera-46.6cm.txt | rising #1 L9-10 to #21 L817-818 | peak 12.8933 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C07,517,20,28.904775722,Derived timing | dados-quarto-esfera-51.7cm.txt | rising #1 L10-11 to #21 L865-866 | peak 13.5670 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C08,573,20,30.507333539,Derived timing | dados-quarto-esfera-57.3cm.txt | rising #1 L36-37 to #21 L938-939 | peak 14.5703 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C09,615,20,31.633463377,Derived timing | dados-quarto-esfera-61.5cm.txt | rising #1 L34-35 to #21 L973-974 | peak 17.3785 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C10,633,20,32.019808501,Derived timing | dados-quarto-esfera-63.3_v1cm.txt | rising #1 L27-28 to #21 L985-986 | peak 16.4768 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C11,633,20,31.958524216,Derived timing | dados-quarto-esfera-63.3_v2cm.txt | rising #1 L19-20 to #21 L955-956 | peak 16.9855 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
+C12,690,20,33.488286632,Derived timing | dados-quarto-esfera-69cm.txt | rising #1 L7-8 to #21 L1000-1001 | peak 15.0826 deg >5 | nominal mm | M. P. Moreno de Souza (2025) CC BY 4.0 doi:10.5281/zenodo.15569631
