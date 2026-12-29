@@ -84,8 +84,8 @@ function guide(){
  <h3>02 · ${tr('Follow real timestamps','回到实测时戳')}</h3>
  <div class="buttonrow">${button('to:bench',tr('Timing sheet','实测计时表')+icon('arrow',14),'link')}</div>
  <p>${tr('Try 20 and 10 periods on the same 37.3 cm series. Inspect both raw lines around a crossing. Compare the actual clock with an assumed 30 Hz and the original published figure.','在同一条 37.3 cm 曲线上分别查 20 和 10 周期，核对过零点两侧的原始行。可对比实际时戳、假定的 30 Hz 和论文图示。')}</p>
- <h3>03 · ${tr('Challenge the model','找出模型盲点')}</h3>
- <p>${tr('Read U066 and try the counter. The model’s copied phrase skipped the very first call. The two blind tests are separate AI-generated sets.','打开 U066 试算报数。模型摘录的短句漏掉了起点。两批盲测均由隔离的 AI 上下文编写。')}</p></div>
+ <h3>03 · ${tr('Count complete cycles','核对完整周期')}</h3>
+ <p>${tr('On U066, the recorder called “one” at the start. How many cycles had passed at “twenty”? Check the original note and try the counter.','在 U066 里，记录员起表时就报了“一”。报到“二十”时，完成了几个周期？核对原话，再用计数器试算。')}</p></div>
  <div class="modalActions">${button('to:count',tr('Counting test','计数试验'),'btn light')}${button('to:study',tr('Model tests','模型评测'),'btn light') }${button('to:notes',tr('Review notes','复核记录')+icon('arrow'),'btn primary')}</div>`);
 }
 function sources(){

@@ -21,19 +21,19 @@ export function studyPage(){
  if(!current.some(x=>x.id===s.record))s.record=current[0].id;
  const r=current.find(x=>x.id===s.record),i=current.indexOf(r);
  const good=r.final===(r.label!=='clear');
- return renderHeader(tr('Where did Spark go wrong?','星火在哪些地方判断错了？'),tr('Explore every recorded answer. A second opinion never changes a sealed decision.','逐条查看原始回答。复议建议不会改动已封存的决定。'),
+ return renderHeader(tr('Which notes need a second look?','哪些记录值得再看一眼？'),tr('Explore every recorded answer. A second opinion never changes a sealed decision.','逐条查看原始回答。复议建议不会改动已封存的决定。'),
  `<div class="buttonrow">${button('to:queue',tr('Question test','追问评测')+icon('arrow',14),'btn primary')}${button('to:count',tr('Counting','计数试验'),'btn light')}${button('p17','P17 · '+tr('Late start','慢半拍'),'btn light') }</div>`)+`
  <div class="studyGrid">
   <section class="panel studyStats">
    <div class="seg switches">${button('group:fresh',tr('201 · Test B','201 条 · B 组'),'segItem'+(fresh?' active':''))}${button('group:blind',tr('132 · Test A','132 条 · A 组'),'segItem'+(!fresh?' active':''))}</div>
-   <h2>${fresh?tr('One change went too far.','有一条不该改。'):tr('More questions, more holds.','多问三次，多拦六条。')}</h2>
-   <p>${fresh?tr('Of 12 reopened rows, 11 were usable. U066 would have slipped through. We kept the original holds and show both opinions.','12 条复议中，11 条确实可用，U066 却会被漏放。保留原暂缓决定，同时列出两种意见。'):tr('The new lens fixed an old example but failed to recover H102 here. The three questions held six more clear notes.','新方法解决了旧例，却没找出这里的 H102。三次追问又多拦了 6 条正常记录。')}</p>
+   <h2>${fresh?tr('Check the starting count.','从哪一声开始计时？'):tr('Check the stopwatch.','核对起表时间。')}</h2>
+   <p>${fresh?tr('Look at U066 among the 12 second opinions. If the first call came at the start, how many full cycles elapsed by “twenty”?','在 12 条复议里选 U066。如果起表时就报了“一”，报到“二十”时完成了几个整周期？'):tr('Read H102 alongside its source quote. What does the video say about the moment the stopwatch started?','看 H102 的原话和引文。对照录像，秒表晚按了多久？')}</p>
    <div class="studyMetrics"><span>${study.need} ${tr('need review','应复核')}</span><span>${study.n-study.need} ${tr('clear','可用')}</span></div>
    <div class="tableClip"><table class="metricsTable"><thead><tr><th>${tr('Proposal policy','候选策略')}</th><th>${tr('Miss','漏放')}</th><th>${tr('Extra','误拦')}</th><th>${tr('Held','暂缓')}</th></tr></thead><tbody>
    ${armNames().map(([k,label])=>`<tr class="${k==='final'?'focusrow':''}"><td>${label}</td><td>${m[k].missed}</td><td>${m[k].extra}</td><td>${m[k].held}</td></tr>`).join('')}
    </tbody></table></div>
-   <div class="wrapLine">${chip(tr('Target missed','目标未达成'),'orange')}${button('studyinfo',tr('Protocol & limits','方案和限制')+icon('arrow',14),'link')}</div>
-   <p class="micro">${tr('Two runs × ','两次运行，每次 ')+study.repeat.requests+tr(' requests. Matching visible answers on this device. Same-system AI examples, no human labels.',' 次请求。本机两次可见回答一致。同一系统的独立 AI 上下文出题，无人工标注。')}</p>
+   <div class="wrapLine">${chip(tr('AI reference labels','AI 参考标签'))}${button('studyinfo',tr('Protocol & results','方案与结果')+icon('arrow',14),'link')}</div>
+   <p class="micro">${tr('Two runs × ','两次运行，每次 ')+study.repeat.requests+tr(' requests. Both runs returned the same visible replies on this machine.',' 次请求。本机两轮的可见回答逐条一致。')}</p>
   </section>
   <section class="paper casePanel">
    <div class="cardHeader">${eyebrow(tr('Review a case','案例复核'))}<select id="studyList" aria-label="${tr('Filter examples','筛选记录')}">${lists().map(([v,label])=>option(v,label,s.list===v)).join('')}</select></div>
@@ -46,10 +46,10 @@ export function studyPage(){
    <div class="buttonrow">
    ${button('studyraw',tr('Original JSON','原始 JSON')+icon('next',14),'link')}
    ${['U066','U040'].includes(r.id)?button('counter',tr('Test the count','试算周期数')+icon('arrow',16),'btn primary'):''}</div>
-   ${fresh?`<div class="missLine"><span>${tr('If applied · 4 misses','若采纳 · 四条漏放')}</span>${studies.fresh.filter(x=>!x.final&&x.label!=='clear').map(x=>button('miss:'+x.id,x.id,'stepTag'+(x.id===r.id?' active':''))).join('')}</div>`:''}
+   ${fresh?`<div class="missLine"><span>${tr('Recheck these four','复核这四条')}</span>${studies.fresh.filter(x=>!x.final&&x.label!=='clear').map(x=>button('miss:'+x.id,x.id,'stepTag'+(x.id===r.id?' active':''))).join('')}</div>`:''}
   </section>
  </div>
- <div class="belowRow"><span>${tr('A missed review is an unsafe suggestion. An extra hold adds work.','漏放意味着有风险的记录进入候选，误拦意味着需要更多人工检查。')}</span>
+ <div class="belowRow"><span>${tr('Compare each suggestion with the original note before you decide.','先将建议与原始备注逐条对照，再做决定。')}</span>
  <div class="buttonrow">${button('delivery',icon('sheet',15)+tr('Delivery','交付核对'),'link')}${button('studydata',icon('down',15)+tr('Scores','下载评分'),'link') }${href(repo+'/tree/main/field/data',tr('Raw captures','完整推理记录'))}</div></div>`;
 }
 export function counterResult(first,last,both) {
@@ -92,7 +92,7 @@ export function studyAction(a,id){
    return drawCounter();
  }else if(a==='p17'){
    const v=studies.example;
-   return modal(tr('P17 · What hid the late start?','P17 · 慢半拍为何漏放？'),`<div class="caseQuote"><b lang="zh">${v.note}</b><p>${tr('“The count was right. The hand on the start button was half a beat late.”','这句先肯定计次，随后指出启动滞后。')}</p></div>
+   return modal(tr('P17 · When did timing start?','P17 · 何时按下了秒表？'),`<div class="caseQuote"><b lang="zh">${v.note}</b><p>${tr('“The count was right. The hand on the start button was half a beat late.”','这句先肯定计次，随后指出启动滞后。')}</p></div>
    <h3>${tr('Original answer','原始回答')}</h3>${code(v.raw)}<h3>${tr('Ask only about the flagged clause','单独核对风险分句')}</h3>${code(v.sub.raw)}
    <p>${tr('The timing rule alone also catches P17. On the old 48, misses fell from 5 to 1 to 0, with two extra holds throughout. The new lens made no gain on Test A.','计时规则单独也能拦下 P17。旧 48 条的漏放依次为 5、1、0，误拦均为 2。A 组新题上没有新增收益。')}</p>
    <div class="tableClip"><table><thead><tr><th>ID</th><th>${tr('Diagnostic variant','对照措辞')}</th><th>${tr('Initial','首轮')}</th><th>${tr('Clock','计时追问')}</th></tr></thead><tbody>

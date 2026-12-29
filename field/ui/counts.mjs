@@ -16,9 +16,9 @@ const translations={
 const summaries={
  C068:['The first call was one. Count both ways, so (16 − 1) ÷ 2 = 7.5.','起点报 1，双向都数，(16 − 1) ÷ 2 = 7.5。'],
  C069:['The first call was one. Count one way, so (16 − 1) ÷ 1 = 15.','起点报 1，只数一个方向，(16 − 1) ÷ 1 = 15。'],
- C006:['Spark read all four values correctly. It still called the entry inconsistent.','星火读对了四个数字，却把判断写成了不符。'],
- C029:['The model used the draft. Change Written from 16 to 32 to check the submitted value.','模型拿了草稿数。把实填数从 16 改成 32，核对真正交上去的值。'],
- C026:['The last label is ambiguous. Try both possible values and correct the starting label.','起号也读错了。末号存疑，改用两种说法分别核对。'],
+ C006:['Keep all four values. Compare the suggested verdict with the number of complete intervals.','保留四个原始数值，把星火的判断和实际间隔数对照一下。'],
+ C029:['Change Written from the draft 16 to the submitted 32. Check which phrase supports each number.','把实填数从草稿的 16 改为交上去的 32，核对两个数字各自对应的原话。'],
+ C026:['The last label is ambiguous. Try both possible values and correct the starting label.','先核对起号。末号存疑，改用两种说法分别核对。'],
  C030:['Try one count per cycle, then two. Both stories cannot describe the same count.','试着把每周期报数从一次改成两次，两种说法给出了不同的结果。']
 };
 const values=()=>s.countDraft||example().fields;
@@ -36,7 +36,7 @@ export function countPage(){
  const row=example(),v=values();
  const i=records.indexOf(row);
  const live=`<div class="buttonrow">${button('to:study',icon('prev',15)+tr('Model tests','模型评测'),'btn light')}${button('count-raw',tr('See replies','查看原话')+icon('next',15),'btn light')}</div>`;
- const cases=[['C006',tr('Right inputs','算错')],['C029',tr('Wrong inputs','读错')],['C026',tr('Missing stop','末号存疑')],['C030',tr('Two accounts','方向冲突')]];
+ const cases=[['C006',tr('Recount','重算')],['C029',tr('Draft','草稿')],['C026',tr('Missing stop','末号存疑')],['C030',tr('Two accounts','方向冲突')]];
  const methodNames=[['rules',tr('Simple rules','简单规则')],['direct',tr('Direct question','直接提问')],['model',tr('Four fields + verdict','四项与判断')],['arithmetic',tr('Recompute fields','按四项重算')],['screened',tr('Recompute + checks','重算并核据')]];
  return renderHeader(tr('Did the numbers add up?','数字读对了，判断就对吗？'),tr('Run the arithmetic on the same reply. Try changing a single field.','对同一份星火回答重新计算。试着修改一项输入。'),live)+`
  <div class="spread countStudy">
@@ -58,13 +58,13 @@ export function countPage(){
   </section>
   <section class="panel studyStats">
     <div class="wrapLine">${cases.map(([id,t])=>button('count-pick:'+id,id+' · '+t,'stepTag'+(row.id===id?' active':''))).join('')}</div>
-    <h2>${tr('Two different ways to fail.','读错与算错，要分开看。')}</h2>
-    <p>${tr('C006 has the right inputs and the wrong verdict. In C029 the math works, but Spark copied a draft value. Even the extra checks miss it.','C006 数字都对，模型却算错了。C029 算术成立，却误用了草稿值，附加检查也没发现。')}</p>
+    <h2>${tr('Check the source and the sum.','先核对原话，再算周期。')}</h2>
+    <p>${tr('Recalculate C006 from the four fields. On C029, compare the draft with the submitted number and select the words that support your choice.','用四个字段重算 C006。再打开 C029，对照草稿与实填数字，选出支持你判断的原话。')}</p>
     <div class="tableClip"><table class="metricsTable"><thead><tr><th>${tr('Method','方法')}</th><th>${tr('Right','正确')}</th><th>${tr('Wrong match','误报相符')}</th><th>${tr('Asked','交回')}</th></tr></thead><tbody>
     ${methodNames.map(([key,name])=>{const m=summary.methods[key];return `<tr class="${key==='screened'?'focusrow':''}"><td>${name}</td><td>${m.correct}</td><td>${m.badMatch.length}</td><td>${m.ask}</td></tr>`}).join('')}
     </tbody></table></div>
-    <p class="micro">${tr('The last three rows share one reply per note. “Right” includes 16 possible abstentions. With checks, 21 of 56 answerable cases were resolved correctly. Target ≥36.','后面三行使用同一次回答。“正确”包括 16 条原本就应交回的题。额外检查后在 56 条可判题中正确答出 21 条，目标是至少 36 条。')}</p>
-    <div class="wrapLine">${chip(tr('Target missed','目标未达成'),'orange')}${button('count-details',tr('Protocol & results','方案与结果')+icon('next',14),'link')}</div>
+    <p class="micro">${tr('The last three rows use the same reply for each note. The 72 reference labels include 16 cases that need clarification.','后面三行对每条备注使用同一次回答。72 条参考标签中，有 16 条需要进一步澄清。')}</p>
+    <div class="wrapLine">${chip(tr('24 sets of three','24 组三联题'))}${button('count-details',tr('Protocol & results','方案与结果')+icon('next',14),'link')}</div>
     <p class="micro">${button('count-pair',tr('When two replies are identical','两份一模一样的回答')+icon('next',14),'link')}</p>
     <p class="micro">${tr('AI-authored notes and keys. Edits above are for inspection only. They never change the scores or a workbook.','备注和标签均由 AI 编写。手动修改仅供核对，不改变评分或工作簿。')}</p>
   </section>
@@ -91,7 +91,7 @@ export function countAction(a,id){
    return modal(row.id+' · '+tr('Reference','参考标签'),`<div class="caseQuote"><b lang="zh">${esc(row.note)}</b><p>${esc(row.key.why)}</p></div>
     <div class="facts">${fact(tr('Spark judgment','星火判断'),label(row.labels.model))}${fact(tr('Screened','检查后'),label(row.labels.screened))}${fact(tr('Reference','参考'),label(row.key.label))}</div>
     ${code({model:row.fields,reference:Object.fromEntries(keys.map(k=>[k,row.key[k]])),signals:row.issues})}
-    <p>${tr('A missing fact can keep the answer open. The reference is synthetic and can be challenged.','缺少信息时可以保留疑问。人工构造的参考答案也可能有误。')}</p>`);
+    <p>${tr('A missing fact can keep the answer open. The reference is synthetic and can be challenged.','信息不足时可暂不判断。参考标签由 AI 生成，可回到原文核对。')}</p>`);
  }
  if(a==='count-raw')return modal(row.id+' · '+tr('Recorded local replies','本机推理回放'),`<p lang="zh">${esc(row.note)}</p><h3>${tr('Four fields and conclusion','四项与判断')}</h3>${code(row.slot.raw)}
   <h3>${tr('Direct request','直接询问')}</h3>${code(row.direct.raw)}<p>${tr('Exact quote','逐字摘录')} ${row.directCopy?'✓':'×'}</p><details><summary>${tr('Requests & checks','请求和检查')}</summary>${code(row)}</details>`);
@@ -110,6 +110,7 @@ export function countAction(a,id){
  if(a==='count-details')return modal(tr('When to ask for help','哪些情况还要人工核对'),`
   <p>${tr('A separate AI context wrote 24 related triples. Each run made 144 requests. Both runs matched on every request digest, visible response and finish reason. This comparison cannot measure a classroom error rate.','由同一系统的另一独立 AI 上下文编写 24 组三联题。每次运行 144 个请求，两次的请求摘要、可见回答和结束原因逐条一致。无法推算课堂错误率。')}</p>
   <p>${tr('28 matches, 28 conflicts, 16 unresolved. A wrong match includes any match on a conflict or unresolved note. The raw direct verdict is scored even when its excerpt fails to match.','28 相符、28 冲突、16 待澄清。把冲突或待澄清误判为相符均计入误报。直接提问的原始判断也计分，即使引用不符。')}</p>
+  <p>${tr('For the 56 definite cases, the target was 36 correct after checks. The recorded result was 21.','56 条可判题的预设目标为检查后正确 36 条，实测 21 条。')}</p>
   <p>${tr('Only 26 of the 56 resolvable cases have all four fields right. Arithmetic gets ten more labels right with at least one wrong field. For the screened version we require distinct numeric mentions and cues for the start and direction. These are weak checks on the source, not proof.','56 条可判记录中，四项全对只有 26 条。另有 10 条虽然字段不全对，算术判断仍碰巧正确。检查会找两个不同位置的数字及起点、方向线索，这些只能作为弱证据。')}</p>
   <p>${tr('Relative to Spark’s own verdict, screening improved 21 cases and reversed 7 correct ones. Thirteen changed without getting the right answer. Unsupported matches fell from 10 to 3. All three still require attention.','相对模型自己的判断，检查后纠正了 21 条，改错了 7 条。另有 13 条虽然变化，仍然错误。误报相符从 10 降到 3，以下三条尤其值得核对。')}</p>
   <div class="wrapLine">${summary.methods.screened.badMatch.map(x=>button('count-pick:'+x,x,'stepTag')).join('')}</div>

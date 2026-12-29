@@ -90,7 +90,7 @@ export function askPage(){
   </section>
  </div>
  <div class="belowRow"><span>${icon('info',16)} ${full?tr('Two recorded Spark calls + cues. Points set order only.','两次星火实机回答加疑问规则。分数只用于排序。'):isModel?tr('Earlier capture · first reading and cues only.','旧版记录仅使用首轮与疑问规则。'):tr('This CSV uses Chinese rules only. No Spark call or upload.','这份 CSV 仅使用中文规则，不调用星火，不上传。')}</span>
- <div class="buttonrow">${isModel?button('ask-source',tr('Run details','运行记录'),'link'):''}${button('to:queue',tr('Evidence & misses','评测与漏项')+icon('arrow',14),'link')}</div></div>`;
+ <div class="buttonrow">${isModel?button('ask-source',tr('Run details','运行记录'),'link'):''}${button('to:queue',tr('Compare rankings','对照排序')+icon('arrow',14),'link')}</div></div>`;
 }
 
 const target=r=>r.reference.label==='uncertain';
@@ -117,7 +117,7 @@ function rowStrip(list,active,first){
  }).join('')}</div></div>`;
 }
 function pickedStatus(yes,needs){
- return needs?(yes?tr('Found','命中'):tr('Missed','漏掉')):(yes?tr('Slot spent','占用名额'):tr('Outside','排在后面'));
+ return needs?(yes?tr('Found','命中'):tr('Outside list','未入选')):(yes?tr('Slot spent','占用名额'):tr('Outside','排在后面'));
 }
 export function queuePage(){
  const b=s.budget,{q,batch,stack,words,s:a,w,order}=testState();
@@ -136,12 +136,12 @@ export function queuePage(){
    <div class="scoreHead"><span><strong>${found}</strong> / 30</span><div>${b===3?tr('Fixed test','事先约定'):tr('Explore','调整名额')} · ${b*10} ${tr('slots','个名额')}<br>${tr('At most ','最多命中 ')}${cap}</div></div>
    <div class="scoreBoard">${Object.entries(labels()).map(([key,title])=>bar(key,title,b)).join('')}</div>
    <p class="matchLine">${tr('Against doubt cues by page','与专门疑问规则逐页对照')} · <b>${count((x,y)=>x>y)} ${tr(count((x,y)=>x>y)===1?'win':'wins','胜')} / ${count((x,y)=>x===y)} ${tr(count((x,y)=>x===y)===1?'tie':'ties','平')} / ${count((x,y)=>x<y)} ${tr(count((x,y)=>x<y)===1?'loss':'losses','负')}</b></p>
-   <p class="micro">${tr('Combined finds '+found+', doubt cues find '+rule+'. Of '+b*10+' slots, '+(b*10-found)+' go to notes already settled. Counts use original order for ties.','组合命中 '+found+' 条，专门规则命中 '+rule+' 条。共 '+b*10+' 个名额，其中 '+(b*10-found)+' 个给了情况已经明确的记录。同分按原始行序。')}</p>
+   <p class="micro">${tr('The combined list finds '+found+' of 30 unresolved notes. Cues alone find '+rule+'. Ties follow the original order.','共 30 条待问记录。组合排序找到 '+found+' 条，只用专项规则找到 '+rule+' 条。同分按原始行序。')}</p>
    <div class="buttonrow">${button('queue-method',tr('Method & costs','方法与成本')+icon('next',14),'link')}${href(planLink,tr('Plan before run','运行前公布的计划'))}</div>
    ${b!==3?button('budget:3',icon('reset',13)+tr('Reset to 3','恢复每页 3 条'),'link resetBudget'):''}
   </section>
   <section class="instrument queueInspect">
-   <div class="cardHeader"><label>${tr('Page','清单')} <select id="batch">${stats.perBatch.map(x=>option(x.batch,x.batch,x.batch===s.batch)).join('')}</select></label><div class="buttonrow">${button('show-loss',tr('Loss at 3','3 条 · 失败例'),'link')}${button('show-win',tr('Win at 3','3 条 · 成功例'),'link')}</div></div>
+   <div class="cardHeader"><label>${tr('Page','清单')} <select id="batch">${stats.perBatch.map(x=>option(x.batch,x.batch,x.batch===s.batch)).join('')}</select></label><div class="buttonrow">${button('show-loss',tr('L03 · Preview','L03 · 预览'),'link')}${button('show-win',tr('L05 · Gesture','L05 · 手势'),'link')}</div></div>
    <div class="pageOutcome">${tr('Found ','命中 ')}<b>${a} vs ${w}</b> · ${batch.need} ${tr('needed a question','条需要追问')}</div>
    ${rowStrip(stack,q.id,true)}${rowStrip(words,q.id,false)}
    <div class="questionCard">
@@ -151,10 +151,10 @@ export function queuePage(){
     <div class="buttonrow">${button('q-data',tr('Read both replies','两次回答与依据')+icon('next',14),'link')}
     ${q.id==='Q036'||q.id==='Q031'?button('question:'+(q.id==='Q036'?'Q031':'Q036'),tr('Compare ','对照 ')+(q.id==='Q036'?'Q031':'Q036'),'link'):''}</div>
    </div>
-   <div class="queueMiss"><span>${tr('Missed','漏掉')} · ${missed.length}</span>${missed.map(t=>button('question:'+t.id,t.id,'stepTag'+(q.id===t.id?' active':''))).join('')}</div>
+   <div class="queueMiss"><span>${tr('Still to ask','其余待问')} · ${missed.length}</span>${missed.map(t=>button('question:'+t.id,t.id,'stepTag'+(q.id===t.id?' active':''))).join('')}</div>
   </section>
  </div>
- <div class="belowRow"><span>${tr('Synthetic Chinese notes, AI reference labels. This tests ranking only.','模拟中文记录，AI 参考标签。这里只评估追问顺序。')}</span><div class="buttonrow">${button('question:Q002',tr('Rejected quote','引文未通过'),'link')}${button('queue-download',icon('down',14)+tr('Results','结果'),'link')}${href(repo+'/tree/main/field/queue',tr('Run files','原始材料'))}</div></div>`;
+ <div class="belowRow"><span>${tr('Synthetic Chinese notes, AI reference labels. This tests ranking only.','模拟中文记录，AI 参考标签。这里只评估追问顺序。')}</span><div class="buttonrow">${button('question:Q002',tr('Check a quote','核对引文'),'link')}${button('queue-download',icon('down',14)+tr('Results','结果'),'link')}${href(repo+'/tree/main/field/queue',tr('Run files','原始材料'))}</div></div>`;
 }
 function method(){
  const time=stats.latency[0],r=stats.repeat;
