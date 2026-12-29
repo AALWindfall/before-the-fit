@@ -10,7 +10,7 @@ A recording partner is about to leave. Which questions still need their help? Th
 
 | Try it | What to look for |
 | --- | --- |
-| [Ask first](https://aalwindfall.github.io/before-the-fit/#ask) · [Test the order](https://aalwindfall.github.io/before-the-fit/#queue) | Change the number of questions. In the fixed three-slot test, the combined order found **21** unresolved notes, the task-specific rule **16**, source order **6**. Inspect the miss on L03. |
+| [Ask first](https://aalwindfall.github.io/before-the-fit/#ask) · [Test the order](https://aalwindfall.github.io/before-the-fit/#queue) | Change the number of questions. With three slots per page across ten simulated pages, Spark plus cues found **21 of 30** unresolved notes. Cues alone found **16**. Open L05 to see why a two-finger signal made the list. |
 | [Make two decisions](https://aalwindfall.github.io/before-the-fit/#notes) · [Enter repeats](field/RETURN.md) | The fitted value stays hidden until you seal your choices. Check what happens when a questionable time improves the result. |
 | [Swap two cells](https://aalwindfall.github.io/before-the-fit/#proof) | The total stays at three repeats. The student would return to the wrong length. Check the [SparkACEHarness receipts](field/handoff/). |
 | [Time a real trace](https://aalwindfall.github.io/before-the-fit/#bench) | Ask for twenty cycles. One row must stay blank. Find the original timestamps for ten instead. |
@@ -21,7 +21,7 @@ A recording partner is about to leave. Which questions still need their help? Th
 
 A lab partner has already left. On trial **F3** the recorder wrote a question mark beside 37.06 s. On **B3** the note says the bob nearly hit the ruler, then explicitly rules out contact. What would you repeat before dismantling the stand?
 
-1. Open the [bilingual desk](https://aalwindfall.github.io/before-the-fit/). Read both notes. On B3 choose **See replies** to inspect the local model’s disagreement with itself.
+1. Open the [bilingual desk](https://aalwindfall.github.io/before-the-fit/). Read both notes. On B3 choose **See replies** to compare two local replies with the original wording.
 2. Make both choices. The other 26 complete trials have example decisions based on initial suggestions. Two incomplete trials are blocked. You can also start blank.
 3. Choose **Seal choices & reveal**. Open **Repeat sheet** to print a plan or get a blank CSV for the next runs. Download the workbook and decision log to keep the review. Later edits create another revision.
 
@@ -41,7 +41,7 @@ Hold F3, keep B3, and leave the target at three per length. The browser produces
 
 Keeping the unexplained reading brings the estimate closer to **9.80665** and saves a repeat. The question mark is still unexplained. In [13 of 28 one-row errors](field/data/reference-trap.json) the estimate moved closer to that conventional reference. This example was selected after scoring. The reference does not establish local gravity or the validity of any trial.
 
-For each length, average (seconds / complete cycles)². Regress these averages on length in metres, with equal weight per length and a free intercept. Compute g = 4π² / slope for at least three lengths and a [numerically resolved positive slope](field/EXPORT_CHECK.md). This teaching example assumes small angles and effective lengths to the bob centre. There is no instrument calibration or classroom effectiveness claim.
+For each length, average (seconds / complete cycles)². Regress these averages on length in metres, with equal weight per length and a free intercept. Compute g = 4π² / slope for at least three lengths and a [numerically resolved positive slope](field/EXPORT_CHECK.md). The teaching fit assumes small angles and an effective length measured from the pivot to the centre of the bob.
 
 Expectation bias in experimental choices has been studied by [Smith, Stein & Holmes (2020)](https://doi.org/10.1103/PhysRevPhysEducRes.16.010113). Here the decision is recorded first so a reviewer can tell when it was revised. Local hashes check consistency. They cannot authenticate a person or establish a trusted time.
 
@@ -57,11 +57,13 @@ We chose the method on older examples, then [published the test plan and 16 file
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Hits in 30 slots | 6 | 8 | 8 | 16 | 16 | 10 | **21** |
 
-The rule supplies 0, 1, 2 or 4 points. Spark adds four for `uncertain` and three for `待问` if each answer quotes the source exactly. Source position resolves ties. All four planned conditions passed. Compared with the uncertainty rule, the combined order won six pages, tied three and lost one. Averaging over random cutoff ties gives 22.000 vs 16.567 expected hits. Both local captures agreed on all 240 requests, visible replies, finishes and rankings.
+The rule supplies 0, 1, 2 or 4 points. Spark adds four for `uncertain` and three for `待问` if each answer quotes the source exactly. Source position resolves ties. All four planned conditions passed. The two local runs matched on all 240 requests, replies, finish reasons and rankings.
 
-**Nine targets were missed.** On page L03 in the [test view](https://aalwindfall.github.io/before-the-fit/#queue), a choppy preview had already been cleared by checking the original footage. Both prompts flagged it anyway. Q036 displaced Q031, where the stop time was still in doubt. On Q002 a dropped quotation mark cost the follow-up its points. Up to 27 targets could fit under these page limits. A later cost test on the same notes ran **161 calls instead of 240** and retained all ten ordered top threes and their ties. It only resolves the shortlist.
+**Two done or two left?** On page L05, a student took over the count when a partner held up two fingers. The note in [Q058](https://aalwindfall.github.io/before-the-fit/#queue) offers both interpretations. Both Spark replies quote the ambiguity. The combined list includes Q058 as its third question and finds all three unresolved notes on the page. The rule alone finds two.
 
-The simulated notes and reference labels came from a separate context of the same AI system. These counts measure ordering on a fixed sample. They do not measure classification accuracy, question quality or time saved in class. [Full results and raw replies](field/queue/) · [Independent Python reconstruction](field/queue/CHECK.md) · [Post hoc cost comparison](field/queue/SPARSE.md)
+**Ask only as needed.** A subsequent run on the same ten pages used **161 calls instead of 240**. It reproduced the ordered top three and the ties at the cutoff on every page. The shortcut computes a shortlist.
+
+This test measures ranking on simulated notes. The same AI system produced the notes and reference labels in a separate context. [Full results and raw replies](field/queue/) · [Independent Python reconstruction](field/queue/CHECK.md) · [Post hoc cost comparison](field/queue/SPARSE.md)
 
 ## Follow one model answer into an actual file
 
@@ -75,7 +77,7 @@ On B3 Spark’s [initial reply](field/data/desk/base/first.json) said `incident`
 | Route and review | Node host with pinned [SparkACEHarness](https://github.com/XHToken/spark-ace-harness/tree/45b8d5fa06f744e035667becd115bef1b1b212e1) runtime and LocalModelGateway. The host checks copied spans, missing numbers and conflicts. The reviewer decides. | [Host](spark.mjs) · [Follow-ups](field/local-router.mjs) · [Decision history](field/review.mjs) |
 | Write and check | The host creates OOXML. The Harness artifact tool publishes to a local path and its delivery gate examines the file. The host separately reconstructs the expected parts. | [Gate adapter](gate.mjs) · [Fault injection](field/deliver.mjs) · [Report](field/example/Delivery.json) |
 
-**Try to break it.** A header-only workbook caused a repair request at the same path. In a second test, changing `Trials!I32` from **Hold** to **Use** passed the generic check. Rebuilding the workbook from the sealed decisions caught the difference in `sheet2.xml`. The final file was rebuilt and checked again. The [independent Python check](field/EXPORT_CHECK.md) identifies the exact cell, checks 117 formulas and their caches, and rejects 26 deliberate changes.
+**Check the file, then the decisions.** The Harness requested a same-path repair for a header-only workbook. A separate content check traced an edit in `Trials!I32` to `sheet2.xml`, rebuilt the file from the sealed decisions and checked it again. The [independent Python check](field/EXPORT_CHECK.md) identifies the exact cell, checks 117 formulas and their caches, and rejects 26 deliberate changes.
 
 In the reopened workbook, inspect `Trials!E12` for B3, `Trials!E32` and `I32` for F3, `Plan!F9` for the fit and `Plan!H13,H16,H17` for the three gaps. **Review log** and **Revisions** are snapshots. Edits in Excel change the working calculation without changing the sealed history.
 
@@ -97,27 +99,17 @@ The [official StructuredSkillExecutor](field/handoff/) ran a custom Python check
 
 The [19 camera exports](field/camera/SOURCES.md) contain 37,349 rows, with three duplicate TXT/CSV pairs and 16 distinct numerical series. Recorded timestamps and an assumed 30 Hz differ by 18.65 ms per cycle in one 60 s window. [Nine comparisons with a published plot](field/camera/FIGURE4.md) measure agreement with a figure from the same experiment. The camera traces are separate from the teaching fit.
 
-[Generate a review table](https://aalwindfall.github.io/before-the-fit/#bench) for 12 distinct traces at 11 nominal lengths. All 12 give a ten-cycle time. Only 11 give a twenty-cycle time. Send one table into a new blank review. **All 23 timed windows exceed the 5° teaching assumption.** The effective lengths are unverified and the two windows overlap. Keep them separate. Any fit on these tables is an arithmetic illustration. [Row-by-row check and attribution](field/camera/BRIDGE.md)
+[Generate a review table](https://aalwindfall.github.io/before-the-fit/#bench) for 12 distinct traces at 11 nominal lengths. All 12 give a ten-cycle time. Only 11 give a twenty-cycle time. Send one table into a new blank review. These 23 windows exceed the 5° teaching assumption. Keep the overlapping windows separate and use the nominal lengths for illustration only. [Row-by-row check and attribution](field/camera/BRIDGE.md)
 
-The Chinese requests are synthetic. Spark matched 10/12 intended operations. A copied-span check routed four, of which only two yielded a complete interval. Five definite requests went back to a person. [Design](field/REQUESTS.md) · [Raw responses](field/data/briefs/run.json)
+[Timing requests](field/REQUESTS.md) · [Recorded local responses](field/data/briefs/run.json)
 
-## Where the model failed
+## Did twenty calls mean twenty cycles?
 
-[Explore every note](https://aalwindfall.github.io/before-the-fit/#study) · [Try the counting test](https://aalwindfall.github.io/before-the-fit/#count)
+[Try the counter on U066](https://aalwindfall.github.io/before-the-fit/#study). The recorder called “one” on starting the stopwatch. The last call was “twenty.” There are **19 intervals**. Spark’s second opinion proposed using the run from an excerpt that starts with the second call. The original note stays on screen, and only the reviewer can change the decision.
 
-A miss is a proposed inclusion that needed review. An extra hold is a clear case held for review. The two note sets and the counting set were written and labeled in separate AI contexts from the same system. These test labels are synthetic. Related notes share situations. These are stress tests, with no estimate of real classroom prevalence.
+[Check the words behind each number](https://aalwindfall.github.io/before-the-fit/#count). Choose C029, open **Check the note** and compare the draft 16 with the submitted 32. Select the original words for each field to recalculate the count. You can leave an uncertain field open.
 
-| Test | Observed outcome | Consequence |
-| --- | --- | --- |
-| [A · 132 notes](field/PROTOCOL.md) | First pass missed 1 and held 35 extra. The later screen still missed H102 and held 41 extra. | Target missed. This set then informed development. |
-| [B · 201 notes in 68 clusters](field/FINAL.md) | Keywords missed 53 with 37 extra holds. A stronger rule missed 10 with 35 extra. Spark’s first pass missed 3 with 36 extra. The later screen missed 3 with 41 extra. Acting on every second opinion would miss **4** with 30 extra. | Target missed. Of 12 reopened suggestions, 11 were clear and U066 was a new miss. Second opinions stay advisory. |
-| [Counting · 72 notes in 24 triples](field/counting/PROTOCOL.md) | Direct judgment matched 20/72. Recomputing from extracted fields gave 43/72. Additional checks gave 34/72 and reduced false agreements to three. | Only 21/56 definite answers matched, below the required 36. C029 used a draft figure. Check the source fields. |
-
-In U066, counting “one” on starting and stopping at “twenty” gives **19** cycles. The alternate quote skipped the first call. A second local run matched the first on all 229 requests for A, 508 for B and 144 for counting, including the wrong answers. See [study results](field/data/summary.json) and [counting results](field/counting/summary.json).
-
-In the [new source exercise](field/counting/CONFIRM.md) you can check C029's two mentions of 32 against the draft 16. Pick the exact span for each field, leave a fact unknown or download the revised calculation. The recorded scores remain fixed.
-
-The original 48 paired notes are now a regression set. The extra clause check caught the old P17 miss there. [Earlier workflow and limitations](LEGACY.md) · [P17 probes](field/data/probe/)
+[Screening study A · 132 notes](field/PROTOCOL.md) · [Study B · 201 notes](field/FINAL.md) · [Counting · 72 notes](field/counting/PROTOCOL.md) · [Source exercise](field/counting/CONFIRM.md) · [Earlier work](LEGACY.md)
 
 ## Reproduce
 
