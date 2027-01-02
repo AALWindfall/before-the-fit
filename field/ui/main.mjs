@@ -1,5 +1,6 @@
 import {state as s,pack,tr,esc,button,icon,modal,close,alertText,href,repo,$,code,eyebrow,chip,desk} from './base.mjs';
-import {notePage,noteAction} from './notes.mjs';
+import {relayPage,relayAction,prepareRelay} from './relay.mjs';
+import {notePage,noteAction,filesDialog} from './notes.mjs';
 import {cameraPage,cameraAction,traceChange,selectRequest} from './camera.mjs';
 import {studyPage,studyAction,studyChange} from './study.mjs';
 import {countPage,countAction,countChange} from './counts.mjs';
@@ -10,11 +11,11 @@ import {assign} from '../review.mjs';
 const hosted='https://aalwindfall.github.io/before-the-fit/';
 const bundled=pack.desk.demo&&location.protocol==='file:'&&/\/index\.html$/i.test(location.pathname);
 const player=(file,online=false)=>(bundled&&!online?'./':hosted)+file+'.html'+(s.zh?'?lang=zh':'');
-const watch=()=>href(player('watch'),icon('play',14)+tr('Watch 2:31','演示 2:31'),'textlink watch');
+const watch=()=>s.view==='relay'?href(player('handoff'),icon('play',14)+tr('Handoff 1:00','交接 1:00'),'textlink watch'):href(player('watch'),icon('play',14)+tr('Watch 2:31','演示 2:31'),'textlink watch');
 const logo=`<svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#284bc5"/>
 <g stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"><path d="M9 8h22M20 8l8 18M20 8l-7 17" /><path d="M9 28q10 8 22 0" stroke-dasharray="1.5 3"/><circle cx="13" cy="25" r="3.2"/></g><circle cx="28" cy="26" r="4.5" fill="#ffa26b"/></svg>`;
 function heading(){
- const current=s.view==='bench'?'camera':['count','queue'].includes(s.view)?'study':['start','proof'].includes(s.view)?'notes':s.view;
+ const current=s.view==='bench'?'camera':['count','queue'].includes(s.view)?'study':['start','proof','relay'].includes(s.view)?'notes':s.view;
  const tabs=[['notes','book',tr('Notebook','记录本')],['ask','list',tr('Ask first','追问清单')],['camera','scope',tr('Traces','实测曲线')],['study','bars',tr('Tests','模型评测')]];
  return `<header><div class="headerInner">
  ${button('to:notes',logo+'<span>Before the Fit</span>','brand')}
@@ -42,7 +43,7 @@ function writeRoute(){
 }
 function followRoute(){
  const key=location.hash.slice(1).toLowerCase();
- const next=['start','notes','camera','bench','ask','proof','count','queue','study'].includes(key)?key:key==='u066'?'study':'notes';
+ const next=['start','notes','camera','bench','ask','proof','relay','count','queue','study'].includes(key)?key:key==='u066'?'study':'notes';
  if(s.view===next)return;
  close();shown=s.view=next;render(true);
 }
@@ -51,8 +52,8 @@ addEventListener('hashchange',followRoute);
 function render(top=false){
  writeRoute();
  document.documentElement.lang=s.zh?'zh-Hans':'en';
- document.title='Before the Fit · '+({start:tr('Try two notes','先试一题'),notes:tr('Pendulum notebook','单摆记录本'),bench:tr('Timing sheet','实测计时表'),ask:tr('Ask first','追问清单'),proof:tr('Workbook check','交接核对'),queue:tr('Three questions','追问评测'),study:tr('Model tests','模型评测'),count:tr('Counting','计数核实'),camera:tr('Real traces','实测轨迹')})[s.view];
- const body=s.view==='bench'?windowPage():s.view==='start'?startPage():s.view==='proof'?proofPage():s.view==='queue'?queuePage():s.view==='ask'?askPage():s.view==='count'?countPage():s.view==='camera'?cameraPage():s.view==='study'?studyPage():notePage();
+ document.title='Before the Fit · '+({relay:tr('Verify a reply','核对回单'),start:tr('Try two notes','先试一题'),notes:tr('Pendulum notebook','单摆记录本'),bench:tr('Timing sheet','实测计时表'),ask:tr('Ask first','追问清单'),proof:tr('Workbook check','交接核对'),queue:tr('Three questions','追问评测'),study:tr('Model tests','模型评测'),count:tr('Counting','计数核实'),camera:tr('Real traces','实测轨迹')})[s.view];
+ const body=s.view==='relay'?relayPage():s.view==='bench'?windowPage():s.view==='start'?startPage():s.view==='proof'?proofPage():s.view==='queue'?queuePage():s.view==='ask'?askPage():s.view==='count'?countPage():s.view==='camera'?cameraPage():s.view==='study'?studyPage():notePage();
  $('#app').innerHTML=heading()+`<main id="main" class="${s.view}">${body}</main>`+footer();
  if(s.view==='camera'){
     const area=$('.graphInset'),mark=$('.graphInset [data-act="event:'+s.event+'"] circle');
@@ -69,6 +70,7 @@ function render(top=false){
   }
  }
  if(top)window.scrollTo(0,0);
+ if(s.view==='relay')prepareRelay().catch(fail);
  if(s.view==='proof'&&!s.proofError&&!s.rehearsal)runProof('original').catch(fail);
 }
 s.render=render;
@@ -76,7 +78,7 @@ function guide(){
  modal(tr('Three checks before packing up','拆架前的三项核对'),`<div class="guideBody"><div class="buttonrow">${href(player('minute'),icon('play',14)+tr('Silent tour · 60 s','静音速览 · 60 秒'))}${watch()}</div>
  ${bundled?`<p class="micro">${tr('Only downloaded this HTML file?','如果只下载了这个网页，可看')} ${href(player('minute',true),tr('Online tour','在线速览'))} · ${href(player('watch',true),tr('Online walkthrough','在线讲解'))}</p>`:''}
  ${!desk.demo?`<p class="notice">${tr('The tour below describes the public example. Your CSV starts with no decisions. The trace and model tabs always show the public studies.','下列说明介绍公开示例。你的 CSV 初始无决定。实测与模型评测页始终指向公开资料。')}</p>`:''}
- <div class="buttonrow">${button('to:start',tr('Try two notes','试读两条'),'btn primary')}${button('to:queue',tr('Question test','追问评测'),'btn light')}${button('to:proof',tr('Check a handoff','交接演练'),'btn light')}</div>
+ <div class="buttonrow">${button('to:start',tr('Try two notes','试读两条'),'btn primary')}${button('to:queue',tr('Question test','追问评测'),'btn light')}${button('to:proof',tr('Check a handoff','交接演练'),'btn light')}${button('to:relay',tr('Read a reply','补测回单'),'btn light')}</div>
  <h3>01 · ${tr('Make the decision first','先取舍，后拟合')}</h3>
  <p>${tr('Review the original Chinese notes F3 and B3. The other 26 complete rows use simulated decisions based on Spark’s initial suggestions. Two incomplete rows are blocked. Use All trials to inspect them, or start blank.','先核对 F3、B3 的原文。其余 26 条完整记录按首轮建议预填演示决定，两条缺测记录锁定。可在全部记录里检查，或从空白表开始。')}</p>
  <p>${tr('Seal your choices to show the fit. Later changes form a new revision. Save the decision log to keep your work. Your browser retains nothing when you leave.','封存决定后才显示拟合值，后续修订写入新版本。关闭前请下载复核记录，本页不会自动保存。')}</p>
@@ -100,7 +102,7 @@ function sources(){
  <p>${tr('Individual entry by AALWindfall. OpenAI Codex created the implementation, example notes, experiments, checks and walkthrough. Spark generated the recorded local judgments. Private-page inputs remain local.','AALWindfall 个人参赛。OpenAI Codex 编写程序、模拟备注、实验、检查与演示。星火在本机输出记录中的判断。自有输入留在本机。')}</p>
  <p>${href('https://github.com/XHToken/spark-ace-harness/tree/'+pack.desk.env.harness,'SparkACEHarness')} · ${href('https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF','Spark-X2.6-1.7B-GGUF')} · Apache 2.0</p>
  <details><summary>${tr('Model, device & settings','模型、设备和配置')}</summary>${code(pack.desk.env)}</details>
- <details><summary>Manrope · Source Serif 4 · fflate</summary><pre class="code">${esc($('#credits').content.textContent)}</pre></details>`);
+ <details><summary>Manrope · Source Serif 4 · fflate · qrcode-generator</summary><pre class="code">${esc($('#credits').content.textContent)}</pre></details>`);
 }
 async function handle(action){
  if(s.busy)return;
@@ -115,6 +117,8 @@ async function handle(action){
   if(a==='short-live')selectRequest('T01');
   return render(true);
  }
+ if(a==='local-files'){close();s.view='notes';render(true);return filesDialog()}
+ if(s.view==='relay')return relayAction(a,id);
  if(s.view==='bench')return windowAction(a,id);
  if(s.view==='start')return startAction(a,id);
  if(s.view==='proof')return proofAction(a,id);

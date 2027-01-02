@@ -24,6 +24,7 @@ const icon=(name,w=18)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" f
 const brand='<svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#284bc5"/><g stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M9 8H31M20 8L28 26M20 8L13 25"/><path d="M9 28Q20 36 31 26" stroke-dasharray="1.5 3"/><circle cx="13" cy="25" r="3.2"/></g><circle cx="28" cy="26" r="4.5" fill="#ffa26b"/></svg>';
 const btn=(id,t,cl='btn')=>'<button type="button" id="'+id+'" class="'+cl+'">'+t+'</button>';
 const filled=r=>r.cycles||r.seconds||r.note;
+const checking=r=>r.helper&&Object.values(r.helper).some(Boolean);
 const countInfo=()=>rows.filter(r=>r.cycles&&r.seconds).length+' / '+rows.length;
 const header=()=>'<header><div class="brand">'+brand+'Before the Fit</div>'+btn('lang',zh?'EN':'中文','small')+'</header>';
 const foot=()=>'<footer>'+icon('lock',15)+'<span>'+tr('No upload or autosave. Share only with your partner.','页面不上传、不自动保存。请只交给你的搭档。')+'</span></footer>';
@@ -39,22 +40,28 @@ function noteCard(){
 }
 function field(row,i,k,name,kind){
  const id=k+'-'+row.id;
- return `<label for="${id}"><span>${name}</span><input id="${id}" type="text" data-index="${i}" data-field="${k}" aria-label="${row.id+' '+name}" inputmode="${kind}" maxlength="${k==='note'?240:20}" autocomplete="off" autocorrect="off" spellcheck="false" value="${esc(row[k])}" placeholder="${k==='note'?tr('Optional, one line','选填，仅一行'):'—'}"></label>`;
+ return `<label for="${id}"><span>${name}</span><input id="${id}" type="text" data-index="${i}" data-field="${k}" aria-label="${row.id+' '+name}" inputmode="${kind}" autocomplete="off" autocorrect="off" spellcheck="false" value="${esc(row[k])}" placeholder="${k==='note'?tr('Optional, one line','选填，仅一行'):'—'}"></label>`;
 }
 function controls(row,i){
  const values=row.helper||{start:'',stop:'',stride:''};
- const pick=(name,label,options)=>'<label>'+label+'<select data-i="'+i+'" data-f="'+name+'">'+[['',tr('Choose','请选择')],...options].map(([v,l])=>'<option value="'+v+'" '+(values[name]===v?'selected':'')+'>'+l+'</option>').join('')+'</select></label>';
+ const pick=(name,label,options)=>'<label>'+label+'<select id="'+name+'-'+row.id+'" data-i="'+i+'" data-f="'+name+'">'+[['',name==='start'?'—':tr('Choose','请选择')],...options].map(([v,l])=>'<option value="'+v+'" '+(values[name]===v?'selected':'')+'>'+l+'</option>').join('')+'</select></label>';
  return `<details class="counter" ${row.expanded?'open':''} data-row="${i}"><summary>${icon('timer',15)} ${tr('Count check','核对周期')}</summary>
  <p>${tr('Count each crossing in the chosen direction(s) once. Start and stop at the centre.','在中线启停，按所选方向逐次报数，不漏数、不跳号。')}</p>
  <div class="selects">${pick('start',tr('At start','起表报数'),[['0','0'],['1','1']])}
-   <label>${tr('At stop','停表报数')}<input data-i="${i}" data-f="stop" maxlength="6" inputmode="numeric" value="${esc(values.stop)}" placeholder="—"></label>
+   <label>${tr('At stop','停表报数')}<input id="stop-${row.id}" data-i="${i}" data-f="stop" inputmode="numeric" autocomplete="off" value="${esc(values.stop)}" placeholder="—"></label>
    ${pick('stride',tr('Crossings','计数方向'),[['1',tr('One way','只数同向')],['2',tr('Both ways','双向都数')]])}</div>
  <div class="calc" id="math-${i}" role="status">${equation(i)}</div></details>`;
 }
 function equation(i){
  const r=rows[i],h=r.helper||{},v=intervals(h.start,h.stop,h.stride);
- if(!v)return tr('Fill all three fields if you know them.','知道起点、终点和方向后再算。');
- return '<b>('+h.stop+' − '+h.start+') ÷ '+h.stride+' = '+v.n+'</b> '+tr('cycles','周期')+(v.whole?btn('calc-'+i,tr('Use this count','填入周期数'),'small blue'):'<p class="half">'+tr('Half cycle included. Check the endpoints. Do not round.','包含半个周期，请核对起止点，不能直接取整。')+'</p>');
+ if(!checking(r))return tr('Fill all three fields if you know them.','知道起点、终点和方向后再算。');
+ const clear=btn('clear-'+i,tr('Clear count check','清除试算'),'small');
+ if(!v)return (h.start&&h.stop&&h.stride?tr('Stop must be greater than start. Use up to six digits.','停表报数应大于起表报数，最多六位数字。'):tr('Fill all three fields or clear the check.','请填完三项，或清除试算。'))+clear;
+ const math='<b>('+h.stop+' − '+h.start+') ÷ '+h.stride+' = '+v.n+'</b> '+tr('cycles','周期');
+ if(!v.whole)return math+'<p class="half">'+tr('Half cycle included. Check the endpoints. Do not round.','包含半个周期，请核对起止点，不能直接取整。')+'</p>'+clear;
+ const mismatch=r.cycles&&Number(r.cycles)!==v.n;
+ const actions='<div class="countActions">'+btn('calc-'+i,tr('Use this count','填入周期数'),'small blue')+clear+'</div>';
+ return math+(mismatch?'<p class="half">'+tr('The entered count differs. Check the reading.','与已填周期数不符，请核对。')+'</p>':'')+actions;
 }
 function rowHTML(row,i){
  return `<article class="entry" id="row-${i}">
@@ -77,10 +84,10 @@ function edit(){
 }
 function showReply(){
  const done=response.readings,missing=rows.filter(r=>!done.some(t=>t.id===r.id));
- const fields=done.map(r=>`<div class="data"><b>${mmm(r)}</b><span>${esc(r.cycles)} ${tr('cycles','周期')}</span><b>${esc(r.seconds)} s</b>${r.note?'<div class="note">'+esc(r.note)+'</div>':''}</div>`).join('');
+ const fields=done.map(r=>`<div class="data"><b><small class="run">${esc(r.id)}</small>${mmm(r)}</b><span>${esc(r.cycles)} ${tr('cycles','周期')}</span><b>${esc(r.seconds)} s</b>${r.note?'<div class="note">'+esc(r.note)+'</div>':''}</div>`).join('');
  return heading(tr('Ready to return','回单已生成'),tr('Check the numbers, then send the code or JSON file yourself.','请核对下面的数值，再把回传码或文件发给搭档。'))+
  `<div class="receipt"><div class="head"><span>${icon('tick',17)} ${tr('Recorded','已记录')}</span><b>${done.length} / ${rows.length}</b></div>${fields}
- ${missing.length?'<div class="left"><b>'+tr('Still needed','还缺')+'</b> '+missing.map(r=>esc(r.length)+' mm · '+r.id).join('，')+'</div>':''}</div>
+ ${missing.length?'<div class="left"><b>'+tr('Still needed','还缺')+'</b> '+missing.map(r=>'<span>'+esc(r.length)+' mm · '+esc(r.id)+'</span>').join(tr(', ','，'))+'</div>':''}</div>
  <div class="actions">${btn('copy',icon('copy')+tr('Copy return code','复制回传码'),'btn primary')}
  ${btn('save',icon('save')+tr('Save JSON','保存文件'),'btn')}</div>
  <div id="msg" role="status"></div>
@@ -111,17 +118,44 @@ function showError(e){
   empty:tr('Enter at least one complete reading.','请至少填完一条读数。'),
   cycles:tr('Enter a positive whole cycle count.','请填写正整数个完整周期。'),
   seconds:tr('Enter positive seconds with a decimal point.','请填写大于零的秒数，小数点用英文句点。'),
-  note:tr('Use one short line of text.','备注请填写一行短文本。'),
+  note:tr('Keep the note on one line, up to 240 characters.','备注限一行，最多 240 个字符。'),
+  incompleteCount:tr('Complete the count check or clear it to enter cycles manually.','请补全报数和方向，或清除试算后手动填写。'),
+  invalidCount:tr('Enter a stop count greater than the start, up to six digits.','停表报数应大于起表报数，最多六位数字。'),
+  halfCount:tr('This run includes a half cycle. Check both endpoints and the direction before continuing.','本次试算含半个周期，请核对起止报数和方向，不能取整。'),
+  differentCount:tr('Check the result, then use this count or clear the check for manual entry.','核对后请点“填入周期数”。如需手填，请先清除试算。'),
   practice:tr('Check the lengths and both times against the note. Leave 750 mm blank.','请对照纸条核对摆长、周期数和秒数。750 mm 这一行应当留空。')
  };
  const text=(e.id?e.id+' · ':'')+(messages[e.code]||tr('Could not read this sheet. Check your source.','无法读取这份补测单，请核对输入。'));
  const b=el('error');if(!b){error=true;render();return}
  b.hidden=false;b.textContent=text;
- const target=e.id&&el(e.code+'-'+e.id);
- if(target){target.closest('article').after(b);target.setAttribute('aria-invalid','true');target.focus()}
+ const target=e.id&&el((e.field||e.code)+'-'+e.id);
+ if(target){
+   const article=target.closest('article');
+   if(e.field)article.querySelector('.counter').open=true;
+   article.after(b);target.setAttribute('aria-invalid','true');target.setAttribute('aria-describedby','error');target.focus();
+ }
  b.scrollIntoView({block:'nearest'});
 }
+function clearError(){
+ const marked=app.querySelector('[aria-describedby="error"]');
+ if(marked){marked.removeAttribute('aria-invalid');marked.removeAttribute('aria-describedby')}
+ el('error').hidden=true;
+}
+// A partially filled check is still work in progress. Never discard it or
+// replace a handwritten count automatically. Helper inputs stay on this device.
+function checkCount(r){
+ if(!checking(r))return;
+ const {helper:h,id}=r;
+ const missing=['start','stop','stride'].find(k=>!h[k]);
+ if(missing)throw {code:'incompleteCount',id,field:missing};
+ const v=intervals(h.start,h.stop,h.stride);
+ if(!v)throw {code:'invalidCount',id,field:'stop'};
+ if(!v.whole)throw {code:'halfCount',id,field:'stop'};
+ if(Number(r.cycles)!==v.n)throw {code:'differentCount',id,field:'cycles'};
+}
 async function prepare(){
+ clearError();
+ rows.forEach(checkCount);
  const list=rows.filter(filled).map(({id,length,cycles,seconds,note})=>({id,length,cycles,seconds,note}));
  const packet=await makeReply(plan,list);
  if(exercise){
@@ -161,10 +195,11 @@ app.addEventListener('input',e=>{
  const {index,field,i,f}=e.target.dataset;
  if(field){
    rows[index][field]=e.target.value;
-   el('progress').textContent=countInfo();el('error').hidden=true;e.target.removeAttribute('aria-invalid');
+   el('progress').textContent=countInfo();clearError();
+   if(field==='cycles'&&checking(rows[index]))el('math-'+index).innerHTML=equation(index);
  }else if(f){
    (rows[i].helper||={})[f]=e.target.value;
-   el('math-'+i).innerHTML=equation(i);
+   clearError();el('math-'+i).innerHTML=equation(i);
  }
 });
 app.addEventListener('toggle',e=>{
@@ -183,6 +218,12 @@ app.addEventListener('click',async e=>{
   if(id==='back'){response=null;render()}
   if(id==='copy')await copy();
   if(id==='save')save();
+  if(id.startsWith('clear-')){
+    const i=Number(id.slice(6)),r=rows[i];
+    r.helper={};clearError();
+    for(const input of el('row-'+i).querySelectorAll('[data-f]'))input.value='';
+    el('math-'+i).innerHTML=equation(i);el('cycles-'+r.id).focus();
+  }
   if(id.startsWith('calc-')){
     const i=Number(id.slice(5)),r=rows[i],h=r.helper,v=intervals(h.start,h.stop,h.stride);
     if(v?.whole){
@@ -203,7 +244,7 @@ async function start(){
 }
 addEventListener('hashchange',()=>{
  if(location.hash===initHash)return;
- if(rows.some(filled)){
+ if(rows.some(r=>filled(r)||checking(r))){
    const old=new URL(location.href);old.hash=initHash;
    try{history.replaceState(null,'',old)}catch{}
    const msg=el('msg')||el('error');msg.hidden=false;

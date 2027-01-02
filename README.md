@@ -1,12 +1,12 @@
 # Before the Fit
 
-**Two stopwatch readings. Both 23.74 seconds. Only one run belongs in the fit.** Read the notes and decide while the pendulum is still on the stand.
+**Two stopwatch readings. Both 23.74 seconds. Only one run belongs in the fit.** Swap the decisions and even the fitted value of *g* stays the same. Can you tell which review your partner answered?
 
-[**Try one question**](https://aalwindfall.github.io/before-the-fit/#start) · [**60 s silent tour**](https://aalwindfall.github.io/before-the-fit/minute.html) · [**2 min 31 s walkthrough**](https://aalwindfall.github.io/before-the-fit/watch.html) · [中文试用](https://aalwindfall.github.io/before-the-fit/?lang=zh#start) · [中文说明](ZH.md)
+[**Try the handoff**](https://aalwindfall.github.io/before-the-fit/#relay) · [Try one question](https://aalwindfall.github.io/before-the-fit/#start) · [**Follow 36.98 s · 1 min film**](https://aalwindfall.github.io/before-the-fit/handoff.html) · [2 min 31 s walkthrough](https://aalwindfall.github.io/before-the-fit/watch.html) · [中文演练](https://aalwindfall.github.io/before-the-fit/?lang=zh#relay) · [中文说明](ZH.md)
 
-[![Two 350 mm trials timed at 23.74 seconds. Which run counts?](docs/minute.png)](https://aalwindfall.github.io/before-the-fit/#start)
+[![The same fit and repeat lengths, but the reply belongs to the review that kept A2](docs/relay.jpg)](https://aalwindfall.github.io/before-the-fit/#relay)
 
-A recording partner is about to leave. Which questions still need their help? The local **Spark-X2.6 1.7B** model reads one Chinese note at a time. Ask about the loose ends, decide which measurements to use and print a repeat sheet before packing up. Save the original decisions with an editable Excel workbook. Bring back the new readings without rewriting the earlier review.
+You and a partner are measuring gravity with a pendulum. What do you need to ask before they leave? The local **Spark-X2.6 1.7B** model reads one Chinese note at a time. Check the excerpts, decide which measurements to use and send a repeat sheet before packing up. Save the original decisions with an editable Excel workbook. Bring back new readings without rewriting the earlier review.
 
 | Try it | What to look for |
 | --- | --- |
@@ -15,9 +15,21 @@ A recording partner is about to leave. Which questions still need their help? Th
 | [Swap two cells](https://aalwindfall.github.io/before-the-fit/#proof) | The total stays at three repeats. The student would return to the wrong length. Check the [SparkACEHarness receipts](field/handoff/). |
 | [Time a real trace](https://aalwindfall.github.io/before-the-fit/#bench) | Ask for twenty cycles. One row must stay blank. Find the original timestamps for ten instead. |
 
-**One offline check.** After [downloading the repository](https://github.com/AALWindfall/before-the-fit/archive/refs/heads/main.zip), run `node field/quick.mjs` with Node 24.11+ from the root. It checks eight links between the recorded data and the deliverables. No package install, model download or network is needed. [Reproduce the live runs](RUN.md)
+**One offline command.** After [downloading the repository](https://github.com/AALWindfall/before-the-fit/archive/refs/heads/main.zip), run `node field/quick.mjs` with Node 24.11+ from the root. It runs **nine checks** against saved evidence. No package install, model download or network is needed. [Reproduce the runs](RUN.md)
+
+## Follow a reply from phone to workbook
+
+1. In the [handoff exercise](https://aalwindfall.github.io/before-the-fit/#relay), choose **Try the other reply**. A1 mentions contact *last time*, A2 *this time*. All six mean T² values and the repeat list match. The sheet code catches the switch and imports zero rows.
+2. Choose **Read matching reply**. The simulated readings arrive in reverse order. Inspect the [recorded local Spark answers](field/relay/spark/) and decide on each run. Follow R003 from 850 mm and 36.98 s to `Trials!D37` in the [updated workbook](field/example/After-repeats.xlsx).
+3. Back on the handoff page, choose **Send blank sheet**. Scan the QR code, enter full cycles and total seconds on the phone, then send back the return code or JSON file. Earlier notes and decisions stay on the desk. [Try two readings solo](https://aalwindfall.github.io/before-the-fit/partner.html#try) · [Offline instructions](field/RETURN.md)
+
+[![Phone entry and the reviewer's check of the returned readings](docs/partner.jpg)](https://aalwindfall.github.io/before-the-fit/partner.html#try)
+
+In [195 swaps on one simulated notebook](field/relay/), every reply passed on its own sheet and failed on the original. [Four SparkACEHarness checks](field/dispatch/) also show how a previously reviewed workbook reveals two transposed times on a matching sheet.
 
 ## Two decisions before you see the answer
+
+[One-minute tour of the original notebook](https://aalwindfall.github.io/before-the-fit/minute.html)
 
 A lab partner has already left. On trial **F3** the recorder wrote a question mark beside 37.06 s. On **B3** the note says the bob nearly hit the ruler, then explicitly rules out contact. What would you repeat before dismantling the stand?
 
@@ -50,6 +62,8 @@ Expectation bias in experimental choices has been studied by [Smith, Stein & Hol
 ## Which three questions should come first?
 
 A confirmed collision already calls for action. A possible late start still needs a witness. The [printable list](https://aalwindfall.github.io/before-the-fit/#ask) orders the questions separately from the keep or hold decisions. Read the original, inspect each quote and set the number of questions to print. Question wording comes from templates.
+
+On A4, someone thought they saw contact. Did they see which group? Choose **Add a reply** to record the partner’s words or mark the question **Unconfirmed**. [Save or print the replies](field/WITNESS.md) separately. Writing “20” in a reply leaves a missing cycle count blank.
 
 We chose the method on older examples, then [published the test plan and 16 file digests](https://github.com/AALWindfall/before-the-fit/blob/898d29bd42f0855ceb061082342387d303d0cd2f/field/QUEUE-PLAN.md) before the two new runs. Ten simulated pages contain 120 notes, including **30 unresolved**. Each page has three slots. A hit means a selected note actually needs clarification under the fixed labels.
 
@@ -117,6 +131,7 @@ Clone or [download this repository](https://github.com/AALWindfall/before-the-fi
 
 ~~~sh
 node field/quick.mjs
+python -B field/relay/slopes.py
 python -B field/queue/check.py --self-test --explore
 python -B field/check_export.py .
 python -B field/camera/check_bridge.py
@@ -134,8 +149,8 @@ For [fresh inference](RUN.md#optional-local-spark-inference), use the verified o
 
 ### Credits
 
-[AALWindfall](https://github.com/AALWindfall) is the individual entrant and directed the project, authorized the local work and publication, and reviewed the presentation direction. OpenAI Codex created the software, synthetic examples and labels, tests, written material, the submission text and both videos, including the synthetic English voice in the longer walkthrough. Local Spark generated the recorded inferences. The illustrated walkthrough uses actual app captures, workbook renders and recorded outputs with explanatory overlays.
+[AALWindfall](https://github.com/AALWindfall) is the individual entrant and directed the project, authorized the local work and publication, and reviewed the presentation direction. OpenAI Codex created the software, synthetic examples and labels, tests, written material, the submission text and videos, including the synthetic English voice in the longer walkthrough. Local Spark generated the recorded inferences. The illustrated walkthrough uses actual app captures, workbook renders and recorded outputs with explanatory overlays.
 
-The [camera data](https://doi.org/10.5281/zenodo.15569631) are by Marco Polo Moreno de Souza (2025), *Pendulum Tracker – SimuFísica application data*, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project added parsing, duplicate detection, crossing interpolation, comparisons and figures. See [attribution and changes](field/camera/SOURCES.md). The layout used OpenAI spreadsheet tooling. fflate and esbuild use MIT licenses, Manrope and Source Serif 4 use SIL OFL. Spark and SparkACEHarness are Apache-2.0. The runtime has separate upstream notices.
+The [camera data](https://doi.org/10.5281/zenodo.15569631) are by Marco Polo Moreno de Souza (2025), *Pendulum Tracker – SimuFísica application data*, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project added parsing, duplicate detection, crossing interpolation, comparisons and figures. See [attribution and changes](field/camera/SOURCES.md). The layout used OpenAI spreadsheet tooling. fflate, esbuild and [qrcode-generator](field/tooling/QR-LICENSE.txt) use MIT licenses. Manrope and Source Serif 4 use SIL OFL. Spark and SparkACEHarness are Apache-2.0. The runtime has separate upstream notices.
 
 [Challenge](https://github.com/XHToken/spark-ace-harness/issues/7) · [Submission](https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/discussions/36) · [Registration](https://github.com/XHToken/spark-ace-harness/issues/7#issuecomment-8025689017)

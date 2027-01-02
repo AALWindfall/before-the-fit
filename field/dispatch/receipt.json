@@ -1,0 +1,663 @@
+{
+  "schema": "before-the-fit/dispatch-1",
+  "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+  "executor": "StructuredSkillExecutor",
+  "operation": "check_dispatch",
+  "control": {
+    "id": "A2",
+    "choice": "hold",
+    "originalReason": "example",
+    "alternateReason": "interference",
+    "alternateSeal": "e7f45e7c3f6d0ea9ffbb01b1b58b12022d882b45581ad6f97c6d878f8f83539f",
+    "alternatePlan": "30d33a3535558cfac555b398b84734f24a88cd8eb556ae4f541db842d7ea58b1"
+  },
+  "upstream": {
+    "LICENSE": "cc2f8e468cb7bc042c9ceec146612c6235b777b30ea6bdc43924616714be82b9",
+    "NOTICE": "070655ce9ad17a148974b34ed8dea76132c1a062fb8d1ad0787dbcd3a5675190",
+    "packages/core/package.json": "00e972182a0d90aba824365aedf6eadcb2fa61666124dc25a8f214a42d2e6267",
+    "packages/core/src/skills/structured-executor.js": "225a1b5a67388ac3cb0a435f94062f0280c988cb456fede7ab915012737bcc92",
+    "packages/core/src/skills/python-process.js": "c86ab540e9bebfdd37128531e2e8051851a549b150b0b4a2d72d73681820947b",
+    "resources/python/manifest.json": "d9b4257ef3699f8de6750e5ec9dab7645742d60a96a11e9be5e04dc9aa2dac47",
+    "resources/python/execute.py": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140",
+    "resources/python/tabular.py": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7",
+    "resources/python/requirements.lock": "c332ffbec54d6e6ff0b09cf8a347311819c4b6753eda461efa2d16f29f4b7156"
+  },
+  "software": {
+    "node": "v24.22.1",
+    "python": "3.12.14",
+    "packages": {
+      "attrs": "26.1.0",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1",
+      "typing-extensions": "4.16.0"
+    }
+  },
+  "runs": [
+    {
+      "stage": "reverse",
+      "result": {
+        "expectedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "receivedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "replyDigest": "8d09a421ced7afb256d1580104b2ade772de3f2bedf00cf1064ba2070dc09022",
+        "replyOrder": [
+          "R003",
+          "R002",
+          "R001"
+        ],
+        "slots": [
+          {
+            "id": "R001",
+            "length": "450"
+          },
+          {
+            "id": "R002",
+            "length": "750"
+          },
+          {
+            "id": "R003",
+            "length": "850"
+          }
+        ],
+        "verifiedExport": {
+          "before": {
+            "kept": 15,
+            "repeats": [
+              450,
+              750,
+              850
+            ],
+            "g": 9.8280141173
+          },
+          "after": {
+            "kept": 18,
+            "repeats": [],
+            "g": 9.8245121127
+          },
+          "preservedDecisions": 30,
+          "decision": "73c992e3c85493f8396b36b575f0c3bbf00b9984b4a10d65c867082ec9cdcde5",
+          "source": "38446b612b359c864055ba30dbc7cfbf9f6db53e96fe87220b91e4c5e0548537"
+        },
+        "matches": true,
+        "mapping": [
+          {
+            "id": "R001",
+            "replyPosition": 3,
+            "cells": "Trials!A35:I35",
+            "decision": "Use"
+          },
+          {
+            "id": "R002",
+            "replyPosition": 2,
+            "cells": "Trials!A36:I36",
+            "decision": "Use"
+          },
+          {
+            "id": "R003",
+            "replyPosition": 1,
+            "cells": "Trials!A37:I37",
+            "decision": "Use"
+          }
+        ],
+        "differences": [],
+        "status": "MATCH"
+      },
+      "authorizations": [
+        {
+          "tool": "read",
+          "targets": [
+            "Decisions.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Plan.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Reply.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Repeat-receipt.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "After-repeats.xlsx"
+          ]
+        },
+        {
+          "tool": "write",
+          "targets": []
+        }
+      ],
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "Decisions.json",
+            "sha256": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32"
+          },
+          {
+            "path": "Plan.json",
+            "sha256": "d512d5f98024c628e9811629c09fda64c600295cfc3b890b83e25457bb1ee532"
+          },
+          {
+            "path": "Reply.json",
+            "sha256": "c8d1265582de02c238efaa3f5a2d00445cca7e3dadbc0fa378c035e72f470287"
+          },
+          {
+            "path": "Repeat-receipt.json",
+            "sha256": "6df49bd662e1721b64d4f1f352978c11c6bf549c262a173a562bdd159b4e0284"
+          },
+          {
+            "path": "After-repeats.xlsx",
+            "sha256": "13b9bc17324bbb7d9b6ddb3e18b67b144a617619dcc8837219acbd22b9cfc5a2"
+          }
+        ],
+        "outputs": [],
+        "executor": [
+          {
+            "path": "operations.json",
+            "sha256": "f6f03a21923aca6e6c43b717a5a975a889e55e1148f914520b39d9a7ef592456"
+          },
+          {
+            "path": "check.py",
+            "sha256": "fd64163a14a92562261f961e91d7d19255f3431be4f9c450d657aa39c0936b05"
+          },
+          {
+            "path": "execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "check_dispatch",
+        "parameters": {
+          "decisions": "Decisions.json",
+          "plan": "Plan.json",
+          "reply": "Reply.json",
+          "receipt": "Repeat-receipt.json",
+          "workbook": "After-repeats.xlsx"
+        },
+        "mutations": []
+      }
+    },
+    {
+      "stage": "other-plan",
+      "result": {
+        "expectedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "receivedPlan": "30d33a3535558cfac555b398b84734f24a88cd8eb556ae4f541db842d7ea58b1",
+        "replyDigest": "aa8e48e0b00295572c5ca3d8e9f4e993d62e80bcd61fc77be1f2c5de58f3b986",
+        "replyOrder": [
+          "R003",
+          "R002",
+          "R001"
+        ],
+        "slots": [
+          {
+            "id": "R001",
+            "length": "450"
+          },
+          {
+            "id": "R002",
+            "length": "750"
+          },
+          {
+            "id": "R003",
+            "length": "850"
+          }
+        ],
+        "verifiedExport": {
+          "before": {
+            "kept": 15,
+            "repeats": [
+              450,
+              750,
+              850
+            ],
+            "g": 9.8280141173
+          },
+          "after": {
+            "kept": 18,
+            "repeats": [],
+            "g": 9.8245121127
+          },
+          "preservedDecisions": 30,
+          "decision": "73c992e3c85493f8396b36b575f0c3bbf00b9984b4a10d65c867082ec9cdcde5",
+          "source": "38446b612b359c864055ba30dbc7cfbf9f6db53e96fe87220b91e4c5e0548537"
+        },
+        "matches": false,
+        "mapping": [],
+        "differences": [],
+        "status": "WRONG_PLAN"
+      },
+      "authorizations": [
+        {
+          "tool": "read",
+          "targets": [
+            "Decisions.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Plan.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Reply.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Repeat-receipt.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "After-repeats.xlsx"
+          ]
+        },
+        {
+          "tool": "write",
+          "targets": []
+        }
+      ],
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "Decisions.json",
+            "sha256": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32"
+          },
+          {
+            "path": "Plan.json",
+            "sha256": "d512d5f98024c628e9811629c09fda64c600295cfc3b890b83e25457bb1ee532"
+          },
+          {
+            "path": "Reply.json",
+            "sha256": "109f07b96491ef0897fe937295389e1791e12e8d033c45fd9ef23e828f8ea429"
+          },
+          {
+            "path": "Repeat-receipt.json",
+            "sha256": "6df49bd662e1721b64d4f1f352978c11c6bf549c262a173a562bdd159b4e0284"
+          },
+          {
+            "path": "After-repeats.xlsx",
+            "sha256": "13b9bc17324bbb7d9b6ddb3e18b67b144a617619dcc8837219acbd22b9cfc5a2"
+          }
+        ],
+        "outputs": [],
+        "executor": [
+          {
+            "path": "operations.json",
+            "sha256": "f6f03a21923aca6e6c43b717a5a975a889e55e1148f914520b39d9a7ef592456"
+          },
+          {
+            "path": "check.py",
+            "sha256": "fd64163a14a92562261f961e91d7d19255f3431be4f9c450d657aa39c0936b05"
+          },
+          {
+            "path": "execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "check_dispatch",
+        "parameters": {
+          "decisions": "Decisions.json",
+          "plan": "Plan.json",
+          "reply": "Reply.json",
+          "receipt": "Repeat-receipt.json",
+          "workbook": "After-repeats.xlsx"
+        },
+        "mutations": []
+      }
+    },
+    {
+      "stage": "times-swapped",
+      "result": {
+        "expectedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "receivedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "replyDigest": "35185514ee8c8278f3a710d9697e38dad0a8ad0ad679e571833c536bf38c37f5",
+        "replyOrder": [
+          "R003",
+          "R002",
+          "R001"
+        ],
+        "slots": [
+          {
+            "id": "R001",
+            "length": "450"
+          },
+          {
+            "id": "R002",
+            "length": "750"
+          },
+          {
+            "id": "R003",
+            "length": "850"
+          }
+        ],
+        "verifiedExport": {
+          "before": {
+            "kept": 15,
+            "repeats": [
+              450,
+              750,
+              850
+            ],
+            "g": 9.8280141173
+          },
+          "after": {
+            "kept": 18,
+            "repeats": [],
+            "g": 9.8245121127
+          },
+          "preservedDecisions": 30,
+          "decision": "73c992e3c85493f8396b36b575f0c3bbf00b9984b4a10d65c867082ec9cdcde5",
+          "source": "38446b612b359c864055ba30dbc7cfbf9f6db53e96fe87220b91e4c5e0548537"
+        },
+        "matches": false,
+        "mapping": [
+          {
+            "id": "R001",
+            "replyPosition": 3,
+            "cells": "Trials!A35:I35",
+            "decision": "Use"
+          },
+          {
+            "id": "R002",
+            "replyPosition": 2,
+            "cells": "Trials!A36:I36",
+            "decision": "Use"
+          },
+          {
+            "id": "R003",
+            "replyPosition": 1,
+            "cells": "Trials!A37:I37",
+            "decision": "Use"
+          }
+        ],
+        "differences": [
+          {
+            "id": "R001",
+            "field": "seconds",
+            "cell": "Trials!D35"
+          },
+          {
+            "id": "R003",
+            "field": "seconds",
+            "cell": "Trials!D37"
+          }
+        ],
+        "status": "READING_DIFFERS"
+      },
+      "authorizations": [
+        {
+          "tool": "read",
+          "targets": [
+            "Decisions.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Plan.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Reply.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Repeat-receipt.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "After-repeats.xlsx"
+          ]
+        },
+        {
+          "tool": "write",
+          "targets": []
+        }
+      ],
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "Decisions.json",
+            "sha256": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32"
+          },
+          {
+            "path": "Plan.json",
+            "sha256": "d512d5f98024c628e9811629c09fda64c600295cfc3b890b83e25457bb1ee532"
+          },
+          {
+            "path": "Reply.json",
+            "sha256": "c4c49601f332642f0d66818bc3166aa57df8c94fa263d59f960d3334867108ea"
+          },
+          {
+            "path": "Repeat-receipt.json",
+            "sha256": "6df49bd662e1721b64d4f1f352978c11c6bf549c262a173a562bdd159b4e0284"
+          },
+          {
+            "path": "After-repeats.xlsx",
+            "sha256": "13b9bc17324bbb7d9b6ddb3e18b67b144a617619dcc8837219acbd22b9cfc5a2"
+          }
+        ],
+        "outputs": [],
+        "executor": [
+          {
+            "path": "operations.json",
+            "sha256": "f6f03a21923aca6e6c43b717a5a975a889e55e1148f914520b39d9a7ef592456"
+          },
+          {
+            "path": "check.py",
+            "sha256": "fd64163a14a92562261f961e91d7d19255f3431be4f9c450d657aa39c0936b05"
+          },
+          {
+            "path": "execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "check_dispatch",
+        "parameters": {
+          "decisions": "Decisions.json",
+          "plan": "Plan.json",
+          "reply": "Reply.json",
+          "receipt": "Repeat-receipt.json",
+          "workbook": "After-repeats.xlsx"
+        },
+        "mutations": []
+      }
+    },
+    {
+      "stage": "restored",
+      "result": {
+        "expectedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "receivedPlan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+        "replyDigest": "8d09a421ced7afb256d1580104b2ade772de3f2bedf00cf1064ba2070dc09022",
+        "replyOrder": [
+          "R003",
+          "R002",
+          "R001"
+        ],
+        "slots": [
+          {
+            "id": "R001",
+            "length": "450"
+          },
+          {
+            "id": "R002",
+            "length": "750"
+          },
+          {
+            "id": "R003",
+            "length": "850"
+          }
+        ],
+        "verifiedExport": {
+          "before": {
+            "kept": 15,
+            "repeats": [
+              450,
+              750,
+              850
+            ],
+            "g": 9.8280141173
+          },
+          "after": {
+            "kept": 18,
+            "repeats": [],
+            "g": 9.8245121127
+          },
+          "preservedDecisions": 30,
+          "decision": "73c992e3c85493f8396b36b575f0c3bbf00b9984b4a10d65c867082ec9cdcde5",
+          "source": "38446b612b359c864055ba30dbc7cfbf9f6db53e96fe87220b91e4c5e0548537"
+        },
+        "matches": true,
+        "mapping": [
+          {
+            "id": "R001",
+            "replyPosition": 3,
+            "cells": "Trials!A35:I35",
+            "decision": "Use"
+          },
+          {
+            "id": "R002",
+            "replyPosition": 2,
+            "cells": "Trials!A36:I36",
+            "decision": "Use"
+          },
+          {
+            "id": "R003",
+            "replyPosition": 1,
+            "cells": "Trials!A37:I37",
+            "decision": "Use"
+          }
+        ],
+        "differences": [],
+        "status": "MATCH"
+      },
+      "authorizations": [
+        {
+          "tool": "read",
+          "targets": [
+            "Decisions.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Plan.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Reply.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "Repeat-receipt.json"
+          ]
+        },
+        {
+          "tool": "read",
+          "targets": [
+            "After-repeats.xlsx"
+          ]
+        },
+        {
+          "tool": "write",
+          "targets": []
+        }
+      ],
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "Decisions.json",
+            "sha256": "d04dd96368511d01a1447e79fba98249510523f237647624bae9bc4ad9077f32"
+          },
+          {
+            "path": "Plan.json",
+            "sha256": "d512d5f98024c628e9811629c09fda64c600295cfc3b890b83e25457bb1ee532"
+          },
+          {
+            "path": "Reply.json",
+            "sha256": "c8d1265582de02c238efaa3f5a2d00445cca7e3dadbc0fa378c035e72f470287"
+          },
+          {
+            "path": "Repeat-receipt.json",
+            "sha256": "6df49bd662e1721b64d4f1f352978c11c6bf549c262a173a562bdd159b4e0284"
+          },
+          {
+            "path": "After-repeats.xlsx",
+            "sha256": "13b9bc17324bbb7d9b6ddb3e18b67b144a617619dcc8837219acbd22b9cfc5a2"
+          }
+        ],
+        "outputs": [],
+        "executor": [
+          {
+            "path": "operations.json",
+            "sha256": "f6f03a21923aca6e6c43b717a5a975a889e55e1148f914520b39d9a7ef592456"
+          },
+          {
+            "path": "check.py",
+            "sha256": "fd64163a14a92562261f961e91d7d19255f3431be4f9c450d657aa39c0936b05"
+          },
+          {
+            "path": "execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "check_dispatch",
+        "parameters": {
+          "decisions": "Decisions.json",
+          "plan": "Plan.json",
+          "reply": "Reply.json",
+          "receipt": "Repeat-receipt.json",
+          "workbook": "After-repeats.xlsx"
+        },
+        "mutations": []
+      }
+    }
+  ]
+}

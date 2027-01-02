@@ -14,7 +14,7 @@ const hash=location.hash.toLowerCase(),options=new URLSearchParams(location.sear
 export const lesson=pack.lesson||pack.desk;
 export const state={
  windowCycles:20,windowId:'C04',pairChoice:'',askId:null,askLimit:3,budget:3,batch:'L05',questionId:null,rehearsal:null,
- zh:options.get('lang')==='zh'||hash==='#zh',view:['#start','#proof','#queue','#ask','#bench'].includes(hash)?hash.slice(1):hash==='#count'?'count':hash==='#camera'?'camera':hash==='#study'||hash==='#u066'?'study':'notes',
+ zh:options.get('lang')==='zh'||hash==='#zh',view:['#start','#proof','#relay','#queue','#ask','#bench'].includes(hash)?hash.slice(1):hash==='#count'?'count':hash==='#camera'?'camera':hash==='#study'||hash==='#u066'?'study':'notes',
  draft:start(desk),history:[],focus:desk.demo?'F3':desk.rows[0].id,revision:null,
  selectedLength:null,challenge:desk.demo,raw:false,busy:false,showModel:true,
  request:'T01',offset:0,cycles:20,dir:1,from:0,to:null,window:'default',event:0,

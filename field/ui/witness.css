@@ -1,0 +1,39 @@
+/* Partner replies are outside the paper original, the ranking and the decision. */
+.wtsShelf{border-top:1px solid #dce1ef;margin-top:17px;padding-top:12px}
+.wtsBar,.wtsBar>div,.wtsMissing,.wtsActions,.wtsHint{display:flex;align-items:center;flex-wrap:wrap;gap:8px 15px}
+.wtsBar,.wtsHint{justify-content:space-between}
+.wtsBar .link,.wtsEdit,.wtsMissing .link{min-height:32px}
+.wtsShelf small,.wtsHint{color:var(--muted);font-size:13px;line-height:1.55}
+.wtsMissing{font-size:13px;gap:6px 9px;margin-bottom:6px;color:#7d4328}
+.wtsField{color:#893919;background:#fff5e9;border:1px solid #eacbb3;border-radius:7px;font-size:13px;min-height:33px;padding:5px 9px;text-align:left;overflow-wrap:anywhere;max-width:100%}
+.wtsField:hover{color:#692000;background:#fee6cf}
+.wtsEdit{margin-top:6px}
+.wtsNote{background:#eef2ff;border-left:3px solid #6686da;border-radius:3px 7px 7px 3px;padding:8px 12px;margin-top:12px;font-size:14px;color:#192f65;line-height:1.55;overflow-wrap:anywhere}
+.wtsNote bdi{white-space:pre-wrap}
+.wtsNote strong,.wtsBadge{display:block;color:var(--blue);font:700 12px/1.65 var(--sans);letter-spacing:.02em}
+.wtsNote.wtsPending{border-color:#da8050;background:#fff4e8;color:#613013}
+.wtsPending strong,.wtsBadge.wtsPending{color:#983918}
+.wtsBadge{margin-top:2px}
+.wtsQuestion{padding:13px 16px;background:#f5f6fc;border-radius:10px;margin-bottom:18px}
+.wtsQuestion b{display:block;color:#1b3580;margin-top:8px}
+.wtsEditor label{font-size:15px;font-weight:700}
+.wtsEditor textarea{display:block;width:100%;background:white;border:1px solid #aab6d4;border-radius:8px;resize:vertical;padding:11px 13px;font:500 16px/1.55 var(--sans);color:var(--ink);margin:10px 0}
+.wtsHint{align-items:flex-start;flex-wrap:nowrap;gap:10px}
+#wtsLimit{font:600 12px/1.65 var(--mono);flex-shrink:0}
+#wtsError{color:#9d3616;font-weight:650;font-size:14px}
+.wtsActions{justify-content:flex-end;margin-top:14px}
+.wtsActions>.link:first-child{margin-right:auto}
+.wtsList{display:grid;gap:10px;margin-top:15px;max-height:40vh;overflow:auto;padding:5px}
+.wtsList>div{display:grid;grid-template-columns:minmax(52px,21%) 1fr;gap:12px;align-items:start}
+.wtsList .mono{max-width:100%;justify-content:flex-start;overflow-wrap:anywhere;margin-block:5px}
+.wtsList .wtsNote{margin:0;min-width:0}
+#drawer:has(.wtsEditor,.wtsActions) #dialogHeading{overflow-wrap:anywhere}
+.askDetail .cardHeader .eyebrow,.askDetail .buttonrow .btn{overflow-wrap:anywhere}
+@media(max-width:720px){
+ .wtsBar,.wtsBar>div,.wtsActions{gap:6px 12px}
+ .wtsBar .link,.wtsField,.wtsEdit{min-height:38px}
+ .wtsMissing{gap:5px 8px}
+ .wtsShelf{margin-top:10px;padding-top:10px}
+ .wtsActions .btn{padding:8px 11px}
+}
+@media print{.questionSlip .wtsNote{color:black;background:white;border-color:#678;margin-top:6pt;font-size:11pt}}

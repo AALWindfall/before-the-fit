@@ -114,26 +114,44 @@ export async function blankSheet(plan){
  const p=await checkPlan(plan);
  return '\uFEFF'+csvHeader+'\r\n'+p.slots.map(r=>[r.id,r.length,'','','',p.revision,'BTF-'+p.key].join(',')).join('\r\n')+'\r\n';
 }
+// Spreadsheet programs can quote every column and drop or add decimal zeros.
+// Compare lengths as exact decimal strings, then restore the plan's spelling.
+function decimal(value){
+ if(!/^\d+(?:\.\d+)?$/.test(value))return null;
+ const [whole,fraction='']=value.split('.');
+ return whole.replace(/^0+(?=\d)/,'')+'.'+fraction.replace(/0+$/,'');
+}
+function keyCell(raw){
+ check(/^(?:"[^"]+"|[^"]+)$/.test(raw),'format');
+ return raw.startsWith('"')?raw.slice(1,-1):raw;
+}
 export async function importSheet(plan,text){
  plan=await checkPlan(plan);
  check(typeof text==='string'&&text.length<=700000);
- const [names,...lines]=text.replace(/^\uFEFF/,'').replace(/\r\n/g,'\n').replace(/\n$/,'').split('\n');
- check(names===csvHeader&&lines.length&&lines.length<=500,'header');
+ const [names,...lines]=text.replace(/^\uFEFF/,'').replace(/\r\n/g,'\n').split('\n');
+ while(lines.at(-1)==='')lines.pop();
+ const fields=names.split(','),columns=csvHeader.split(',');
+ check(fields.length===columns.length&&columns.every((k,i)=>fields[i]===k||fields[i]==='"'+k+'"')&&lines.length&&lines.length<=500,'header');
  const rows=[],seen=new Set(),sizes=new Map(plan.slots.map(r=>[r.id,r.length]));
  for(const line of lines){
    const last=line.lastIndexOf(','),penultimate=line.lastIndexOf(',',last-1);
-   check(penultimate>0&&last>penultimate&&line.slice(last+1)==='BTF-'+plan.key&&line.slice(penultimate+1,last)===String(plan.revision),'otherPlan');
-   const [row]=readNotes(header+'\n'+line.slice(0,penultimate));
+   check(penultimate>0&&last>penultimate,'format');
+   let row;
+   try{[row]=readNotes(header+'\n'+line.slice(0,penultimate))}catch{check(false,'format')}
+   const revision=keyCell(line.slice(penultimate+1,last)),key=keyCell(line.slice(last+1));
+   check(key==='BTF-'+plan.key&&revision===String(plan.revision),'otherPlan');
    check(isId(row.id)&&sizes.has(row.id),'unknown');
    check(!seen.has(row.id),'duplicate',row.id);
-   check(row.length===sizes.get(row.id),'length',row.id);
+   check(decimal(row.length)===decimal(sizes.get(row.id)),'length',row.id);
+   row.length=sizes.get(row.id);
    seen.add(row.id);
    if(row.cycles||row.seconds||row.note)rows.push(row);
  }
  return makeReply(plan,rows);
 }
 export async function parseReply(plan,text){
- const fromCSV=text.replace(/^\uFEFF/,'').startsWith('id,');
+ check(typeof text==='string');
+ const fromCSV=/^\uFEFF?(?:id|"id")[,;\t]/.test(text);
  const packet=fromCSV?await importSheet(plan,text):readPacket(text);
  const rows=await receive(plan,packet);
  return {rows,packet,fromCSV};

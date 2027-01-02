@@ -1,6 +1,6 @@
 # Run Before the Fit
 
-Open [docs/index.html](docs/index.html) locally in a current Chromium browser. The page includes the captured replies, workbook code and camera examples. It works offline. For the earlier two-sheet workflow see [LEGACY.md](LEGACY.md).
+Open [docs/index.html](docs/index.html) locally in a current Chromium browser. Append `#relay` to its address for the [handoff exercise](https://aalwindfall.github.io/before-the-fit/#relay). The notebook includes the captured replies, workbook code, phone page and camera examples. It works offline. For the earlier two-sheet workflow see [LEGACY.md](LEGACY.md).
 
 ## One command, no installation
 
@@ -10,10 +10,12 @@ With Node.js 24.11+ available, run this from the extracted repository. Use the c
 node field/quick.mjs
 ~~~
 
-Expect **eight PASS lines**. The [script](field/quick.mjs) reads the embedded data without executing the page, checks the 16 planned digests, recomputes the rankings, recovers the recorded handoff and verifies the decision and repeat examples, Excel evidence and timing tables. It uses the Node standard library. It does not run Spark, the Harness, Excel or a browser. For a separately built HTML file use `node field/quick.mjs rebuilt.html`.
+Expect **nine PASS lines**. The [script](field/quick.mjs) reads the embedded data without executing the page, checks the 16 planned digests, recomputes the rankings and verifies the decision and repeat examples, Excel evidence and timing tables. **Partner** checks 195 decision swaps, 15 ways to return one or more readings, 78 sets of decisions, four saved Harness runs and two local Spark captures. It uses the Node standard library. It does not run Spark, the Harness, Excel or a browser. For a separately built public page use `node field/quick.mjs rebuilt.html`.
 
 | Goal | Entry point | Needs |
 | --- | --- | --- |
+| Check a reply against a sealed review | [Handoff](https://aalwindfall.github.io/before-the-fit/#relay) · [Phone practice](https://aalwindfall.github.io/before-the-fit/partner.html#try) · [Steps](field/RETURN.md) | Browser. For offline exchange, open `Plan.json` in `partner.html` |
+| Keep a partner’s clarification with a trial | [Ask first](https://aalwindfall.github.io/before-the-fit/#ask) · [Save, print and restore replies](field/WITNESS.md) | Browser and the same original notebook |
 | Try the two 23.74 s notes | [Start](https://aalwindfall.github.io/before-the-fit/#start) or open `docs/index.html` and select **Try two notes** | Current browser |
 | Watch without a server | `docs/minute.html` or `docs/watch.html` | Keep the matching MP4s, covers and subtitles alongside the players |
 | Independently reconstruct the question test | [Check](field/queue/CHECK.md) | Python standard library |
@@ -32,11 +34,15 @@ node field/queue/sparse.mjs
 node field/replay.mjs
 node field/counting/replay.mjs
 node field/verify-return.mjs
+node field/relay/fixture.mjs
+node --test field/witness.test.mjs field/relay/link.test.mjs field/relay/spark/spark.test.mjs field/return.test.mjs
 node --test field/field.test.mjs field/queue/sparse.test.mjs field/counting/confirm.test.mjs
 ~~~
 
 ~~~sh
 python -B field/queue/check.py --self-test --explore
+python -B field/relay/slopes.py
+python -B field/dispatch/test_dispatch.py
 python -B field/camera/check_bridge.py --details
 python -B field/verify_studies.py .
 python -B field/check_counts.py .
@@ -60,6 +66,8 @@ Replay checks that the recorded results agree with the source files. Each linked
 
 | Study | Recorded inputs and runs | Expected result |
 | --- | --- | --- |
+| [One simulated notebook](field/relay/) | `node field/relay/stress.mjs` · [Python cross-check](field/relay/slopes.py) | Each of the 195 alternate replies passes on its own plan and fails on the original. Only the A1/A2 swap preserves the lengths and exact slope. |
+| [Returned notes](field/relay/spark/) | `node field/relay/spark/replay.mjs` | Two questions per simulated note. All six request hashes, raw answers and finish reasons matched across the two local runs. |
 | [120 notes, ten pages](field/queue/) | `field/queue/{first,repeat,sealed,summary}.json` | With three slots per page, the combined order found 21 of 30 unresolved notes, the uncertainty rule 16 and input order 6. |
 | [Later cost check](field/queue/SPARSE.md) | `field/queue/sparse.json` | 161 local calls vs 240 on the same pages. The ten ordered shortlists and their cutoff ties agreed. |
 | [132 notes](field/PROTOCOL.md) | `field/data/{unseen,run-a,run-b}` | Compare the initial and context checks against the [recorded counts](field/data/summary.json) and inspect H102. |
@@ -83,9 +91,9 @@ Use 1–500 rows and unique IDs ignoring case. Start with an ASCII letter and us
 1. Choose **CSV & files → Open CSV → Open this notebook**. This starts a manual review with no model calls or prefilled decisions. Save the previous review first.
 2. Set the target per length (1–10). Choose **Keep this run** or **Hold for review**, then **Seal choices & reveal**. Only kept rows enter the fit. The fit uses mean squared period per length, a free intercept and lengths in metres. Gravity stays blank unless at least three lengths yield a [numerically resolved positive slope](field/EXPORT_CHECK.md).
 3. Download **Workbook** and **Decision log** before leaving. To resume, reopen the identical source in the same mode, then **CSV & files → Open decision log**. Check the untouched workbook against that revision with **Verify workbook**. Resaving in Excel can change its bytes.
-4. **Repeat sheet** prints the missing lengths or exports a blank CSV. Use **Enter repeats** on the original review to add readings at those lengths. Leave unmeasured rows blank. Choose Keep or Hold on each filled line. Download the new workbook and repeat receipt. Reopen the identical starting source, then choose **Open repeat receipt · JSON**. [Examples and local verification](field/RETURN.md)
+4. **Repeat sheet** lists the missing lengths. With at least one gap and at most 500 original and planned rows combined, choose **Enter repeats** or **Send blank sheet**. For a partner, save the original log and share only the blank plan. Use **Read reply** on the same sealed revision. Leave unmeasured rows blank. Choose Keep or Hold on each filled line. Download the new workbook and repeat receipt. Reopen the identical starting source, then choose **Open repeat receipt · JSON**. [Phone, spreadsheet and receipt instructions](field/RETURN.md)
 
-**Ask first** prints a short list of questions. A manual CSV uses text rules alone. The fresh local Spark command below adds the model replies. The count, proposed questions and rankings never set the workbook decisions. To practice checking a written count against its source, see the [citation exercise](field/counting/CONFIRM.md).
+**Ask first** prints a short list of questions. A manual CSV uses text rules alone. The fresh local Spark command below adds the model replies. Use **Add a reply** for the recorder’s own words. Save [partner notes](field/WITNESS.md) with **Save JSON** before leaving or changing sources. Reopen the same source in the same mode and use **Open JSON** to preview and add them. The answers, prompts and rankings leave measurements and choices unchanged. To practice checking a written count against its source, see the [citation exercise](field/counting/CONFIRM.md).
 
 For camera data choose **Traces → Open trace**. Use an original SimuFísica Pendulum Tracker TXT or semicolon CSV with both headers, increasing timestamps and four decimal places (2–50,000 samples, ≤3 MB). Check the crossing direction and count. Save **Evidence** and use **Check a receipt** with the same named trace. These custom trace checks stay separate from the notebook fit.
 
@@ -93,18 +101,30 @@ For the [public subset](field/camera/BRIDGE.md), open the timing sheet and choos
 
 ## Build the page and test the local delivery gate
 
-Use a fresh checkout. Installation may need network access. The root lockfile pins fflate 0.8.3 and the tooling lockfile pins esbuild 0.28.1, both MIT. Keep platform-specific optional dependencies enabled. Use a new output name for each build or run.
+Use a fresh checkout. Installation may need network access. The root lockfile pins fflate 0.8.3. The tooling lockfile pins esbuild 0.28.1 and [qrcode-generator 2.0.4](field/tooling/QR-LICENSE.txt). All three use the MIT license. Keep platform-specific optional dependencies enabled. Use a new output name for each build or run.
 
 ~~~sh
 npm ci --ignore-scripts --no-audit --no-fund
 npm ci --prefix field/tooling --ignore-scripts --no-audit --no-fund
 node --test tests.mjs second.test.mjs field/field.test.mjs field/precision.test.mjs field/return.test.mjs field/counting/confirm.test.mjs field/queue/sparse.test.mjs field/lab.test.mjs
+node --test field/witness.test.mjs field/relay/link.test.mjs field/relay/spark/spark.test.mjs
 node field/verify-return.mjs
+node field/tooling/build-partner.mjs rebuilt-partner.html
 node field/tooling/build.mjs rebuilt.html
 node field/quick.mjs rebuilt.html
 ~~~
 
-With Playwright and a local Chromium executable, run `node field/tooling/smoke.cjs rebuilt.html .` as described in [SMOKE.md](field/tooling/SMOKE.md). Also run `node field/tooling/lab-smoke.cjs rebuilt.html .` for [seven more groups](field/tooling/LAB_TEST.md). Run both scripts without arguments to check the shipped `docs/index.html`, including the local player links. These offline browser tests use the public build.
+The [notebook build](field/relay/site.mjs) embeds the checked-in `docs/partner.html`. The [handoff browser test](field/tooling/relay-smoke.cjs) compares that embedded download byte for byte with the second HTML file below. Use the public build from the same checkout.
+
+Use [Playwright and local Chromium](field/tooling/SMOKE.md) for the browser tests. The first two scripts take the notebook and repository root. The third takes **two HTML files**. Its optional `--scan` flag also needs `jsqr` and `sharp`. It decodes screenshots of the rendered QR codes and compares each result with the link on screen. For a separate installation set `NODE_PATH` to the directory containing these packages and `CHROMIUM_PATH` to the browser executable.
+
+~~~sh
+node field/tooling/smoke.cjs rebuilt.html .
+node field/tooling/lab-smoke.cjs rebuilt.html .
+node field/tooling/relay-smoke.cjs rebuilt.html rebuilt-partner.html --scan
+~~~
+
+Omit the paths to check the shipped pages. For example, `node field/tooling/relay-smoke.cjs --scan` exercises the English and Chinese handoffs, partial replies, CSV entry and matching Spark captures in two offline browser tabs. It compares the exported workbook and receipt with the examples. The phone view uses a narrow browser viewport. [Additional lab checks](field/tooling/LAB_TEST.md)
 
 For gate checks or new inference, run `node local.mjs prepare` once. It fetches missing files from [SparkACEHarness 45b8d5f](https://github.com/XHToken/spark-ace-harness/tree/45b8d5fa06f744e035667becd115bef1b1b212e1) into `.harness` and checks all 17 SHA-256 entries in [upstream.json](upstream.json). To reuse an exact local tree set `SPARK_HARNESS` to its root first. Both trees must resolve fflate.
 
@@ -125,6 +145,12 @@ node field/handoff/replay.mjs
 ~~~
 
 Expected sequence **MATCH → MISMATCH → MATCH**. Five inputs and no write targets per invocation. The official executor handles authorization and execution. The [project operation](field/handoff/readback.py) checks the actual choices and recomputes gaps. The host edits and restores only a temporary copy. Compare [the receipt](field/handoff/receipt.json) with the [browser exercise](https://aalwindfall.github.io/before-the-fit/#proof). In a separate check, [Excel on Windows](field/DESKTOP_EXCEL.md) recalculated both published workbooks.
+
+### Check the returned readings
+
+The [second operation](field/dispatch/) uses five files including a previously reviewed workbook. Run `node field/dispatch/replay.mjs --evidence` with Node alone to verify its four saved receipts. To invoke the official executor again, run `node field/dispatch/replay.mjs` with the prepared cache above, or add `--prepare` for the first run.
+
+Expect **MATCH → WRONG_PLAN → READING_DIFFERS → MATCH**. The reversed reply goes back to the right rows. Changing only the reason for holding A2 produces a different plan. With the correct plan, swapping the times still changes `Trials!D35` and `D37` against the reviewed export. Restoring the original reply restores the match.
 
 ## Optional local Spark inference
 
@@ -156,6 +182,17 @@ node field/finish.mjs ../private-output Decisions.json my-trials.csv ../my-run/c
 ~~~
 
 The capture root holds `policy.json`, `alternative.json`, `outcome.json` and `clarify.json`. The last file adds one new question per note to the printable priority list. It cannot change the decision log. Its `base/` holds `lock.json`, `first.json`, `extra.json`, `focus.json` and `sealed.json`. The decision log links revisions to their source and parent. Digests check consistency without authenticating identity or time.
+
+### Read a returned note with Spark
+
+On **Read reply**, open the Spark section under the readings and save the matching `Plan.json` and `Reply.json`. With the local setup above, run these commands from the root using your own paths and a new output file.
+
+~~~sh
+node field/relay/spark/run.mjs Plan.json Reply.json fresh.json
+node field/relay/spark/replay.mjs Plan.json Reply.json fresh.json
+~~~
+
+Use **Open local capture** on the same reply to inspect the excerpts. [Two local prompts](field/relay/spark/) ask about an incident and the need for clarification. Empty notes skip both questions. With all notes blank, the runtime stays closed. The browser makes no inference requests. Keep these three files private.
 
 ### Repeat the public captures
 

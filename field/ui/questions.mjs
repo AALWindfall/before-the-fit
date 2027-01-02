@@ -3,6 +3,7 @@ import {archiveCycles} from '../camera/identity.mjs';
 import {priority,ordered} from '../queue/priority.mjs';
 import {gloss} from './gloss.mjs';
 import {noteAction} from './notes.mjs';
+import {hasReply,witnessAction,witnessBadge,witnessEditor,witnessNote,witnessPrompt,witnessShelf} from './witness.mjs';
 
 const {summary:stats,items}=pack.questionTest;
 const planLink=repo+'/blob/898d29bd42f0855ceb061082342387d303d0cd2f/field/QUEUE-PLAN.md';
@@ -47,15 +48,17 @@ function actualRow(c){
  const row=desk.rows[i];
  return {i,row,d:chosenDraft().items[i],en:desk.demo?gloss[i]:''};
 }
-function printQuestions(list){
+const promptFor=(c,row)=>witnessPrompt(row,phrasing(c.topic,row.note));
+function printQuestions(list,log=false){
  const el=document.createElement('article');
  el.id='printSheet';
- el.innerHTML=`<h2>Before the Fit · ${tr('Ask the recorder','追问记录人')}</h2>
- <p>${demoText()} · ${desk.csv.slice(0,12)} · ${tr('Question prompts are templates. Write what was actually confirmed beside each original.','问句为提示模板。请结合原文追问，记下实际核实的内容。')}</p>
+ el.innerHTML=`<h2>Before the Fit · ${log?tr('Partner replies','同伴核实单'):tr('Ask the recorder','追问记录人')}</h2>
+ <p>${demoText()} · ${desk.csv.slice(0,12)} · ${log?tr('Check each reply against its original before deciding.','先对照原始记录和同伴答复，另作取舍。'):tr('Question prompts are templates. Write what was actually confirmed beside each original.','问句为提示模板。请结合原文追问，记下实际核实的内容。')}</p>
  ${list.map((c,j)=>{
    const {row,en}=actualRow(c);
    return `<div class="questionSlip"><strong>${j+1}. ${esc(c.id)} &nbsp; ${esc(row.length||'—')} mm · ${esc(row.cycles||'—')} × T · ${esc(row.seconds||'—')} s</strong>
-    <p lang="zh">${esc(row.note)}</p>${en&&!s.zh?'<p>'+esc(en)+'</p>':''}<div>${phrasing(c.topic,row.note)}</div><div class="answerLine">${tr('Confirmed','核实结果')}</div></div>`;
+    <p lang="zh">${esc(row.note)}</p>${en&&!s.zh?'<p>'+esc(en)+'</p>':''}<div>${esc(promptFor(c,row))}</div>
+    ${witnessNote(c.id)||`<div class="answerLine">${tr('Reply','核实结果')}</div>`}</div>`;
  }).join('')}`;
  document.body.appendChild(el);close();try{window.print()}finally{el.remove()}
 }
@@ -68,22 +71,23 @@ export function askPage(){
  const tie=all.filter(x=>x.scores.stack===list.at(-1).scores.stack).length;
  const cutoff=all[n]?.scores.stack===list.at(-1).scores.stack;
  return renderHeader(tr('What should I <span class="inkMark">ask first?</span>','同伴就要走了，<span class="inkMark">先问哪条？</span>'),
-   tr('Ask about missing facts while the recorder is still here. Decide what to keep separately.','先找出需要本人补充的细节。记录是否采纳，回到记录本单独决定。'),
+   tr('Write down what your partner says. Decide which runs to keep in the notebook.','趁同伴还在，问清疑点，记下原话。回到记录本再决定是否采纳。'),
    `<div class="buttonrow">${button('to:queue',icon('bars',16)+tr('Test the ranking','查看排序实测'),'btn light')}${button('print-questions',icon('file',16)+tr('Print top '+n,'打印前 '+n+' 条'),'btn primary')}</div>`)+`
  <div class="spread askGrid">
   <section class="paper">
    <div class="cardHeader">${eyebrow(demoText())}<label class="limitPill">${tr('Ask','先问')} ${limitSelect('askLimit',n,Math.min(30,all.length))} / ${all.length}</label></div>
    <div class="askRows">${list.map((k,j)=>{
     const {row:r,en:english}=actualRow(k);
-    return button('ask-row:'+k.id,askHead(k,j)+`<span>${esc(!s.zh&&english?english:r.note)||tr('No note','无备注')}</span>${icon('next',14)}`,'askRow'+(k.id===c.id?' active':''),'aria-pressed="'+(k.id===c.id)+'"');
+    return button('ask-row:'+k.id,askHead(k,j)+`<span>${esc(!s.zh&&english?english:r.note)||tr('No note','无备注')}${witnessBadge(k.id)}</span>${icon('next',14)}`,'askRow'+(k.id===c.id?' active':''),'aria-pressed="'+(k.id===c.id)+'"');
    }).join('')}</div>
    <p class="micro askRule">${cutoff?tr('The last spot is tied across '+tie+' notes. Earlier rows go first.','截止处有 '+tie+' 条同分，按原始行序排列。'):tr('Ties follow notebook order.','同分按记录本顺序排列。')} ${tr('Every row is still available.','所有记录都保留。')}</p>
    <div class="buttonrow">${button('full-rank',icon('list',15)+tr('Browse all ','查看全部 ')+all.length,'link')}${button('to:notes',tr('Notebook','返回记录本')+icon('arrow',15),'link')}</div>
+   ${witnessShelf()}
   </section>
   <section class="instrument askDetail">
    <div class="cardHeader">${eyebrow(tr('Rank ','排位 ')+rank+' / '+all.length+' · '+esc(row.id)+(rank>n?tr(' · Outside list',' · 清单外'):''))}${chip(choiceWord(d.choice),d.choice==='use'?'green':d.choice==='open'?'':'orange')}</div>
    ${quoteBlock(row,en)}
-   <div class="promptBox">${eyebrow(tr('Suggested wording · template','建议问法 · 模板'))}<h3>${phrasing(c.topic,row.note)}</h3></div>
+   <div class="promptBox">${eyebrow(tr('Suggested wording · template','建议问法 · 模板'))}<h3>${esc(promptFor(c,row))}</h3>${witnessEditor(c.id)}</div>
    ${signals(c,isModel?row.state:null)}
    <div class="buttonrow">${button('ask-explain',tr('Why here?','为什么排在这里？')+icon('next',14),'link')}
    ${button('ask-open:'+c.id,tr('Review ','核对 ')+esc(c.id)+icon('arrow',15),'btn primary')}</div>
@@ -201,6 +205,12 @@ export async function queryAction(a,id){
  }
  const all=current(),n=Math.min(s.askLimit,all.length),c=all.find(x=>x.id===s.askId)||all[0];
  if(a==='print-questions')return printQuestions(all.slice(0,n));
+ if(a==='witness-print')return printQuestions(all.filter(k=>hasReply(k.id)),true);
+ if(a==='witness-row')a='ask-row';
+ if(a.startsWith('witness-')){
+   const {row,en}=actualRow(c);
+   return witnessAction(a,id,row,promptFor(c,row),en);
+ }
  if(a==='ask-source'&&origin())return modal(tr('Notebook binding','记录本来源'),code({source:desk.source,csv:desk.csv,followUpSeal:pack.plan.signature,model:desk.env.weights,harness:desk.env.harness}));
  if(a==='full-rank'){
   return modal(tr('All rows in priority order','全部记录 · 按追问优先级'),`<p>${tr('Select any row. These points only set the order.','点任意一条查看。分数只决定先后顺序。')}</p>

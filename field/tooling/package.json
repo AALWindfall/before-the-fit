@@ -1,6 +1,9 @@
 {
-  "name":"before-the-fit-static-build",
-  "private":true,
-  "type":"module",
-  "devDependencies":{"esbuild":"0.28.1"}
+  "name": "before-the-fit-static-build",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "qrcode-generator": "2.0.4"
+  }
 }

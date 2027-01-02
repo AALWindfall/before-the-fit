@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.500
+Your partner sends three readings. Which row gets 36.98 seconds?
+
+00:00:05.500 --> 00:00:08.875
+First check the original notes. Both 350 mm runs took 23.74 seconds.
+
+00:00:08.875 --> 00:00:12.500
+Local Spark quotes both notes. Only A2 reports contact this time.
+
+00:00:12.500 --> 00:00:16.500
+Swap which one you keep. All six averages, the fit and the repeat list stay the same.
+
+00:00:16.500 --> 00:00:20.500
+The review codes differ. The wrong sheet adds zero rows.
+
+00:00:20.500 --> 00:00:24.500
+Send a blank sheet to the phone. Old notes and times stay on the laptop.
+
+00:00:24.500 --> 00:00:28.500
+Check the new readings before sharing the code or file.
+
+00:00:28.500 --> 00:00:31.500
+Our example reverses the order of those three readings.
+
+00:00:31.500 --> 00:00:35.000
+Match by ID. The first time received belongs to R003, the last row.
+
+00:00:35.000 --> 00:00:39.000
+For R001, Spark saw no incident but still suggested a question.
+
+00:00:39.000 --> 00:00:43.000
+A person reviews each reading. This example keeps all three.
+
+00:00:43.000 --> 00:00:46.500
+Open the updated workbook. In Trials, D37 holds 36.98 seconds.
+
+00:00:46.500 --> 00:00:50.500
+The original 30 decisions stand. Three repeats bring the total kept to 18.
+
+00:00:50.500 --> 00:00:53.375
+SparkACEHarness ran our checker four times, each with five read-only inputs.
+
+00:00:53.375 --> 00:00:57.500
+Two swapped times still fit the plan. The reviewed workbook exposes D35 and D37.
+
+00:00:57.500 --> 00:01:00.000
+Try the handoff yourself.

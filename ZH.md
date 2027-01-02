@@ -1,16 +1,28 @@
 # Before the Fit · 先看备注，再拟合
 
-**两次都计了 23.74 秒，为什么只有一次能用？** 和搭档一起用单摆测重力加速度时，摆球如果蹭到支架，这次就要先放一边。只要看清备注说的是上一次还是这一次，就能做第一题。不用记公式，也可以点“还不确定”。
+**两次都计了 23.74 秒，为什么只有一次能用？** 做单摆实验时，摆球蹭到了支架。先看清备注说的是上一次还是这一次。要是把这两次的取舍对调，连算出来的重力加速度都一样。搭档发来的补测读数，究竟对应哪一份记录？
 
-[**先试一题**](https://aalwindfall.github.io/before-the-fit/?lang=zh#start) · [**60 秒静音速览**](https://aalwindfall.github.io/before-the-fit/minute.html?lang=zh) · [**2 分 31 秒讲解**](https://aalwindfall.github.io/before-the-fit/watch.html?lang=zh) · [复现指南](RUN.md)
+[**试一次交接**](https://aalwindfall.github.io/before-the-fit/?lang=zh#relay) · [先试一题](https://aalwindfall.github.io/before-the-fit/?lang=zh#start) · [**36.98 秒去哪了 · 1 分钟短片**](https://aalwindfall.github.io/before-the-fit/handoff.html?lang=zh) · [2 分 31 秒讲解](https://aalwindfall.github.io/before-the-fit/watch.html?lang=zh) · [复现指南](RUN.md)
 
-[![单摆实验的两次计时](docs/minute.png)](https://aalwindfall.github.io/before-the-fit/?lang=zh#start)
+[![两份记录的拟合值和补测清单都相同，回单却对应采纳 A2 的另一份记录](docs/relay.jpg)](https://aalwindfall.github.io/before-the-fit/?lang=zh#relay)
 
 快下课了，同伴马上要离开，支架也要拆了。先把缺少的细节问清，再决定哪些数据可以参加计算。最后打印一张写明摆长和次数的补测单，把新测的数填回来。原来的备注、取舍和结果都能保留。
+
+## 手机发回的 36.98 秒，填到了哪一格？
+
+1. [打开交接演练](https://aalwindfall.github.io/before-the-fit/?lang=zh#relay)，点 **试收另一单的回执**。A1 是上次蹭架，A2 是这次蹭架。两张单的六组 T² 均值、拟合值和待补测摆长都一样。核对码能识别串单，三条读数都不会导入。
+2. 点 **接收正确回单**。模拟回单按 R003、R002、R001 的顺序发回。先看 R003 的原文和[星火在本机的两次回答](field/relay/spark/)，逐条决定取舍。封存后打开[补测后工作簿](field/example/After-repeats.xlsx)，850 mm 的 36.98 秒应落在 `Trials!D37`。
+3. 回到交接演练，点 **发给搭档**。手机扫码打开空单，填好完整周期数和总秒数，自行发回回传码或文件。原备注、旧读数和取舍留在记录本。也可以[在手机上试填两条](https://aalwindfall.github.io/before-the-fit/partner.html?lang=zh#try)或[离线交接](field/RETURN.md#中文步骤)。
+
+[![在手机填写补测读数，在记录本按编号核对回单](docs/partner.jpg)](https://aalwindfall.github.io/before-the-fit/partner.html?lang=zh#try)
+
+同一份模拟记录本里，逐对互换 15 条采纳和 13 条暂缓，[195 份回单](field/relay/)都能在对应单上接收，换回原单都被拦下。另有[四次 SparkACEHarness 只读核对](field/dispatch/)。其中一份回单的核对码匹配，但两条计时对调了。和已复核的导出件逐项比较，能定位到 `Trials!D35` 和 `D37`。
 
 ## 同伴只能回答三个问题
 
 [打开追问清单](https://aalwindfall.github.io/before-the-fit/?lang=zh#ask)调节名额，检查原话和星火引用的片段。**确定撞架**已经知道需要处理。**可能晚按了秒表**还有机会请计时人说清楚。追问清单只帮你排先后，问题来自固定模板，采纳或暂缓仍由你决定。
+
+A4 写着“旁边有人说好像碰了一下，没看清是哪组”。点 **记下答复**，留下搭档的原话，没问清就选 **未确认**。切换记录本前单独[保存或打印核实单](field/WITNESS.md#中文操作)。若 B4 的周期数缺失，即使在答复里写下“20”，原始读数也保持空白。
 
 [查看排序评测](https://aalwindfall.github.io/before-the-fit/?lang=zh#queue)。十页各 12 条模拟备注，一共 30 条需要追问、31 条已确定异常、59 条疑点已排除或记录正常。每页给三个名额，统计能找到多少条需要追问的记录。
 
@@ -28,11 +40,12 @@
 
 ## 先取舍，再看拟合
 
+[原记录本的一分钟演示](https://aalwindfall.github.io/before-the-fit/minute.html?lang=zh)
+
 1. **看原文。** [打开记录本](https://aalwindfall.github.io/before-the-fit/?lang=zh#notes)，先判断 F3，再看 B3。点“查看原话”，可以核对同一个本地星火模型为什么给出了两个不同意见。另有 26 条完整记录按首轮建议预填演示决定，B4 和 E2 缺测，不能强行采纳。你也可以清空重做。
 2. **封存决定。** 点“封存决定，查看拟合”。每个摆长默认要 3 次有效测量。点“补测单”可以打印，或下载带新编号、没有预填读数的 CSV。
 3. **留下凭据。** 下载工作簿和复核记录。关闭页面前请先保存。修改判断会产生新版本，旧版仍可查看。哈希能核对文件是否一致，无法证明操作者身份或可信时间。
-
-4. **补测回填。** 填写新测量，再逐条选采纳或暂缓。保存补测后的工作簿与回执。原记录不变。[回填与恢复方法](field/RETURN.md#中文步骤)
+4. **补测回填。** 手动填写新测量，或点“接收回单”导入同一封存版的搭档回单。逐条选采纳或暂缓，再保存补测后工作簿与回执。原记录保持不变。[回填与恢复方法](field/RETURN.md#中文步骤)
 
 离线使用时下载[单文件复核台](https://raw.githubusercontent.com/AALWindfall/before-the-fit/main/docs/index.html)，用近期 Chromium 浏览器打开再点“中文”。若要离线播放视频，保留整个 `docs` 目录。网页内的星火回答来自本机推理存档。页面不会上传输入，也不会为新输入调用在线模型。
 
@@ -101,13 +114,15 @@ node field/local-desk.mjs my-trials.csv private-review
 node field/finish.mjs checked-private Decisions.json my-trials.csv private-review/capture
 ~~~
 
-在完整仓库根目录运行第一条命令即可核对八项公开证据，只需 Node.js 24.11 或更新版本。后续几条使用 Python 标准库独立核对，不用下载模型。
+在完整仓库根目录运行第一条命令即可核对九项公开证据，只需 Node.js 24.11 或更新版本。后续几条使用 Python 3.11+ 标准库独立核对，不用下载模型。
 
 ~~~sh
 node field/quick.mjs
+python -B field/relay/slopes.py
+python -B field/dispatch/test_dispatch.py
 python -B field/queue/check.py --self-test --explore
 python -B field/check_export.py .
 python -B field/camera/check_bridge.py --details
 ~~~
 
-[AALWindfall](https://github.com/AALWindfall) 个人参赛，负责项目方向、呈现选择和授权。OpenAI Codex 完成程序、模拟材料与标签、评测、说明、投稿操作及两段演示，长版使用合成英文旁白。本机 Spark-X2.6-1.7B 提供实录中的推理结果。[依赖与署名](README.md#credits) · [投稿原帖](https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/discussions/36)
+[AALWindfall](https://github.com/AALWindfall) 个人参赛，负责项目方向、呈现选择和授权。OpenAI Codex 完成程序、模拟材料与标签、评测、说明、投稿操作及演示视频，长版使用合成英文旁白。本机 Spark-X2.6-1.7B 提供实录中的推理结果。二维码由 [qrcode-generator](field/tooling/QR-LICENSE.txt) 在本机生成，采用 MIT 许可。[依赖与署名](README.md#credits) · [投稿原帖](https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/discussions/36)

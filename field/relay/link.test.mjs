@@ -93,6 +93,40 @@ test('UTF-8 spreadsheet round trip keeps quoted commas and ignores unopened line
  await assert.rejects(importSheet(plan,[head,a,b,c].join('\n')),fails('empty'));
  await assert.rejects(importSheet(plan,[header,'R001,450,20,26.91,n'].join('\n')),fails('header'));
 });
+test('spreadsheet quoting and exact decimal formatting preserve the original sheet and reply',async()=>{
+ const [head,a,b]=(await blankSheet(plan)).trim().split('\r\n');
+ const quoted=head.split(',').map(k=>'"'+k+'"').join(',');
+ const key='"BTF-'+plan.key+'"';
+ const entry='"R001","00450.00","20","26.910","先记 ""左"", 后改右","1",'+key;
+ const expected={...sample[0],seconds:'26.910',note:'先记 "左", 后改右'};
+ const checked=await parseReply(plan,'\uFEFF'+[quoted,b,entry,'','',''].join('\r\n'));
+ assert.equal(checked.fromCSV,true);
+ assert.deepEqual(checked.rows,[expected]);
+ assert.deepEqual(checked.packet,await makeReply(plan,[expected]));
+ const fractional=await custom('T01,0450.12500,20,26.91,LOCAL');
+ const csv=(await blankSheet(fractional)).replace(',,,,',',20,26.91,,');
+ const {rows}=await parseReply(fractional,csv.replace(','+fractional.slots[0].length,',450.1250'));
+ assert.equal(rows[0].length,fractional.slots[0].length);
+ for(const length of ['450.000000000000001','450.1','450.','4.5e2','+450','450 ','４５０']){
+  await assert.rejects(importSheet(plan,[head,a.replace(',450,',','+length+',')].join('\n')),fails('length'));
+ }
+});
+test('malformed CSV is distinct from a different plan, including quoted and blank rows',async()=>{
+ const [head,a,b]=(await blankSheet(plan)).trim().split('\r\n');
+ const done=a.replace(',,,,',',20,26.91,"one, two",');
+ for(const sep of [';','\t']){
+  await assert.rejects(parseReply(plan,[head,done].join('\n').replaceAll(',',sep)),fails('header'));
+ }
+ await assert.rejects(parseReply(plan,'"id";length_mm\nR001;450'),fails('header'));
+ for(const line of [done.replace('one, two','one\ntwo'),done.replace('one, two','one"two'),done+',',done+'\n\n'+b,done.replace('BTF-','"BTF-'),done.slice(0,done.lastIndexOf(','))]){
+  await assert.rejects(parseReply(plan,[head,line].join('\n')),fails('format'));
+ }
+ await assert.rejects(parseReply(plan,[head,done,b.replace(',1,BTF-',',"2",BTF-')].join('\n')),fails('otherPlan'));
+ await assert.rejects(parseReply(plan,[head,done,b.replace('BTF-'+plan.key,'"BTF-'+'0'.repeat(64)+'"')].join('\n')),fails('otherPlan'));
+ await assert.rejects(parseReply(plan,[head,done,b.replace('R002','R004')].join('\n')),fails('unknown'));
+ await assert.rejects(parseReply(plan,[head,done.replace(',20,',',２０,')].join('\n')),fails('cycles'));
+ await assert.rejects(parseReply(plan,[head,done.replace('26.91','26.91 ')].join('\n')),fails('seconds'));
+});
 test('maximum-length plan and large multilingual reply are reversible',async()=>{
  const a=await custom(Array.from({length:250},(_,i)=>'T'+(i+1)+','+(i+9)+',10,20,LOCAL').join('\r\n'));
  assert.deepEqual(await readFragment(fragment(a)),a);

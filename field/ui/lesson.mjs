@@ -37,7 +37,7 @@ export function startPage(){
   <div class="buttonrow">${button('choose:again',icon('reset',15)+tr('Retry','重试'),'link')}
   ${button('to:notes',(desk.demo&&s.challenge&&s.revision==null?tr('Try F3 & B3','试一试 F3 和 B3'):tr('Your notebook','返回记录本'))+icon('arrow'),'btn primary')}</div></div>`:
  `<div class="wrapUp"><div>${button('choose:unsure',tr('I’m unsure · explain both','还不确定，看看两条的区别')+icon('next',15),'link')}</div>${button('to:notes',tr('Open notebook','打开记录本')+icon('arrow',16),'btn light')}</div>`}
- <div class="belowRow"><span>${icon('info',15)} ${tr('Practice only. Nothing is recorded in your notebook or sent to a server.','练习不写入记录本，也不会上传选择。')}</span><div class="buttonrow">${button('to:queue',tr('Test Spark','检验星火'),'link')}${button('to:proof',tr('Check a workbook','核对交接表'),'link')}</div></div>`;
+ <div class="belowRow"><span>${icon('info',15)} ${tr('Practice only. Nothing is recorded in your notebook or sent to a server.','练习不写入记录本，也不会上传选择。')}</span><div class="buttonrow">${button('local-files',tr('Use my CSV','用自己的 CSV'),'link')}${button('to:queue',tr('Test Spark','检验星火'),'link')}${button('to:proof',tr('Check a workbook','核对交接表'),'link')}${button('to:relay',tr('Check a reply','试收补测回单')+icon('arrow',15),'link')}</div></div>`;
 }
 export function startAction(a,id){
  if(a==='choose'){
@@ -97,7 +97,7 @@ export function proofPage(){
    </section>
   </div>
   <div class="belowRow"><span>${tr('Fixed synthetic example. Your workbook and choices stay untouched.','仅使用固定模拟案例，你的工作簿和选择保持原样。')}</span>
-  <div class="buttonrow">${button('receipt',tr('View Harness receipt','查看 Harness 回执')+icon('next',14),'link')}${href(repo+'/tree/main/field/handoff',tr('Reproduce','复跑'))}</div></div>
+  <div class="buttonrow">${button('to:relay',tr('Continue to repeats','继续补测')+icon('arrow',14),'link')}${button('receipt',tr('View Harness receipt','查看 Harness 回执')+icon('next',14),'link')}${href(repo+'/tree/main/field/handoff',tr('Reproduce','复跑'))}</div></div>
   <details class="labDetails"><summary>${tr('What ran here and what ran on the laptop?','浏览器与本机程序各做了什么？')}</summary>
    <p>${tr('This page rebuilds the example workbook in memory, verifies its bytes against a recorded input, reads the two choices and recomputes the plan. It never opens a private file. On the laptop, SparkACEHarness authorized five read-only inputs, ran our check_handoff operation and issued a receipt for each stage. The checker is project code.','页面在内存里重建样表，与已录制的输入逐字节校验，读出两个决定，再复算补测单。它不访问你的文件。本机实验由 SparkACEHarness 逐项授权五份只读输入，调用本项目编写的 check_handoff 操作，每个阶段留下回执。')}</p>
    ${proof?code({...proof,reads:proof.reads}):''}

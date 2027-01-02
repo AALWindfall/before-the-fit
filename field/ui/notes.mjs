@@ -2,6 +2,7 @@ import {desk,state as s,tr,esc,number,button,icon,iconbutton,modal,close,alertTe
 import {start,assign,exampleDraft,flipTest,calculate,verifyLedger,seal,plan,clone,sha} from '../review.mjs';
 import {checkReceiptBook,encodeReceiptBook} from '../booklet.mjs';
 import {rack,trend} from './plots.mjs';
+import {witnessNote} from './witness.mjs';
 import {workspaceAction,imports,repeatSheet,returnButton} from './workspace.mjs';
 import {capacity} from '../bench.mjs';
 import {gloss} from './gloss.mjs';
@@ -45,7 +46,7 @@ export function notePage(){
      <div class="readHead${r.id.length>5||[r.length,r.cycles,r.seconds].some(v=>v.length>7)?' longRead':''}"><span class="trialID">${esc(r.id)}</span><div class="readings">
       ${displayValue(tr('Length','摆长'),r.length,'mm') }${displayValue(tr('Cycles','周期数'),r.cycles,'') }${displayValue(tr('Time','计时'),r.seconds,'s')}
      </div></div>
-     ${textOf(r,idx)}
+     ${textOf(r,idx)}${witnessNote(r.id)}
     </div>
    </div>
    ${desk.manual?`<div class="modelSummary"><span class="modelStamp">${icon('file',15)} CSV · ${desk.csv.slice(0,8)}</span><span class="statusLabel">${tr('Manual review · no model','人工复核 · 未调用模型')}</span></div>`:`<div class="modelSummary"><div class="wrapLine"><span class="modelStamp">${icon('spark',15)} Spark 1.7B</span><span class="statusLabel">${responseTag}</span></div>
@@ -248,7 +249,7 @@ export async function noteAction(a,id){
  }else if(a==='open'){
    if(s.revision!=null){
     const r=s.history[s.revision].draft.items.find(x=>x.id===id);
-    return modal(esc(id)+' · '+choiceWord(r.choice),`${textOf(desk.rows.find(x=>x.id===id),desk.rows.findIndex(x=>x.id===id))}<p>${whyWord(r.reason)}</p><div class="modalActions">${desk.manual?'':button('raw:'+id,'Spark','btn light')}${button('revise:'+id,tr('Revise from latest','从最新版修订'),'btn primary')}</div>`);
+    return modal(esc(id)+' · '+choiceWord(r.choice),`${textOf(desk.rows.find(x=>x.id===id),desk.rows.findIndex(x=>x.id===id))}${witnessNote(id)}<p>${whyWord(r.reason)}</p><div class="modalActions">${desk.manual?'':button('raw:'+id,'Spark','btn light')}${button('revise:'+id,tr('Revise from latest','从最新版修订'),'btn primary')}</div>`);
    }
    s.focus=id;
  }else if(a==='version'){

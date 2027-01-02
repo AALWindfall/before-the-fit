@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "script": "check.py",
+  "operations": {
+    "check_dispatch": {
+      "description": "Match a lab partner's returned measurements to a specific repeat plan and trace each decision to the exported workbook in the public exercise.",
+      "function": "check_dispatch",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "decisions": {"type": "string", "const": "Decisions.json"},
+          "plan": {"type": "string", "const": "Plan.json"},
+          "reply": {"type": "string", "const": "Reply.json"},
+          "receipt": {"type": "string", "const": "Repeat-receipt.json"},
+          "workbook": {"type": "string", "const": "After-repeats.xlsx"}
+        },
+        "required": ["decisions", "plan", "reply", "receipt", "workbook"],
+        "additionalProperties": false
+      },
+      "args": [
+        {"parameter": "decisions", "read": "path"},
+        {"parameter": "plan", "read": "path"},
+        {"parameter": "reply", "read": "path"},
+        {"parameter": "receipt", "read": "path"},
+        {"parameter": "workbook", "read": "path"}
+      ],
+      "reads": ["decisions", "plan", "reply", "receipt", "workbook"],
+      "writes": [],
+      "mutates": [],
+      "dependencies": [],
+      "tool": "op_before_the_fit_check_dispatch"
+    }
+  }
+}

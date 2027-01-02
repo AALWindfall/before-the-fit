@@ -3,6 +3,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {relayStudy} from './relay/site.mjs';
 import {gunzipSync} from 'node:zlib';
 import {getJSON,here,rawHash} from './batch.mjs';
 import {loadDesk,experiments} from './results.mjs';
@@ -28,7 +30,7 @@ const page=JSON.parse(gunzipSync(Buffer.from(b64,'base64'),{maxOutputLength:25e6
 const desk=loadDesk(),studies=experiments(),camera=cameraData(),extra=supplement(desk),counting=replay();
 const {receipt,decisions,questionTest:{summary:q}}=extra;
 const original=json('example/Delivery.json'),layout=json('../layout.json');
-const expected={desk,studies,camera,layout,original,counting,...extra};
+const expected={desk,studies,camera,layout,original,counting,...await relayStudy(),...extra};
 // Compare JSON data after removing in-memory undefined fields.
 assert(JSON.stringify(page)===JSON.stringify(expected),'Rebuild the public page. The recorded data no longer match.');
 ok('Offline page','Embedded notebook, replies, signals, experiments and source exports match the repository.');
@@ -80,6 +82,13 @@ ok('Handoff','Recorded Harness inputs and recomputed choices. MATCH → MISMATCH
 const ret=await verifyReturn(desk,json('example/Repeat-receipt.json'));
 const after=ret.ledger[0].result;
 same([after.accepted,after.gap,after.g],[18,0,9.8245121127]);
+// Run the full transport controls, saved Harness receipts and local replies.
+for(const [file,...args] of [['relay/stress.mjs'],['dispatch/replay.mjs','--evidence'],['relay/spark/replay.mjs']]){
+ const lines=execFileSync(process.execPath,[p(file),...args],{encoding:'utf8',windowsHide:true}).trim();
+ assert(lines.includes('PASS'),file);
+ if(file.includes('spark/'))assert(lines.includes('raw answers: 6/6'));
+}
+ok('Partner','195 swapped pairs, 15 reply orders, 78 reviews, four saved Harness runs and two Spark captures.');
 const excel=json('example/native-excel.json');
 assert(excel.isolatedProcessExited&&excel.sourceFilesUnchanged);
 same([excel.sourceCsv,excel.decisions,excel.returns],[desk.csv,original.receipt,digest('example/Repeat-receipt.json')]);

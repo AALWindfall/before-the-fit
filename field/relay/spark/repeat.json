@@ -1,0 +1,117 @@
+{
+  "schema": "before-the-fit/reply-spark-1",
+  "plan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+  "reply": "8d09a421ced7afb256d1580104b2ade772de3f2bedf00cf1064ba2070dc09022",
+  "order": [
+    "R001",
+    "R002",
+    "R003"
+  ],
+  "skipped": [],
+  "run": {
+    "env": {
+      "platform": "win32",
+      "os": "10.0.26100",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+      "ramGiB": 31.4,
+      "gpu": "Vulkan0: NVIDIA GeForce RTX 5060 Laptop GPU",
+      "node": "v24.22.1",
+      "harness": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+      "build": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+      "weights": {
+        "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+        "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+        "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+      },
+      "settings": {
+        "contextWindow": 4096,
+        "outputTokenLimit": 120,
+        "threads": 4,
+        "device": "Vulkan0",
+        "gpuLayers": 99,
+        "idleSeconds": 300,
+        "kvCache": "f16",
+        "generationAcceleration": false
+      },
+      "generation": {
+        "temperature": 0,
+        "seed": 1207,
+        "max_tokens": 104,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false,
+          "reasoning_effort": "none"
+        }
+      },
+      "startedMs": 4790.5
+    },
+    "rows": [
+      {
+        "id": "R001",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"Simulated repeat · No contact / 模拟补测 · 未触架\"}",
+        "finish": "stop",
+        "ms": 13093.7,
+        "inTokens": 264,
+        "outTokens": 25,
+        "request": "eb83df002052ac72f582e54c5ffee53c113088c755a78db24f1b63849311812a"
+      },
+      {
+        "id": "R002",
+        "task": "first",
+        "raw": "{\"state\":\"clear\",\"quote\":\"计数已复核\"}",
+        "finish": "stop",
+        "ms": 205.6,
+        "inTokens": 264,
+        "outTokens": 12,
+        "request": "660ac516897817ddd60296692b8c8f29566ee64925b6814dc44759c455c48463"
+      },
+      {
+        "id": "R003",
+        "task": "first",
+        "raw": "{\"state\":\"uncertain\",\"quote\":\"Simulated repeat · Start and stop in the same direction / 模拟补测 · 同向启停\"}",
+        "finish": "stop",
+        "ms": 402,
+        "inTokens": 270,
+        "outTokens": 32,
+        "request": "c66aec10fdd5ec8f19885374e3cb351b4d238f788ba16a91230a193b1a2bc8a1"
+      },
+      {
+        "id": "R001",
+        "task": "clarify",
+        "raw": "{\"原文\":\"未触架\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 225.4,
+        "inTokens": 268,
+        "outTokens": 13,
+        "request": "7198f16b5a3b472f17c727381422f3aaea8ffa1c703749b3bc6b0f09ae691d1b"
+      },
+      {
+        "id": "R002",
+        "task": "clarify",
+        "raw": "{\"原文\":\"计数已复核\",\"判定\":\"明确\"}",
+        "finish": "stop",
+        "ms": 124.7,
+        "inTokens": 268,
+        "outTokens": 12,
+        "request": "1db32b2ba7c708d2205346c29219f160741df62e88f67c36dd558ae7a472502b"
+      },
+      {
+        "id": "R003",
+        "task": "clarify",
+        "raw": "{\"原文\":\"模拟补测 · 同向启停\",\"判定\":\"待问\"}",
+        "finish": "stop",
+        "ms": 180.9,
+        "inTokens": 274,
+        "outTokens": 19,
+        "request": "457a2cedb74e65b03e247a58fdb254429e2c93455563a2838083f586f96dd195"
+      }
+    ],
+    "acquired": 6,
+    "released": 6,
+    "endUTC": "2027-01-02T11:54:59.786Z"
+  },
+  "seal": "2c86d9700a05c71bec657e46c8a87b63963f4c26264df97ced966718d3adaccc"
+}

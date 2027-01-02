@@ -1,11 +1,12 @@
 import {desk,state as s,pack,tr,esc,button,icon,modal,close,alertText,download,code,selectDesk} from './base.mjs';
 import {archiveCycles} from '../camera/identity.mjs';
 import {manualDesk,header,template,repeatRows,repeatCsv} from '../bench.mjs';
-import {returnAction,returnFiles} from './return.mjs';
+import {exchangeButtons} from './transfer.mjs';
+import {returnAction,returnFiles,resumeReply} from './return.mjs';
 
 export function returnButton(snapshot){
   if(!snapshot?.result.gap || desk.rows.length + snapshot.result.gap > 500)return '';
-  return button('return-start',icon('plus',15)+tr('Enter repeats','补测回填'),'link returnButton');
+  return '<div class="repeatTools">'+button('return-start',icon('plus',15)+tr('Enter repeats','补测回填'),'link returnButton')+exchangeButtons(true)+resumeReply(snapshot)+'</div>';
 }
 
 export function imports(){
