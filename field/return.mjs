@@ -57,7 +57,7 @@ function numeric(x){
   if(x.length>20)return null;
   try{return positive(x)}catch{return null}
 }
-function validateRows(slots,rows){
+export function validateRows(slots,rows){
   requireValue(Array.isArray(rows)&&rows.length>0&&rows.length<=slots.length,'empty');
   let last=-1;
   for(const row of rows){

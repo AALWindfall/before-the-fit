@@ -1,0 +1,21 @@
+{
+  "schema": "before-the-fit/plan-1",
+  "seal": "81f9cf89ab80b75c9d8322b7e2604915d58af6b2ea604aced385822db3314194",
+  "revision": 1,
+  "demo": true,
+  "slots": [
+    {
+      "id": "R001",
+      "length": "450"
+    },
+    {
+      "id": "R002",
+      "length": "750"
+    },
+    {
+      "id": "R003",
+      "length": "850"
+    }
+  ],
+  "key": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76"
+}

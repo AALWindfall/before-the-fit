@@ -1,0 +1,28 @@
+{
+  "schema": "before-the-fit/reply-1",
+  "plan": "b87c8f443f8e36c95ab416a1f15f63ddcaa8b894da5245bf982cbf2e9ae52f76",
+  "readings": [
+    {
+      "id": "R003",
+      "length": "850",
+      "cycles": "20",
+      "seconds": "36.98",
+      "note": "Simulated repeat · Start and stop in the same direction / 模拟补测 · 同向启停"
+    },
+    {
+      "id": "R002",
+      "length": "750",
+      "cycles": "20",
+      "seconds": "34.74",
+      "note": "Simulated repeat · Count verified / 模拟补测 · 计数已复核"
+    },
+    {
+      "id": "R001",
+      "length": "450",
+      "cycles": "20",
+      "seconds": "26.93",
+      "note": "Simulated repeat · No contact / 模拟补测 · 未触架"
+    }
+  ],
+  "digest": "8d09a421ced7afb256d1580104b2ade772de3f2bedf00cf1064ba2070dc09022"
+}
